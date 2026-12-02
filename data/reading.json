@@ -1,90 +1,78 @@
 {
- "updated": "2026-12-01 10:56",
- "date": "2026-12-01",
+ "updated": "2026-12-02 17:32",
+ "date": "2026-12-02",
  "source": "Simple Wikipedia",
  "items": [
   {
-   "id": "20261201-1",
-   "date": "2026-12-01",
+   "id": "20261202-1",
+   "date": "2026-12-02",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "SlimFast",
+   "title": "Atom Egoyan",
    "titleZh": "",
    "sentences": [
     {
-     "en": "SlimFast is an American company.",
+     "en": "Atom Egoyan, OC is a Canadian-Armenian movie maker.",
      "zh": ""
     },
     {
-     "en": "It is headquartered in Palm Beach Gardens, Florida.",
+     "en": "His work often explores themes of alienation and isolation.",
      "zh": ""
     },
     {
-     "en": "It markets an eponymous brand of shakes, bars, snacks, packaged meals, and other dietary supplement foods sold in the U.S., Canada, France, Germany, Iceland, Ireland, Latin America, and the U.K.",
-     "zh": ""
-    },
-    {
-     "en": "SlimFast promotes diets and weight loss plans featuring its food products.",
-     "zh": ""
-    },
-    {
-     "en": "It was started in 1977 as a product line of the Thompson Medical Company, founded in the 1940s by S.",
+     "en": "Egoyan's movies often follow non-linear plot-structures, in which events are placed out of sequence in order to elicit specific emotional reactions from the audience by withholding important information.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 74,
-   "audio": "data/reading/audio/20261201-1.mp3",
-   "audioKB": 195,
-   "link": "https://simple.wikipedia.org/wiki/SlimFast",
+   "words": 45,
+   "audio": "data/reading/audio/20261202-1.mp3",
+   "audioKB": 124,
+   "link": "https://simple.wikipedia.org/wiki/Atom_Egoyan",
    "aiAssisted": true
   },
   {
-   "id": "20261201-2",
-   "date": "2026-12-01",
+   "id": "20261202-2",
+   "date": "2026-12-02",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Lindane",
+   "title": "Disclosure (band)",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Lindane is an insecticide.",
+     "en": "Disclosure are an English electronic music duo.",
      "zh": ""
     },
     {
-     "en": "It can be used to kill insects.",
+     "en": "The duo are brothers Howard and Guy Lawrence.",
      "zh": ""
     },
     {
-     "en": "The European Union allows its use as an insecticide since 2008.",
+     "en": "They grew up in Reigate, Surrey.",
      "zh": ""
     },
     {
-     "en": "This is because it takes a very long time to decay.",
+     "en": "Their first album, Settle, released on 3 June 2013, by PMR Records, was nominated for Best Dance/Electronica Album at the 2014 Grammy Awards.",
      "zh": ""
     },
     {
-     "en": "Checks are now getting done to see how bad to humans it really is.",
-     "zh": ""
-    },
-    {
-     "en": "It can cause diseases such as Cancer or Parkinson's disease.",
+     "en": "Their second album, Caracal (2015) was also nominated for Best Dance/Electronica Album at the 2016 Grammy Awards.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 57,
-   "audio": "data/reading/audio/20261201-2.mp3",
-   "audioKB": 134,
-   "link": "https://simple.wikipedia.org/wiki/Lindane",
+   "words": 61,
+   "audio": "data/reading/audio/20261202-2.mp3",
+   "audioKB": 190,
+   "link": "https://simple.wikipedia.org/wiki/Disclosure_(band)",
    "aiAssisted": true
   }
  ]
