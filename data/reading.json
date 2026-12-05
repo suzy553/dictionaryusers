@@ -1,122 +1,214 @@
 {
- "updated": "2026-12-03 21:34",
- "date": "2026-12-03",
- "source": "Simple Wikipedia",
+ "updated": "2026-12-05 03:39",
+ "date": "2026-12-05",
+ "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261203-1",
-   "date": "2026-12-03",
+   "id": "20261205-1",
+   "date": "2026-12-05",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Danville, New Hampshire",
+   "title": "Aleksandr Dugin",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Danville is a small town in the U.S.",
+     "en": "Aleksandr Gelyevich Dugin is a Russian political philosopher, analyst, and strategist.",
      "zh": ""
     },
     {
-     "en": "state of New Hampshire.",
+     "en": "He has been called a fascist for his ideology.",
      "zh": ""
     },
     {
-     "en": "New Hampshire is in New England which is in the northeastern part of the United States.",
+     "en": "He is also a well known supporter of Vladimir Putin, although he has no official connections to the Kremlin.",
      "zh": ""
     },
     {
-     "en": "Danville is in the Southeast part of New Hampshire and is in Rockingham County.",
+     "en": "He has been called \"Putin's brain\" or \"Putin's Rasputin\" by the media.",
      "zh": ""
     },
     {
-     "en": "Danville has Sandown to its west, Hampstead to its south, Kingston to its east, and Fremont to its north.",
+     "en": "He is also known for being an important person around Russian's foreign policy.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 64,
+   "audio": "data/reading/audio/20261205-1.mp3",
+   "audioKB": 152,
+   "link": "https://simple.wikipedia.org/wiki/Aleksandr_Dugin",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261205-2",
+   "date": "2026-12-05",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Time Machine（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Through that long night I held my mind off the Morlocks as well as I could, and whiled away the time by trying to fancy I could find signs of the old constellations in the new confusion.",
+     "zh": ""
+    },
+    {
+     "en": "The sky kept very clear, except for a hazy cloud or so.",
+     "zh": ""
+    },
+    {
+     "en": "No doubt I dozed at times.",
+     "zh": ""
+    },
+    {
+     "en": "Then, as my vigil wore on, came a faintness in the eastward sky, like the reflection of some colourless fire, and the old moon rose, thin and peaked and white.",
+     "zh": ""
+    },
+    {
+     "en": "And close behind, and overtaking it, and overflowing it, the dawn came, pale at first, and then growing pink and warm.",
+     "zh": ""
+    },
+    {
+     "en": "No Morlocks had approached us.",
+     "zh": ""
+    },
+    {
+     "en": "Indeed, I had seen none upon the hill that night.",
+     "zh": ""
+    },
+    {
+     "en": "And in the confidence of renewed day it almost seemed to me that my fear had been unreasonable.",
+     "zh": ""
+    },
+    {
+     "en": "I stood up and found my foot with the loose heel swollen at the ankle and painful under the heel; so I sat down again, took off my shoes, and flung them away.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 172,
+   "audio": "data/reading/audio/20261205-2.mp3",
+   "audioKB": 336,
+   "link": "https://www.gutenberg.org/ebooks/35",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261205-3",
+   "date": "2026-12-05",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "For a good hour to come frequent reports shook the island, and balls kept crashing through the woods.",
+     "zh": ""
+    },
+    {
+     "en": "I moved from hiding-place to hiding-place, always pursued, or so it seemed to me, by these terrifying missiles.",
+     "zh": ""
+    },
+    {
+     "en": "But towards the end of the bombardment, though still I durst not venture in the direction of the stockade, where the balls fell oftenest, I had begun, in a manner, to pluck up my heart again, and after a long detour to the east, crept down among the shore-side trees.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 86,
+   "audio": "data/reading/audio/20261205-3.mp3",
+   "audioKB": 171,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261205-4",
+   "date": "2026-12-05",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“‘I am about to undertake that task; and it is on that account that I feel so many overwhelming terrors.",
+     "zh": ""
+    },
+    {
+     "en": "I tenderly love these friends; I have, unknown to them, been for many months in the habits of daily kindness towards them; but they believe that I wish to injure them, and it is that prejudice which I wish to overcome.’",
      "zh": ""
     }
    ],
    "glossary": [],
    "words": 61,
-   "audio": "data/reading/audio/20261203-1.mp3",
-   "audioKB": 122,
-   "link": "https://simple.wikipedia.org/wiki/Danville%2C_New_Hampshire",
+   "audio": "data/reading/audio/20261205-4.mp3",
+   "audioKB": 110,
+   "link": "https://www.gutenberg.org/ebooks/84",
    "aiAssisted": true
   },
   {
-   "id": "20261203-2",
-   "date": "2026-12-03",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
+   "id": "20261205-5",
+   "date": "2026-12-05",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Rammstein",
+   "title": "Pride and Prejudice（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Rammstein is a German Neue Deutsche Härte band formed in Berlin in 1994.",
+     "en": "“There is also one other person in the party,” he continued after a pause, “who more particularly wishes to be known to you.",
      "zh": ""
     },
     {
-     "en": "The band members are Till Lindemann, who is the singer; Richard Z.",
-     "zh": ""
-    },
-    {
-     "en": "Kruspe, who plays the lead guitar and is a backing singer; Paul H.",
-     "zh": ""
-    },
-    {
-     "en": "Landers, who plays the rhythm guitar and is also a backing singer; Oliver Riedel, who plays the bass; Christoph Schneider, who plays the drums and electronic musical instruments; and Christian Lorenz, who plays the keyboard.",
-     "zh": ""
-    },
-    {
-     "en": "They mostly sing in German, although they have made a couple of songs in the English, Spanish and Russian.",
+     "en": "Will you allow me, or do I ask too much, to introduce my sister to your acquaintance during your stay at Lambton?”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 92,
-   "audio": "data/reading/audio/20261203-2.mp3",
-   "audioKB": 199,
-   "link": "https://simple.wikipedia.org/wiki/Rammstein",
+   "words": 45,
+   "audio": "data/reading/audio/20261205-5.mp3",
+   "audioKB": 85,
+   "link": "https://www.gutenberg.org/ebooks/1342",
    "aiAssisted": true
   },
   {
-   "id": "20261203-3",
-   "date": "2026-12-03",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
+   "id": "20261205-6",
+   "date": "2026-12-05",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Night sky",
+   "title": "Alice's Adventures in Wonderland（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Night sky is the sky in the nighttime or astronomical twilight.",
-     "zh": ""
-    },
-    {
-     "en": "Often, in that time some astronomical objects appear on the sky that are not present in the daytime.",
-     "zh": ""
-    },
-    {
-     "en": "Such astronomical objects as Moon, stars, planets.",
-     "zh": ""
-    },
-    {
-     "en": "But you can see them only when the sky is clear, and if you are away from light pollution.",
+     "en": "“Well, perhaps you haven’t found it so yet,” said Alice; “but when you have to turn into a chrysalis—you will some day, you know—and then after that into a butterfly, I should think you’ll feel it a little queer, won’t you?”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 55,
-   "audio": "data/reading/audio/20261203-3.mp3",
-   "audioKB": 123,
-   "link": "https://simple.wikipedia.org/wiki/Night_sky",
+   "words": 41,
+   "audio": "data/reading/audio/20261205-6.mp3",
+   "audioKB": 74,
+   "link": "https://www.gutenberg.org/ebooks/11",
    "aiAssisted": true
   }
  ]
