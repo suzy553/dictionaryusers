@@ -1,223 +1,59 @@
 {
- "updated": "2026-12-07 03:31",
- "date": "2026-12-07",
+ "updated": "2026-12-08 07:44",
+ "date": "2026-12-08",
  "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261207-1",
-   "date": "2026-12-07",
+   "id": "20261208-1",
+   "date": "2026-12-08",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Dark Angel (American TV series)",
+   "title": "Pankration",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Dark Angel is an American science fiction television series created by James Cameron and Charles H.",
+     "en": "Pankration was a sport in Ancient Greece.",
      "zh": ""
     },
     {
-     "en": "Eglee, which ran from 2000 to 2002 on the FOX network.",
+     "en": "Eight of Pindar's odes were written in honor of pankratiasts.",
      "zh": ""
     },
     {
-     "en": "Dark Angel tells the story of the character of \"Max Guevara\" (X5-452), a genetically enhanced super-soldier, portrayed by Jessica Alba as an adult, and Geneva Locke as a child.",
+     "en": "The pankration was a form of wrestling with one difference: the athletes were allowed to use their fists.",
+     "zh": ""
+    },
+    {
+     "en": "They did not wear boxing thongs.",
+     "zh": ""
+    },
+    {
+     "en": "Kicking and hitting were allowed but biting and gouging an eye or soft spot with a thumb or finger were forbidden.",
+     "zh": ""
+    },
+    {
+     "en": "Umpires flogged athletes who violated these rules.",
+     "zh": ""
+    },
+    {
+     "en": "In spite of this punishment, violations often occurred.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 56,
-   "audio": "data/reading/audio/20261207-1.mp3",
-   "audioKB": 140,
-   "link": "https://simple.wikipedia.org/wiki/Dark_Angel_(American_TV_series)",
+   "words": 77,
+   "audio": "data/reading/audio/20261208-1.mp3",
+   "audioKB": 182,
+   "link": "https://simple.wikipedia.org/wiki/Pankration",
    "aiAssisted": true
   },
   {
-   "id": "20261207-2",
-   "date": "2026-12-07",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Dracula（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“We must consult as to what is to be done,” he said as we descended the stairs.",
-     "zh": ""
-    },
-    {
-     "en": "In the hall he opened the dining-room door, and we passed in, he closing the door carefully behind him.",
-     "zh": ""
-    },
-    {
-     "en": "The shutters had been opened, but the blinds were already down, with that obedience to the etiquette of death which the British woman of the lower classes always rigidly observes.",
-     "zh": ""
-    },
-    {
-     "en": "The room was, therefore, dimly dark.",
-     "zh": ""
-    },
-    {
-     "en": "It was, however, light enough for our purposes.",
-     "zh": ""
-    },
-    {
-     "en": "Van Helsing’s sternness was somewhat relieved by a look of perplexity.",
-     "zh": ""
-    },
-    {
-     "en": "He was evidently torturing his mind about something, so I waited for an instant, and he spoke:--",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 108,
-   "audio": "data/reading/audio/20261207-2.mp3",
-   "audioKB": 233,
-   "link": "https://www.gutenberg.org/ebooks/345",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261207-3",
-   "date": "2026-12-07",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Ontario Highway 4",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "King's Highway 4, also known as Highway 4, is a provincial highway in Ontario, Canada.",
-     "zh": ""
-    },
-    {
-     "en": "It starts at Highway 3 in Southwold.",
-     "zh": ""
-    },
-    {
-     "en": "It then continues northward until ending at Highway 8 in Clinton.",
-     "zh": ""
-    },
-    {
-     "en": "It is 100.8 kilometers long.",
-     "zh": ""
-    },
-    {
-     "en": "The highway passes through Elgin County, Middlesex County, and Huron County.",
-     "zh": ""
-    },
-    {
-     "en": "It also passes through the major cities of St.",
-     "zh": ""
-    },
-    {
-     "en": "Thomas and London.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 61,
-   "audio": "data/reading/audio/20261207-3.mp3",
-   "audioKB": 162,
-   "link": "https://simple.wikipedia.org/wiki/Ontario_Highway_4",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261207-4",
-   "date": "2026-12-07",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“I can hardly describe to you the effect of these books.",
-     "zh": ""
-    },
-    {
-     "en": "They produced in me an infinity of new images and feelings, that sometimes raised me to ecstasy, but more frequently sunk me into the lowest dejection.",
-     "zh": ""
-    },
-    {
-     "en": "In the _Sorrows of Werter_, besides the interest of its simple and affecting story, so many opinions are canvassed and so many lights thrown upon what had hitherto been to me obscure subjects that I found in it a never-ending source of speculation and astonishment.",
-     "zh": ""
-    },
-    {
-     "en": "The gentle and domestic manners it described, combined with lofty sentiments and feelings, which had for their object something out of self, accorded well with my experience among my protectors and with the wants which were for ever alive in my own bosom.",
-     "zh": ""
-    },
-    {
-     "en": "But I thought Werter himself a more divine being than I had ever beheld or imagined; his character contained no pretension, but it sank deep.",
-     "zh": ""
-    },
-    {
-     "en": "The disquisitions upon death and suicide were calculated to fill me with wonder.",
-     "zh": ""
-    },
-    {
-     "en": "I did not pretend to enter into the merits of the case, yet I inclined towards the opinions of the hero, whose extinction I wept, without precisely understanding it.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 192,
-   "audio": "data/reading/audio/20261207-4.mp3",
-   "audioKB": 395,
-   "link": "https://www.gutenberg.org/ebooks/84",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261207-5",
-   "date": "2026-12-07",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Treasure Island（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“Well, Jim,” says he, “just see the good that comes of being dainty in your food.",
-     "zh": ""
-    },
-    {
-     "en": "You’ve seen my snuff-box, haven’t you?",
-     "zh": ""
-    },
-    {
-     "en": "And you never saw me take snuff, the reason being that in my snuff-box I carry a piece of Parmesan cheese--a cheese made in Italy, very nutritious.",
-     "zh": ""
-    },
-    {
-     "en": "Well, that’s for Ben Gunn!”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 54,
-   "audio": "data/reading/audio/20261207-5.mp3",
-   "audioKB": 117,
-   "link": "https://www.gutenberg.org/ebooks/120",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261207-6",
-   "date": "2026-12-07",
+   "id": "20261208-2",
+   "date": "2026-12-08",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
@@ -228,23 +64,155 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "Alice thought she might as well go back, and see how the game was going on, as she heard the Queen’s voice in the distance, screaming with passion.",
+     "en": "The Queen’s argument was, that if something wasn’t done about it in less than no time she’d have everybody executed, all round.",
      "zh": ""
     },
     {
-     "en": "She had already heard her sentence three of the players to be executed for having missed their turns, and she did not like the look of things at all, as the game was in such confusion that she never knew whether it was her turn or not.",
-     "zh": ""
-    },
-    {
-     "en": "So she went in search of her hedgehog.",
+     "en": "(It was this last remark that had made the whole party look so grave and anxious.)",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 83,
-   "audio": "data/reading/audio/20261207-6.mp3",
-   "audioKB": 141,
+   "words": 38,
+   "audio": "data/reading/audio/20261208-2.mp3",
+   "audioKB": 74,
    "link": "https://www.gutenberg.org/ebooks/11",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261208-3",
+   "date": "2026-12-08",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "Hollywood Squares",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Hollywood Squares is an American television game show in which two contestants compete in a game of tic-tac-toe to win cash and prizes.",
+     "zh": ""
+    },
+    {
+     "en": "It piloted on NBC in 1965 and the regular series debuted in 1966 on the same network.",
+     "zh": ""
+    },
+    {
+     "en": "The board for the game is a 3 × 3 vertical stack of open-faced cubes, each occupied by a celebrity seated at a desk and facing the contestants.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 68,
+   "audio": "data/reading/audio/20261208-3.mp3",
+   "audioKB": 149,
+   "link": "https://simple.wikipedia.org/wiki/Hollywood_Squares",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261208-4",
+   "date": "2026-12-08",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Adventures of Sherlock Holmes（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Holmes laughed softly to himself and stretched himself out upon the cushioned seat.",
+     "zh": ""
+    },
+    {
+     "en": "“Both you and the coroner have been at some pains,” said he, “to single out the very strongest points in the young man’s favour.",
+     "zh": ""
+    },
+    {
+     "en": "Don’t you see that you alternately give him credit for having too much imagination and too little?",
+     "zh": ""
+    },
+    {
+     "en": "Too little, if he could not invent a cause of quarrel which would give him the sympathy of the jury; too much, if he evolved from his own inner consciousness anything so _outré_ as a dying reference to a rat, and the incident of the vanishing cloth.",
+     "zh": ""
+    },
+    {
+     "en": "No, sir, I shall approach this case from the point of view that what this young man says is true, and we shall see whither that hypothesis will lead us.",
+     "zh": ""
+    },
+    {
+     "en": "And now here is my pocket Petrarch, and not another word shall I say of this case until we are on the scene of action.",
+     "zh": ""
+    },
+    {
+     "en": "We lunch at Swindon, and I see that we shall be there in twenty minutes.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 171,
+   "audio": "data/reading/audio/20261208-4.mp3",
+   "audioKB": 316,
+   "link": "https://www.gutenberg.org/ebooks/1661",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261208-5",
+   "date": "2026-12-08",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "The latter part of his tale had kindled anew in me the anger that had died away while he narrated his peaceful life among the cottagers, and as he said this I could no longer suppress the rage that burned within me.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 42,
+   "audio": "data/reading/audio/20261208-5.mp3",
+   "audioKB": 70,
+   "link": "https://www.gutenberg.org/ebooks/84",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261208-6",
+   "date": "2026-12-08",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Little Women（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "For a moment Jo looked as if she would agree, for wild as the plan was, it just suited her.",
+     "zh": ""
+    },
+    {
+     "en": "She was tired of care and confinement, longed for change, and thoughts of her father blended temptingly with the novel charms of camps and hospitals, liberty and fun.",
+     "zh": ""
+    },
+    {
+     "en": "Her eyes kindled as they turned wistfully toward the window, but they fell on the old house opposite, and she shook her head with sorrowful decision.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 74,
+   "audio": "data/reading/audio/20261208-6.mp3",
+   "audioKB": 143,
+   "link": "https://www.gutenberg.org/ebooks/514",
    "aiAssisted": true
   }
  ]
