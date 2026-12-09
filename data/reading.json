@@ -1,167 +1,51 @@
 {
- "updated": "2026-12-08 07:44",
- "date": "2026-12-08",
+ "updated": "2026-12-09 06:46",
+ "date": "2026-12-09",
  "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261208-1",
-   "date": "2026-12-08",
+   "id": "20261209-1",
+   "date": "2026-12-09",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Pankration",
+   "title": "Santa Claus Conquers the Martians",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Pankration was a sport in Ancient Greece.",
+     "en": "Santa Claus Conquers the Martians (1964) is a science fiction children's movie.",
      "zh": ""
     },
     {
-     "en": "Eight of Pindar's odes were written in honor of pankratiasts.",
+     "en": "The movie is about Martians kidnapping Santa Claus so their children will have some fun.",
      "zh": ""
     },
     {
-     "en": "The pankration was a form of wrestling with one difference: the athletes were allowed to use their fists.",
+     "en": "It was directed by Nicholas Webster and stars John Call as Santa Claus.",
      "zh": ""
     },
     {
-     "en": "They did not wear boxing thongs.",
+     "en": "Pia Zadora plays a Martian child.",
      "zh": ""
     },
     {
-     "en": "Kicking and hitting were allowed but biting and gouging an eye or soft spot with a thumb or finger were forbidden.",
-     "zh": ""
-    },
-    {
-     "en": "Umpires flogged athletes who violated these rules.",
-     "zh": ""
-    },
-    {
-     "en": "In spite of this punishment, violations often occurred.",
+     "en": "The movie is considered one of the worst ever made.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 77,
-   "audio": "data/reading/audio/20261208-1.mp3",
-   "audioKB": 182,
-   "link": "https://simple.wikipedia.org/wiki/Pankration",
+   "words": 56,
+   "audio": "data/reading/audio/20261209-1.mp3",
+   "audioKB": 137,
+   "link": "https://simple.wikipedia.org/wiki/Santa_Claus_Conquers_the_Martians",
    "aiAssisted": true
   },
   {
-   "id": "20261208-2",
-   "date": "2026-12-08",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "The Queen’s argument was, that if something wasn’t done about it in less than no time she’d have everybody executed, all round.",
-     "zh": ""
-    },
-    {
-     "en": "(It was this last remark that had made the whole party look so grave and anxious.)",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 38,
-   "audio": "data/reading/audio/20261208-2.mp3",
-   "audioKB": 74,
-   "link": "https://www.gutenberg.org/ebooks/11",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261208-3",
-   "date": "2026-12-08",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Hollywood Squares",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Hollywood Squares is an American television game show in which two contestants compete in a game of tic-tac-toe to win cash and prizes.",
-     "zh": ""
-    },
-    {
-     "en": "It piloted on NBC in 1965 and the regular series debuted in 1966 on the same network.",
-     "zh": ""
-    },
-    {
-     "en": "The board for the game is a 3 × 3 vertical stack of open-faced cubes, each occupied by a celebrity seated at a desk and facing the contestants.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 68,
-   "audio": "data/reading/audio/20261208-3.mp3",
-   "audioKB": 149,
-   "link": "https://simple.wikipedia.org/wiki/Hollywood_Squares",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261208-4",
-   "date": "2026-12-08",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Adventures of Sherlock Holmes（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Holmes laughed softly to himself and stretched himself out upon the cushioned seat.",
-     "zh": ""
-    },
-    {
-     "en": "“Both you and the coroner have been at some pains,” said he, “to single out the very strongest points in the young man’s favour.",
-     "zh": ""
-    },
-    {
-     "en": "Don’t you see that you alternately give him credit for having too much imagination and too little?",
-     "zh": ""
-    },
-    {
-     "en": "Too little, if he could not invent a cause of quarrel which would give him the sympathy of the jury; too much, if he evolved from his own inner consciousness anything so _outré_ as a dying reference to a rat, and the incident of the vanishing cloth.",
-     "zh": ""
-    },
-    {
-     "en": "No, sir, I shall approach this case from the point of view that what this young man says is true, and we shall see whither that hypothesis will lead us.",
-     "zh": ""
-    },
-    {
-     "en": "And now here is my pocket Petrarch, and not another word shall I say of this case until we are on the scene of action.",
-     "zh": ""
-    },
-    {
-     "en": "We lunch at Swindon, and I see that we shall be there in twenty minutes.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 171,
-   "audio": "data/reading/audio/20261208-4.mp3",
-   "audioKB": 316,
-   "link": "https://www.gutenberg.org/ebooks/1661",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261208-5",
-   "date": "2026-12-08",
+   "id": "20261209-2",
+   "date": "2026-12-09",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
@@ -172,20 +56,100 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "The latter part of his tale had kindled anew in me the anger that had died away while he narrated his peaceful life among the cottagers, and as he said this I could no longer suppress the rage that burned within me.",
+     "en": "“But how was I to direct myself?",
+     "zh": ""
+    },
+    {
+     "en": "I knew that I must travel in a southwesterly direction to reach my destination, but the sun was my only guide.",
+     "zh": ""
+    },
+    {
+     "en": "I did not know the names of the towns that I was to pass through, nor could I ask information from a single human being; but I did not despair.",
+     "zh": ""
+    },
+    {
+     "en": "From you only could I hope for succour, although towards you I felt no sentiment but that of hatred.",
+     "zh": ""
+    },
+    {
+     "en": "Unfeeling, heartless creator!",
+     "zh": ""
+    },
+    {
+     "en": "You had endowed me with perceptions and passions and then cast me abroad an object for the scorn and horror of mankind.",
+     "zh": ""
+    },
+    {
+     "en": "But on you only had I any claim for pity and redress, and from you I determined to seek that justice which I vainly attempted to gain from any other being that wore the human form.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 42,
-   "audio": "data/reading/audio/20261208-5.mp3",
-   "audioKB": 70,
+   "words": 138,
+   "audio": "data/reading/audio/20261209-2.mp3",
+   "audioKB": 258,
    "link": "https://www.gutenberg.org/ebooks/84",
    "aiAssisted": true
   },
   {
-   "id": "20261208-6",
-   "date": "2026-12-08",
+   "id": "20261209-3",
+   "date": "2026-12-09",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Adventures of Sherlock Holmes（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“They seem to have been of a most interesting character—dummy bell-ropes, and ventilators which do not ventilate.",
+     "zh": ""
+    },
+    {
+     "en": "With your permission, Miss Stoner, we shall now carry our researches into the inner apartment.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 32,
+   "audio": "data/reading/audio/20261209-3.mp3",
+   "audioKB": 76,
+   "link": "https://www.gutenberg.org/ebooks/1661",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261209-4",
+   "date": "2026-12-09",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "At the same moment, another pirate grasped Hunter’s musket by the muzzle, wrenched it from his hands, plucked it through the loophole, and with one stunning blow, laid the poor fellow senseless on the floor.",
+     "zh": ""
+    },
+    {
+     "en": "Meanwhile a third, running unharmed all around the house, appeared suddenly in the doorway and fell with his cutlass on the doctor.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 57,
+   "audio": "data/reading/audio/20261209-4.mp3",
+   "audioKB": 115,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261209-5",
+   "date": "2026-12-09",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
@@ -196,23 +160,47 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "For a moment Jo looked as if she would agree, for wild as the plan was, it just suited her.",
+     "en": "March was herself again directly, read the message over, and stretched out her arms to her daughters, saying, in a tone they never forgot, “I shall go at once, but it may be too late.",
      "zh": ""
     },
     {
-     "en": "She was tired of care and confinement, longed for change, and thoughts of her father blended temptingly with the novel charms of camps and hospitals, liberty and fun.",
-     "zh": ""
-    },
-    {
-     "en": "Her eyes kindled as they turned wistfully toward the window, but they fell on the old house opposite, and she shook her head with sorrowful decision.",
+     "en": "Oh, children, children, help me to bear it!”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 74,
-   "audio": "data/reading/audio/20261208-6.mp3",
-   "audioKB": 143,
+   "words": 43,
+   "audio": "data/reading/audio/20261209-5.mp3",
+   "audioKB": 87,
    "link": "https://www.gutenberg.org/ebooks/514",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261209-6",
+   "date": "2026-12-09",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Pride and Prejudice（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Elizabeth was excessively disappointed: she had set her heart on seeing the Lakes; and still thought there might have been time enough.",
+     "zh": ""
+    },
+    {
+     "en": "But it was her business to be satisfied--and certainly her temper to be happy; and all was soon right again.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 42,
+   "audio": "data/reading/audio/20261209-6.mp3",
+   "audioKB": 81,
+   "link": "https://www.gutenberg.org/ebooks/1342",
    "aiAssisted": true
   }
  ]
