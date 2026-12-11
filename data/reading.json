@@ -1,103 +1,139 @@
 {
- "updated": "2026-12-10 10:25",
- "date": "2026-12-10",
- "source": "Project Gutenberg",
+ "updated": "2026-12-11 11:35",
+ "date": "2026-12-11",
+ "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261210-1",
-   "date": "2026-12-10",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
+   "id": "20261211-1",
+   "date": "2026-12-11",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Frankenstein（选段）",
+   "title": "Usenet",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“I did confess, but I confessed a lie.",
+     "en": "Usenet is a type of discussion system on computers.",
      "zh": ""
     },
     {
-     "en": "I confessed, that I might obtain absolution; but now that falsehood lies heavier at my heart than all my other sins.",
+     "en": "It was created from the Unix-to-Unix Copy (UUCP) dial-up network architecture.",
      "zh": ""
     },
     {
-     "en": "The God of heaven forgive me!",
+     "en": "Tom Truscott and Jim Ellis began the idea in 1979.",
      "zh": ""
     },
     {
-     "en": "Ever since I was condemned, my confessor has besieged me; he threatened and menaced, until I almost began to think that I was the monster that he said I was.",
+     "en": "The system was created in 1980.",
      "zh": ""
     },
     {
-     "en": "He threatened excommunication and hell fire in my last moments if I continued obdurate.",
+     "en": "People read and post messages to one or more categories.",
      "zh": ""
     },
     {
-     "en": "Dear lady, I had none to support me; all looked on me as a wretch doomed to ignominy and perdition.",
+     "en": "These categories are called newsgroups.",
      "zh": ""
     },
     {
-     "en": "What could I do?",
+     "en": "Usenet is similar to a bulletin board system (BBS) in many ways.",
      "zh": ""
     },
     {
-     "en": "In an evil hour I subscribed to a lie; and now only am I truly miserable.”",
+     "en": "It is the precursor to Internet forums.",
+     "zh": ""
+    },
+    {
+     "en": "Discussions are threaded but posts are stored in order of when they were posted.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 119,
-   "audio": "data/reading/audio/20261210-1.mp3",
-   "audioKB": 246,
-   "link": "https://www.gutenberg.org/ebooks/84",
+   "words": 84,
+   "audio": "data/reading/audio/20261211-1.mp3",
+   "audioKB": 225,
+   "link": "https://simple.wikipedia.org/wiki/Usenet",
    "aiAssisted": true
   },
   {
-   "id": "20261210-2",
-   "date": "2026-12-10",
+   "id": "20261211-2",
+   "date": "2026-12-11",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
+   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Little Women（选段）",
+   "title": "The Adventures of Sherlock Holmes（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "In my last I told you about our London visit, how kind the Vaughns were, and what pleasant parties they made for us.",
+     "en": "“Well, of course it was obvious from the first that this Mr.",
      "zh": ""
     },
     {
-     "en": "I enjoyed the trips to Hampton Court and the Kensington Museum more than anything else, for at Hampton I saw Raphael’s cartoons, and at the Museum, rooms full of pictures by Turner, Lawrence, Reynolds, Hogarth, and the other great creatures.",
+     "en": "Hosmer Angel must have some strong object for his curious conduct, and it was equally clear that the only man who really profited by the incident, as far as we could see, was the stepfather.",
      "zh": ""
     },
     {
-     "en": "The day in Richmond Park was charming, for we had a regular English picnic, and I had more splendid oaks and groups of deer than I could copy, also heard a nightingale, and saw larks go up.",
+     "en": "Then the fact that the two men were never together, but that the one always appeared when the other was away, was suggestive.",
      "zh": ""
     },
     {
-     "en": "We ‘did’ London to our heart’s content, thanks to Fred and Frank, and were sorry to go away, for though English people are slow to take you in, when they once make up their minds to do it they cannot be outdone in hospitality, I think.",
+     "en": "So were the tinted spectacles and the curious voice, which both hinted at a disguise, as did the bushy whiskers.",
      "zh": ""
     },
     {
-     "en": "The Vaughns hope to meet us in Rome next winter, and I shall be dreadfully disappointed if they don’t, for Grace and I are great friends, and the boys very nice fellows, especially Fred.",
+     "en": "My suspicions were all confirmed by his peculiar action in typewriting his signature, which, of course, inferred that his handwriting was so familiar to her that she would recognise even the smallest sample of it.",
+     "zh": ""
+    },
+    {
+     "en": "You see all these isolated facts, together with many minor ones, all pointed in the same direction.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 180,
-   "audio": "data/reading/audio/20261210-2.mp3",
-   "audioKB": 338,
-   "link": "https://www.gutenberg.org/ebooks/514",
+   "words": 142,
+   "audio": "data/reading/audio/20261211-2.mp3",
+   "audioKB": 284,
+   "link": "https://www.gutenberg.org/ebooks/1661",
    "aiAssisted": true
   },
   {
-   "id": "20261210-3",
-   "date": "2026-12-10",
+   "id": "20261211-3",
+   "date": "2026-12-11",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "Concours Advance",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "In France, the concours Advance is a test to access four main engineering colleges:École pour l'informatique et les techniques avancées for computer science and software engineering ;\nÉcole spéciale de mécanique et électricité for energy ;\nInstitut Polytechnique des Sciences Avancées for aeronautical and aerospace engineering.",
+     "zh": ""
+    },
+    {
+     "en": "Sup'Biotech for biotechnology.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 49,
+   "audio": "data/reading/audio/20261211-3.mp3",
+   "audioKB": 150,
+   "link": "https://simple.wikipedia.org/wiki/Concours_Advance",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261211-4",
+   "date": "2026-12-11",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Bram Stoker · Dracula · Project Gutenberg",
@@ -108,52 +144,100 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "_29 September._--I was so absorbed in that wonderful diary of Jonathan Harker and that other of his wife that I let the time run on without thinking.",
+     "en": "“All day I waited to hear from him, but he did not send me anything, not even a blow-fly, and when the moon got up I was pretty angry with him.",
      "zh": ""
     },
     {
-     "en": "Harker was not down when the maid came to announce dinner, so I said: “She is possibly tired; let dinner wait an hour,” and I went on with my work.",
+     "en": "When he slid in through the window, though it was shut, and did not even knock, I got mad with him.",
      "zh": ""
     },
     {
-     "en": "I had just finished Mrs.",
+     "en": "He sneered at me, and his white face looked out of the mist with his red eyes gleaming, and he went on as though he owned the whole place, and I was no one.",
      "zh": ""
     },
     {
-     "en": "Harker’s diary, when she came in.",
+     "en": "He didn’t even smell the same as he went by me.",
      "zh": ""
     },
     {
-     "en": "She looked sweetly pretty, but very sad, and her eyes were flushed with crying.",
+     "en": "I couldn’t hold him.",
      "zh": ""
     },
     {
-     "en": "This somehow moved me much.",
+     "en": "I thought that, somehow, Mrs.",
      "zh": ""
     },
     {
-     "en": "Of late I have had cause for tears, God knows!",
-     "zh": ""
-    },
-    {
-     "en": "but the relief of them was denied me; and now the sight of those sweet eyes, brightened with recent tears, went straight to my heart.",
-     "zh": ""
-    },
-    {
-     "en": "So I said as gently as I could:--",
+     "en": "Harker had come into the room.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 130,
-   "audio": "data/reading/audio/20261210-3.mp3",
-   "audioKB": 267,
+   "words": 112,
+   "audio": "data/reading/audio/20261211-4.mp3",
+   "audioKB": 194,
    "link": "https://www.gutenberg.org/ebooks/345",
    "aiAssisted": true
   },
   {
-   "id": "20261210-4",
-   "date": "2026-12-10",
+   "id": "20261211-5",
+   "date": "2026-12-11",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "As he said this he led the way across the ice; I followed.",
+     "zh": ""
+    },
+    {
+     "en": "My heart was full, and I did not answer him, but as I proceeded, I weighed the various arguments that he had used and determined at least to listen to his tale.",
+     "zh": ""
+    },
+    {
+     "en": "I was partly urged by curiosity, and compassion confirmed my resolution.",
+     "zh": ""
+    },
+    {
+     "en": "I had hitherto supposed him to be the murderer of my brother, and I eagerly sought a confirmation or denial of this opinion.",
+     "zh": ""
+    },
+    {
+     "en": "For the first time, also, I felt what the duties of a creator towards his creature were, and that I ought to render him happy before I complained of his wickedness.",
+     "zh": ""
+    },
+    {
+     "en": "These motives urged me to comply with his demand.",
+     "zh": ""
+    },
+    {
+     "en": "We crossed the ice, therefore, and ascended the opposite rock.",
+     "zh": ""
+    },
+    {
+     "en": "The air was cold, and the rain again began to descend; we entered the hut, the fiend with an air of exultation, I with a heavy heart and depressed spirits.",
+     "zh": ""
+    },
+    {
+     "en": "But I consented to listen, and seating myself by the fire which my odious companion had lighted, he thus began his tale.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 181,
+   "audio": "data/reading/audio/20261211-5.mp3",
+   "audioKB": 359,
+   "link": "https://www.gutenberg.org/ebooks/84",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261211-6",
+   "date": "2026-12-11",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
@@ -164,91 +248,23 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "They had now entered a beautiful walk by the side of the water, and every step was bringing forward a nobler fall of ground, or a finer reach of the woods to which they were approaching: but it was some time before Elizabeth was sensible of any of it; and, though she answered mechanically to the repeated appeals of her uncle and aunt, and seemed to direct her eyes to such objects as they pointed out, she distinguished no part of the scene.",
+     "en": "Charlotte had hardly time to answer before they were joined by Kitty, who came to tell the same news; and no sooner had they entered the breakfast-room, where Mrs.",
      "zh": ""
     },
     {
-     "en": "Her thoughts were all fixed on that one spot of Pemberley House, whichever it might be, where Mr.",
+     "en": "Bennet was alone, than she likewise began on the subject, calling on Miss Lucas for her compassion, and entreating her to persuade her friend Lizzy to comply with the wishes of her family.",
      "zh": ""
     },
     {
-     "en": "She longed to know what at that moment was passing in his mind; in what manner he thought of her, and whether, in defiance of everything, she was still dear to him.",
-     "zh": ""
-    },
-    {
-     "en": "Perhaps he had been civil only because he felt himself at ease; yet there had been _that_ in his voice, which was not like ease.",
-     "zh": ""
-    },
-    {
-     "en": "Whether he had felt more of pain or of pleasure in seeing her, she could not tell, but he certainly had not seen her with composure.",
+     "en": "“Pray do, my dear Miss Lucas,” she added, in a melancholy tone; “for nobody is on my side, nobody takes part with me; I am cruelly used, nobody feels for my poor nerves.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 184,
-   "audio": "data/reading/audio/20261210-4.mp3",
-   "audioKB": 322,
+   "words": 95,
+   "audio": "data/reading/audio/20261211-6.mp3",
+   "audioKB": 184,
    "link": "https://www.gutenberg.org/ebooks/1342",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261210-5",
-   "date": "2026-12-10",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "This was not an encouraging opening for a conversation.",
-     "zh": ""
-    },
-    {
-     "en": "Alice replied, rather shyly, “I—I hardly know, sir, just at present—at least I know who I _was_ when I got up this morning, but I think I must have been changed several times since then.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 44,
-   "audio": "data/reading/audio/20261210-5.mp3",
-   "audioKB": 99,
-   "link": "https://www.gutenberg.org/ebooks/11",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261210-6",
-   "date": "2026-12-10",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Treasure Island（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Long John answered for himself.",
-     "zh": ""
-    },
-    {
-     "en": "These poor lads have chosen me cap’n, after your desertion, sir”--laying a particular emphasis upon the word “desertion.” “We’re willing to submit, if we can come to terms, and no bones about it.",
-     "zh": ""
-    },
-    {
-     "en": "All I ask is your word, Cap’n Smollett, to let me safe and sound out of this here stockade, and one minute to get out o’ shot before a gun is fired.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 70,
-   "audio": "data/reading/audio/20261210-6.mp3",
-   "audioKB": 146,
-   "link": "https://www.gutenberg.org/ebooks/120",
    "aiAssisted": true
   }
  ]
