@@ -1,67 +1,171 @@
 {
- "updated": "2026-12-11 11:35",
- "date": "2026-12-11",
+ "updated": "2026-12-12 11:52",
+ "date": "2026-12-12",
  "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261211-1",
-   "date": "2026-12-11",
+   "id": "20261212-1",
+   "date": "2026-12-12",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Usenet",
+   "title": "Extrajudicial killing",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Usenet is a type of discussion system on computers.",
+     "en": "An extrajudicial killing is the killing of a person without waiting for the result of a state trial.",
      "zh": ""
     },
     {
-     "en": "It was created from the Unix-to-Unix Copy (UUCP) dial-up network architecture.",
+     "en": "Extrajudicial killings happen in states which either have laws favoring them, or where the state condones the killing.",
      "zh": ""
     },
     {
-     "en": "Tom Truscott and Jim Ellis began the idea in 1979.",
+     "en": "An example might be that someone is suspected of having done something which dishonors the family.",
      "zh": ""
     },
     {
-     "en": "The system was created in 1980.",
+     "en": "Killing the person might be a way to keep the family in good standing.",
      "zh": ""
     },
     {
-     "en": "People read and post messages to one or more categories.",
-     "zh": ""
-    },
-    {
-     "en": "These categories are called newsgroups.",
-     "zh": ""
-    },
-    {
-     "en": "Usenet is similar to a bulletin board system (BBS) in many ways.",
-     "zh": ""
-    },
-    {
-     "en": "It is the precursor to Internet forums.",
-     "zh": ""
-    },
-    {
-     "en": "Discussions are threaded but posts are stored in order of when they were posted.",
+     "en": "The state might have laws that do not see this as murder, so the killers will not get a harsh sentence, or they will go unpunished altogether.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 84,
-   "audio": "data/reading/audio/20261211-1.mp3",
-   "audioKB": 225,
-   "link": "https://simple.wikipedia.org/wiki/Usenet",
+   "words": 93,
+   "audio": "data/reading/audio/20261212-1.mp3",
+   "audioKB": 183,
+   "link": "https://simple.wikipedia.org/wiki/Extrajudicial_killing",
    "aiAssisted": true
   },
   {
-   "id": "20261211-2",
-   "date": "2026-12-11",
+   "id": "20261212-2",
+   "date": "2026-12-12",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "It never occurred to us to doubt Jim Hawkins, but we were alarmed for his safety.",
+     "zh": ""
+    },
+    {
+     "en": "With the men in the temper they were in, it seemed an even chance if we should see the lad again.",
+     "zh": ""
+    },
+    {
+     "en": "The pitch was bubbling in the seams; the nasty stench of the place turned me sick; if ever a man smelt fever and dysentery, it was in that abominable anchorage.",
+     "zh": ""
+    },
+    {
+     "en": "The six scoundrels were sitting grumbling under a sail in the forecastle; ashore we could see the gigs made fast and a man sitting in each, hard by where the river runs in.",
+     "zh": ""
+    },
+    {
+     "en": "One of them was whistling “Lillibullero.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 106,
+   "audio": "data/reading/audio/20261212-2.mp3",
+   "audioKB": 196,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261212-3",
+   "date": "2026-12-12",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "Robert Kocharian",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Robert Kocharian is the president of Armenia.",
+     "zh": ""
+    },
+    {
+     "en": "He is the second president Armenia has had since it left the Soviet Union.",
+     "zh": ""
+    },
+    {
+     "en": "On August 31 1954 Robert Kocharian was born in Nagorno-Karabakh, in the city of Stepanakert.",
+     "zh": ""
+    },
+    {
+     "en": "As president of Armenia, Kocharian has been talking to the president of Azerbaijan, Ilham Aliyev, about what to do with the land of Nagorno-Karabakh, which the two countries had a war over.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 68,
+   "audio": "data/reading/audio/20261212-3.mp3",
+   "audioKB": 162,
+   "link": "https://simple.wikipedia.org/wiki/Robert_Kocharian",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261212-4",
+   "date": "2026-12-12",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Time Machine（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Well, one very hot morning—my fourth, I think—as I was seeking shelter from the heat and glare in a colossal ruin near the great house where I slept and fed, there happened this strange thing.",
+     "zh": ""
+    },
+    {
+     "en": "Clambering among these heaps of masonry, I found a narrow gallery, whose end and side windows were blocked by fallen masses of stone.",
+     "zh": ""
+    },
+    {
+     "en": "By contrast with the brilliancy outside, it seemed at first impenetrably dark to me.",
+     "zh": ""
+    },
+    {
+     "en": "I entered it groping, for the change from light to blackness made spots of colour swim before me.",
+     "zh": ""
+    },
+    {
+     "en": "Suddenly I halted spellbound.",
+     "zh": ""
+    },
+    {
+     "en": "A pair of eyes, luminous by reflection against the daylight without, was watching me out of the darkness.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 112,
+   "audio": "data/reading/audio/20261212-4.mp3",
+   "audioKB": 239,
+   "link": "https://www.gutenberg.org/ebooks/35",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261212-5",
+   "date": "2026-12-12",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
@@ -72,199 +176,87 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Well, of course it was obvious from the first that this Mr.",
+     "en": "“One day a gold convoy came down from Ballarat to Melbourne, and we lay in wait for it and attacked it.",
      "zh": ""
     },
     {
-     "en": "Hosmer Angel must have some strong object for his curious conduct, and it was equally clear that the only man who really profited by the incident, as far as we could see, was the stepfather.",
+     "en": "There were six troopers and six of us, so it was a close thing, but we emptied four of their saddles at the first volley.",
      "zh": ""
     },
     {
-     "en": "Then the fact that the two men were never together, but that the one always appeared when the other was away, was suggestive.",
+     "en": "Three of our boys were killed, however, before we got the swag.",
      "zh": ""
     },
     {
-     "en": "So were the tinted spectacles and the curious voice, which both hinted at a disguise, as did the bushy whiskers.",
+     "en": "I put my pistol to the head of the wagon-driver, who was this very man McCarthy.",
      "zh": ""
     },
     {
-     "en": "My suspicions were all confirmed by his peculiar action in typewriting his signature, which, of course, inferred that his handwriting was so familiar to her that she would recognise even the smallest sample of it.",
+     "en": "I wish to the Lord that I had shot him then, but I spared him, though I saw his wicked little eyes fixed on my face, as though to remember every feature.",
      "zh": ""
     },
     {
-     "en": "You see all these isolated facts, together with many minor ones, all pointed in the same direction.”",
+     "en": "We got away with the gold, became wealthy men, and made our way over to England without being suspected.",
+     "zh": ""
+    },
+    {
+     "en": "There I parted from my old pals and determined to settle down to a quiet and respectable life.",
+     "zh": ""
+    },
+    {
+     "en": "I bought this estate, which chanced to be in the market, and I set myself to do a little good with my money, to make up for the way in which I had earned it.",
+     "zh": ""
+    },
+    {
+     "en": "I married, too, and though my wife died young she left me my dear little Alice.",
+     "zh": ""
+    },
+    {
+     "en": "Even when she was just a baby her wee hand seemed to lead me down the right path as nothing else had ever done.",
+     "zh": ""
+    },
+    {
+     "en": "In a word, I turned over a new leaf and did my best to make up for the past.",
+     "zh": ""
+    },
+    {
+     "en": "All was going well when McCarthy laid his grip upon me.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 142,
-   "audio": "data/reading/audio/20261211-2.mp3",
-   "audioKB": 284,
+   "words": 248,
+   "audio": "data/reading/audio/20261212-5.mp3",
+   "audioKB": 433,
    "link": "https://www.gutenberg.org/ebooks/1661",
    "aiAssisted": true
   },
   {
-   "id": "20261211-3",
-   "date": "2026-12-11",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Concours Advance",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "In France, the concours Advance is a test to access four main engineering colleges:École pour l'informatique et les techniques avancées for computer science and software engineering ;\nÉcole spéciale de mécanique et électricité for energy ;\nInstitut Polytechnique des Sciences Avancées for aeronautical and aerospace engineering.",
-     "zh": ""
-    },
-    {
-     "en": "Sup'Biotech for biotechnology.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 49,
-   "audio": "data/reading/audio/20261211-3.mp3",
-   "audioKB": 150,
-   "link": "https://simple.wikipedia.org/wiki/Concours_Advance",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261211-4",
-   "date": "2026-12-11",
+   "id": "20261212-6",
+   "date": "2026-12-12",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
+   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Dracula（选段）",
+   "title": "Little Women（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“All day I waited to hear from him, but he did not send me anything, not even a blow-fly, and when the moon got up I was pretty angry with him.",
+     "en": "“Don’t be frightened, I guess I shan’t have it badly.",
      "zh": ""
     },
     {
-     "en": "When he slid in through the window, though it was shut, and did not even knock, I got mad with him.",
-     "zh": ""
-    },
-    {
-     "en": "He sneered at me, and his white face looked out of the mist with his red eyes gleaming, and he went on as though he owned the whole place, and I was no one.",
-     "zh": ""
-    },
-    {
-     "en": "He didn’t even smell the same as he went by me.",
-     "zh": ""
-    },
-    {
-     "en": "I couldn’t hold him.",
-     "zh": ""
-    },
-    {
-     "en": "I thought that, somehow, Mrs.",
-     "zh": ""
-    },
-    {
-     "en": "Harker had come into the room.”",
+     "en": "I looked in Mother’s book, and saw that it begins with headache, sore throat, and queer feelings like mine, so I did take some belladonna, and I feel better,” said Beth, laying her cold hands on her hot forehead and trying to look well.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 112,
-   "audio": "data/reading/audio/20261211-4.mp3",
-   "audioKB": 194,
-   "link": "https://www.gutenberg.org/ebooks/345",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261211-5",
-   "date": "2026-12-11",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "As he said this he led the way across the ice; I followed.",
-     "zh": ""
-    },
-    {
-     "en": "My heart was full, and I did not answer him, but as I proceeded, I weighed the various arguments that he had used and determined at least to listen to his tale.",
-     "zh": ""
-    },
-    {
-     "en": "I was partly urged by curiosity, and compassion confirmed my resolution.",
-     "zh": ""
-    },
-    {
-     "en": "I had hitherto supposed him to be the murderer of my brother, and I eagerly sought a confirmation or denial of this opinion.",
-     "zh": ""
-    },
-    {
-     "en": "For the first time, also, I felt what the duties of a creator towards his creature were, and that I ought to render him happy before I complained of his wickedness.",
-     "zh": ""
-    },
-    {
-     "en": "These motives urged me to comply with his demand.",
-     "zh": ""
-    },
-    {
-     "en": "We crossed the ice, therefore, and ascended the opposite rock.",
-     "zh": ""
-    },
-    {
-     "en": "The air was cold, and the rain again began to descend; we entered the hut, the fiend with an air of exultation, I with a heavy heart and depressed spirits.",
-     "zh": ""
-    },
-    {
-     "en": "But I consented to listen, and seating myself by the fire which my odious companion had lighted, he thus began his tale.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 181,
-   "audio": "data/reading/audio/20261211-5.mp3",
-   "audioKB": 359,
-   "link": "https://www.gutenberg.org/ebooks/84",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261211-6",
-   "date": "2026-12-11",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Pride and Prejudice（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Charlotte had hardly time to answer before they were joined by Kitty, who came to tell the same news; and no sooner had they entered the breakfast-room, where Mrs.",
-     "zh": ""
-    },
-    {
-     "en": "Bennet was alone, than she likewise began on the subject, calling on Miss Lucas for her compassion, and entreating her to persuade her friend Lizzy to comply with the wishes of her family.",
-     "zh": ""
-    },
-    {
-     "en": "“Pray do, my dear Miss Lucas,” she added, in a melancholy tone; “for nobody is on my side, nobody takes part with me; I am cruelly used, nobody feels for my poor nerves.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 95,
-   "audio": "data/reading/audio/20261211-6.mp3",
-   "audioKB": 184,
-   "link": "https://www.gutenberg.org/ebooks/1342",
+   "words": 54,
+   "audio": "data/reading/audio/20261212-6.mp3",
+   "audioKB": 103,
+   "link": "https://www.gutenberg.org/ebooks/514",
    "aiAssisted": true
   }
  ]
