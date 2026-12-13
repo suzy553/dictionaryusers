@@ -1,171 +1,11 @@
 {
- "updated": "2026-12-12 11:52",
- "date": "2026-12-12",
- "source": "Project Gutenberg / Simple Wikipedia",
+ "updated": "2026-12-13 09:41",
+ "date": "2026-12-13",
+ "source": "Project Gutenberg",
  "items": [
   {
-   "id": "20261212-1",
-   "date": "2026-12-12",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Extrajudicial killing",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "An extrajudicial killing is the killing of a person without waiting for the result of a state trial.",
-     "zh": ""
-    },
-    {
-     "en": "Extrajudicial killings happen in states which either have laws favoring them, or where the state condones the killing.",
-     "zh": ""
-    },
-    {
-     "en": "An example might be that someone is suspected of having done something which dishonors the family.",
-     "zh": ""
-    },
-    {
-     "en": "Killing the person might be a way to keep the family in good standing.",
-     "zh": ""
-    },
-    {
-     "en": "The state might have laws that do not see this as murder, so the killers will not get a harsh sentence, or they will go unpunished altogether.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 93,
-   "audio": "data/reading/audio/20261212-1.mp3",
-   "audioKB": 183,
-   "link": "https://simple.wikipedia.org/wiki/Extrajudicial_killing",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261212-2",
-   "date": "2026-12-12",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Treasure Island（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "It never occurred to us to doubt Jim Hawkins, but we were alarmed for his safety.",
-     "zh": ""
-    },
-    {
-     "en": "With the men in the temper they were in, it seemed an even chance if we should see the lad again.",
-     "zh": ""
-    },
-    {
-     "en": "The pitch was bubbling in the seams; the nasty stench of the place turned me sick; if ever a man smelt fever and dysentery, it was in that abominable anchorage.",
-     "zh": ""
-    },
-    {
-     "en": "The six scoundrels were sitting grumbling under a sail in the forecastle; ashore we could see the gigs made fast and a man sitting in each, hard by where the river runs in.",
-     "zh": ""
-    },
-    {
-     "en": "One of them was whistling “Lillibullero.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 106,
-   "audio": "data/reading/audio/20261212-2.mp3",
-   "audioKB": 196,
-   "link": "https://www.gutenberg.org/ebooks/120",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261212-3",
-   "date": "2026-12-12",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Robert Kocharian",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Robert Kocharian is the president of Armenia.",
-     "zh": ""
-    },
-    {
-     "en": "He is the second president Armenia has had since it left the Soviet Union.",
-     "zh": ""
-    },
-    {
-     "en": "On August 31 1954 Robert Kocharian was born in Nagorno-Karabakh, in the city of Stepanakert.",
-     "zh": ""
-    },
-    {
-     "en": "As president of Armenia, Kocharian has been talking to the president of Azerbaijan, Ilham Aliyev, about what to do with the land of Nagorno-Karabakh, which the two countries had a war over.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 68,
-   "audio": "data/reading/audio/20261212-3.mp3",
-   "audioKB": 162,
-   "link": "https://simple.wikipedia.org/wiki/Robert_Kocharian",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261212-4",
-   "date": "2026-12-12",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Time Machine（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“Well, one very hot morning—my fourth, I think—as I was seeking shelter from the heat and glare in a colossal ruin near the great house where I slept and fed, there happened this strange thing.",
-     "zh": ""
-    },
-    {
-     "en": "Clambering among these heaps of masonry, I found a narrow gallery, whose end and side windows were blocked by fallen masses of stone.",
-     "zh": ""
-    },
-    {
-     "en": "By contrast with the brilliancy outside, it seemed at first impenetrably dark to me.",
-     "zh": ""
-    },
-    {
-     "en": "I entered it groping, for the change from light to blackness made spots of colour swim before me.",
-     "zh": ""
-    },
-    {
-     "en": "Suddenly I halted spellbound.",
-     "zh": ""
-    },
-    {
-     "en": "A pair of eyes, luminous by reflection against the daylight without, was watching me out of the darkness.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 112,
-   "audio": "data/reading/audio/20261212-4.mp3",
-   "audioKB": 239,
-   "link": "https://www.gutenberg.org/ebooks/35",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261212-5",
-   "date": "2026-12-12",
+   "id": "20261213-1",
+   "date": "2026-12-13",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
@@ -176,64 +16,24 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“One day a gold convoy came down from Ballarat to Melbourne, and we lay in wait for it and attacked it.",
+     "en": "I was inclined to think at one time that he knew who had done it and was screening him or her, but I am convinced now that he is as puzzled as everyone else.",
      "zh": ""
     },
     {
-     "en": "There were six troopers and six of us, so it was a close thing, but we emptied four of their saddles at the first volley.",
-     "zh": ""
-    },
-    {
-     "en": "Three of our boys were killed, however, before we got the swag.",
-     "zh": ""
-    },
-    {
-     "en": "I put my pistol to the head of the wagon-driver, who was this very man McCarthy.",
-     "zh": ""
-    },
-    {
-     "en": "I wish to the Lord that I had shot him then, but I spared him, though I saw his wicked little eyes fixed on my face, as though to remember every feature.",
-     "zh": ""
-    },
-    {
-     "en": "We got away with the gold, became wealthy men, and made our way over to England without being suspected.",
-     "zh": ""
-    },
-    {
-     "en": "There I parted from my old pals and determined to settle down to a quiet and respectable life.",
-     "zh": ""
-    },
-    {
-     "en": "I bought this estate, which chanced to be in the market, and I set myself to do a little good with my money, to make up for the way in which I had earned it.",
-     "zh": ""
-    },
-    {
-     "en": "I married, too, and though my wife died young she left me my dear little Alice.",
-     "zh": ""
-    },
-    {
-     "en": "Even when she was just a baby her wee hand seemed to lead me down the right path as nothing else had ever done.",
-     "zh": ""
-    },
-    {
-     "en": "In a word, I turned over a new leaf and did my best to make up for the past.",
-     "zh": ""
-    },
-    {
-     "en": "All was going well when McCarthy laid his grip upon me.",
+     "en": "He is not a very quick-witted youth, though comely to look at and, I should think, sound at heart.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 248,
-   "audio": "data/reading/audio/20261212-5.mp3",
-   "audioKB": 433,
+   "words": 53,
+   "audio": "data/reading/audio/20261213-1.mp3",
+   "audioKB": 86,
    "link": "https://www.gutenberg.org/ebooks/1661",
    "aiAssisted": true
   },
   {
-   "id": "20261212-6",
-   "date": "2026-12-12",
+   "id": "20261213-2",
+   "date": "2026-12-13",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
@@ -244,19 +44,163 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Don’t be frightened, I guess I shan’t have it badly.",
+     "en": "“You’re an artful little puss to flatter and wheedle your cross old sister in that way.",
      "zh": ""
     },
     {
-     "en": "I looked in Mother’s book, and saw that it begins with headache, sore throat, and queer feelings like mine, so I did take some belladonna, and I feel better,” said Beth, laying her cold hands on her hot forehead and trying to look well.",
+     "en": "The idea of my being aristocratic and well-bred, and your being afraid to go anywhere alone!",
+     "zh": ""
+    },
+    {
+     "en": "I don’t know which is the most absurd.",
+     "zh": ""
+    },
+    {
+     "en": "Well, I’ll go if I must, and do my best.",
+     "zh": ""
+    },
+    {
+     "en": "You shall be commander of the expedition, and I’ll obey blindly, will that satisfy you?” said Jo, with a sudden change from perversity to lamblike submission.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 54,
-   "audio": "data/reading/audio/20261212-6.mp3",
-   "audioKB": 103,
+   "words": 76,
+   "audio": "data/reading/audio/20261213-2.mp3",
+   "audioKB": 157,
    "link": "https://www.gutenberg.org/ebooks/514",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261213-3",
+   "date": "2026-12-13",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Alice's Adventures in Wonderland（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "The table was a large one, but the three were all crowded together at one corner of it: “No room!",
+     "zh": ""
+    },
+    {
+     "en": "No room!” they cried out when they saw Alice coming.",
+     "zh": ""
+    },
+    {
+     "en": "“There’s _plenty_ of room!” said Alice indignantly, and she sat down in a large arm-chair at one end of the table.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 51,
+   "audio": "data/reading/audio/20261213-3.mp3",
+   "audioKB": 108,
+   "link": "https://www.gutenberg.org/ebooks/11",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261213-4",
+   "date": "2026-12-13",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "I spoke with a little heat, thinking of the bloody dirk he had hidden in his pocket and designed, in his ill thoughts, to end me with.",
+     "zh": ""
+    },
+    {
+     "en": "He, for his part, took a great draught of the wine and spoke with the most unusual solemnity.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 45,
+   "audio": "data/reading/audio/20261213-4.mp3",
+   "audioKB": 81,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261213-5",
+   "date": "2026-12-13",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Dracula（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“’Ittin’ of them over the ’ead with a pole is one way; scratchin’ of their hears is another, when gents as is flush wants a bit of a show-orf to their gals.",
+     "zh": ""
+    },
+    {
+     "en": "I don’t so much mind the fust--the ’ittin’ with a pole afore I chucks in their dinner; but I waits till they’ve ’ad their sherry and kawffee, so to speak, afore I tries on with the ear-scratchin’.",
+     "zh": ""
+    },
+    {
+     "en": "Mind you,” he added philosophically, “there’s a deal of the same nature in us as in them theer animiles.",
+     "zh": ""
+    },
+    {
+     "en": "Here’s you a-comin’ and arskin’ of me questions about my business, and I that grumpy-like that only for your bloomin’ ’arf-quid I’d ’a’ seen you blowed fust ’fore I’d answer.",
+     "zh": ""
+    },
+    {
+     "en": "Not even when you arsked me sarcastic-like if I’d like you to arsk the Superintendent if you might arsk me questions.",
+     "zh": ""
+    },
+    {
+     "en": "Without offence did I tell yer to go to ’ell?”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 149,
+   "audio": "data/reading/audio/20261213-5.mp3",
+   "audioKB": 268,
+   "link": "https://www.gutenberg.org/ebooks/345",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261213-6",
+   "date": "2026-12-13",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“I swear,” he cried, “by the sun, and by the blue sky of heaven, and by the fire of love that burns my heart, that if you grant my prayer, while they exist you shall never behold me again.",
+     "zh": ""
+    },
+    {
+     "en": "Depart to your home and commence your labours; I shall watch their progress with unutterable anxiety; and fear not but that when you are ready I shall appear.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 67,
+   "audio": "data/reading/audio/20261213-6.mp3",
+   "audioKB": 119,
+   "link": "https://www.gutenberg.org/ebooks/84",
    "aiAssisted": true
   }
  ]
