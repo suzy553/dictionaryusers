@@ -1,111 +1,11 @@
 {
- "updated": "2026-12-13 09:41",
- "date": "2026-12-13",
+ "updated": "2026-12-14 10:00",
+ "date": "2026-12-14",
  "source": "Project Gutenberg",
  "items": [
   {
-   "id": "20261213-1",
-   "date": "2026-12-13",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Adventures of Sherlock Holmes（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "I was inclined to think at one time that he knew who had done it and was screening him or her, but I am convinced now that he is as puzzled as everyone else.",
-     "zh": ""
-    },
-    {
-     "en": "He is not a very quick-witted youth, though comely to look at and, I should think, sound at heart.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 53,
-   "audio": "data/reading/audio/20261213-1.mp3",
-   "audioKB": 86,
-   "link": "https://www.gutenberg.org/ebooks/1661",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261213-2",
-   "date": "2026-12-13",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Little Women（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“You’re an artful little puss to flatter and wheedle your cross old sister in that way.",
-     "zh": ""
-    },
-    {
-     "en": "The idea of my being aristocratic and well-bred, and your being afraid to go anywhere alone!",
-     "zh": ""
-    },
-    {
-     "en": "I don’t know which is the most absurd.",
-     "zh": ""
-    },
-    {
-     "en": "Well, I’ll go if I must, and do my best.",
-     "zh": ""
-    },
-    {
-     "en": "You shall be commander of the expedition, and I’ll obey blindly, will that satisfy you?” said Jo, with a sudden change from perversity to lamblike submission.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 76,
-   "audio": "data/reading/audio/20261213-2.mp3",
-   "audioKB": 157,
-   "link": "https://www.gutenberg.org/ebooks/514",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261213-3",
-   "date": "2026-12-13",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "The table was a large one, but the three were all crowded together at one corner of it: “No room!",
-     "zh": ""
-    },
-    {
-     "en": "No room!” they cried out when they saw Alice coming.",
-     "zh": ""
-    },
-    {
-     "en": "“There’s _plenty_ of room!” said Alice indignantly, and she sat down in a large arm-chair at one end of the table.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 51,
-   "audio": "data/reading/audio/20261213-3.mp3",
-   "audioKB": 108,
-   "link": "https://www.gutenberg.org/ebooks/11",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261213-4",
-   "date": "2026-12-13",
+   "id": "20261214-1",
+   "date": "2026-12-14",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
@@ -116,68 +16,88 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "I spoke with a little heat, thinking of the bloody dirk he had hidden in his pocket and designed, in his ill thoughts, to end me with.",
-     "zh": ""
-    },
-    {
-     "en": "He, for his part, took a great draught of the wine and spoke with the most unusual solemnity.",
+     "en": "And now I began to feel that I was neglecting my business, that since I had been so foolhardy as to come ashore with these desperadoes, the least I could do was to overhear them at their councils, and that my plain and obvious duty was to draw as close as I could manage, under the favourable ambush of the crouching trees.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 45,
-   "audio": "data/reading/audio/20261213-4.mp3",
-   "audioKB": 81,
+   "words": 62,
+   "audio": "data/reading/audio/20261214-1.mp3",
+   "audioKB": 107,
    "link": "https://www.gutenberg.org/ebooks/120",
    "aiAssisted": true
   },
   {
-   "id": "20261213-5",
-   "date": "2026-12-13",
+   "id": "20261214-2",
+   "date": "2026-12-14",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Dracula（选段）",
+   "title": "Pride and Prejudice（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“’Ittin’ of them over the ’ead with a pole is one way; scratchin’ of their hears is another, when gents as is flush wants a bit of a show-orf to their gals.",
+     "en": "Elizabeth was now to see Mr.",
      "zh": ""
     },
     {
-     "en": "I don’t so much mind the fust--the ’ittin’ with a pole afore I chucks in their dinner; but I waits till they’ve ’ad their sherry and kawffee, so to speak, afore I tries on with the ear-scratchin’.",
+     "en": "Wickham for the last time.",
      "zh": ""
     },
     {
-     "en": "Mind you,” he added philosophically, “there’s a deal of the same nature in us as in them theer animiles.",
+     "en": "Having been frequently in company with him since her return, agitation was pretty well over; the agitations of former partiality entirely so.",
      "zh": ""
     },
     {
-     "en": "Here’s you a-comin’ and arskin’ of me questions about my business, and I that grumpy-like that only for your bloomin’ ’arf-quid I’d ’a’ seen you blowed fust ’fore I’d answer.",
+     "en": "She had even learnt to detect, in the very gentleness which had first delighted her, an affectation and a sameness to disgust and weary.",
      "zh": ""
     },
     {
-     "en": "Not even when you arsked me sarcastic-like if I’d like you to arsk the Superintendent if you might arsk me questions.",
+     "en": "In his present behaviour to herself, moreover, she had a fresh source of displeasure; for the inclination he soon testified of renewing those attentions which had marked the early part of their acquaintance could only serve, after what had since passed, to provoke her.",
      "zh": ""
     },
     {
-     "en": "Without offence did I tell yer to go to ’ell?”",
+     "en": "She lost all concern for him in finding herself thus selected as the object of such idle and frivolous gallantry; and while she steadily repressed it, could not but feel the reproof contained in his believing, that however long, and for whatever cause, his attentions had been withdrawn, her vanity would be gratified, and her preference secured, at any time, by their renewal.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 149,
-   "audio": "data/reading/audio/20261213-5.mp3",
-   "audioKB": 268,
-   "link": "https://www.gutenberg.org/ebooks/345",
+   "words": 164,
+   "audio": "data/reading/audio/20261214-2.mp3",
+   "audioKB": 346,
+   "link": "https://www.gutenberg.org/ebooks/1342",
    "aiAssisted": true
   },
   {
-   "id": "20261213-6",
-   "date": "2026-12-13",
+   "id": "20261214-3",
+   "date": "2026-12-14",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Alice's Adventures in Wonderland（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“I don’t think they play at all fairly,” Alice began, in rather a complaining tone, “and they all quarrel so dreadfully one can’t hear oneself speak—and they don’t seem to have any rules in particular; at least, if there are, nobody attends to them—and you’ve no idea how confusing it is all the things being alive; for instance, there’s the arch I’ve got to go through next walking about at the other end of the ground—and I should have croqueted the Queen’s hedgehog just now, only it ran away when it saw mine coming!”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 94,
+   "audio": "data/reading/audio/20261214-3.mp3",
+   "audioKB": 172,
+   "link": "https://www.gutenberg.org/ebooks/11",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261214-4",
+   "date": "2026-12-14",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
@@ -188,19 +108,115 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“I swear,” he cried, “by the sun, and by the blue sky of heaven, and by the fire of love that burns my heart, that if you grant my prayer, while they exist you shall never behold me again.",
+     "en": "At that instant my father entered.",
      "zh": ""
     },
     {
-     "en": "Depart to your home and commence your labours; I shall watch their progress with unutterable anxiety; and fear not but that when you are ready I shall appear.”",
+     "en": "I saw unhappiness deeply impressed on his countenance, but he endeavoured to welcome me cheerfully; and, after we had exchanged our mournful greeting, would have introduced some other topic than that of our disaster, had not Ernest exclaimed, “Good God, papa!",
+     "zh": ""
+    },
+    {
+     "en": "Victor says that he knows who was the murderer of poor William.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 67,
-   "audio": "data/reading/audio/20261213-6.mp3",
-   "audioKB": 119,
+   "words": 59,
+   "audio": "data/reading/audio/20261214-4.mp3",
+   "audioKB": 131,
    "link": "https://www.gutenberg.org/ebooks/84",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261214-5",
+   "date": "2026-12-14",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Time Machine（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“It troubled her greatly, but in the end her odd affection for me triumphed, and for five of the nights of our acquaintance, including the last night of all, she slept with her head pillowed on my arm.",
+     "zh": ""
+    },
+    {
+     "en": "But my story slips away from me as I speak of her.",
+     "zh": ""
+    },
+    {
+     "en": "It must have been the night before her rescue that I was awakened about dawn.",
+     "zh": ""
+    },
+    {
+     "en": "I had been restless, dreaming most disagreeably that I was drowned, and that sea anemones were feeling over my face with their soft palps.",
+     "zh": ""
+    },
+    {
+     "en": "I woke with a start, and with an odd fancy that some greyish animal had just rushed out of the chamber.",
+     "zh": ""
+    },
+    {
+     "en": "I tried to get to sleep again, but I felt restless and uncomfortable.",
+     "zh": ""
+    },
+    {
+     "en": "It was that dim grey hour when things are just creeping out of darkness, when everything is colourless and clear cut, and yet unreal.",
+     "zh": ""
+    },
+    {
+     "en": "I got up, and went down into the great hall, and so out upon the flagstones in front of the palace.",
+     "zh": ""
+    },
+    {
+     "en": "I thought I would make a virtue of necessity, and see the sunrise.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 181,
+   "audio": "data/reading/audio/20261214-5.mp3",
+   "audioKB": 339,
+   "link": "https://www.gutenberg.org/ebooks/35",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261214-6",
+   "date": "2026-12-14",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Dracula（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "I assured him sadly that it was so, and went on to suggest--for I felt that such a horrible doubt should not have life for a moment longer than I could help--that it often happened that after death faces became softened and even resolved into their youthful beauty; that this was especially so when death had been preceded by any acute or prolonged suffering.",
+     "zh": ""
+    },
+    {
+     "en": "It seemed to quite do away with any doubt, and, after kneeling beside the couch for a while and looking at her lovingly and long, he turned aside.",
+     "zh": ""
+    },
+    {
+     "en": "I told him that that must be good-bye, as the coffin had to be prepared; so he went back and took her dead hand in his and kissed it, and bent over and kissed her forehead.",
+     "zh": ""
+    },
+    {
+     "en": "He came away, fondly looking back over his shoulder at her as he came.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 142,
+   "audio": "data/reading/audio/20261214-6.mp3",
+   "audioKB": 251,
+   "link": "https://www.gutenberg.org/ebooks/345",
    "aiAssisted": true
   }
  ]
