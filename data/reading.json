@@ -1,103 +1,11 @@
 {
- "updated": "2026-12-14 10:00",
- "date": "2026-12-14",
+ "updated": "2026-12-15 16:02",
+ "date": "2026-12-15",
  "source": "Project Gutenberg",
  "items": [
   {
-   "id": "20261214-1",
-   "date": "2026-12-14",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Treasure Island（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "And now I began to feel that I was neglecting my business, that since I had been so foolhardy as to come ashore with these desperadoes, the least I could do was to overhear them at their councils, and that my plain and obvious duty was to draw as close as I could manage, under the favourable ambush of the crouching trees.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 62,
-   "audio": "data/reading/audio/20261214-1.mp3",
-   "audioKB": 107,
-   "link": "https://www.gutenberg.org/ebooks/120",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261214-2",
-   "date": "2026-12-14",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Pride and Prejudice（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Elizabeth was now to see Mr.",
-     "zh": ""
-    },
-    {
-     "en": "Wickham for the last time.",
-     "zh": ""
-    },
-    {
-     "en": "Having been frequently in company with him since her return, agitation was pretty well over; the agitations of former partiality entirely so.",
-     "zh": ""
-    },
-    {
-     "en": "She had even learnt to detect, in the very gentleness which had first delighted her, an affectation and a sameness to disgust and weary.",
-     "zh": ""
-    },
-    {
-     "en": "In his present behaviour to herself, moreover, she had a fresh source of displeasure; for the inclination he soon testified of renewing those attentions which had marked the early part of their acquaintance could only serve, after what had since passed, to provoke her.",
-     "zh": ""
-    },
-    {
-     "en": "She lost all concern for him in finding herself thus selected as the object of such idle and frivolous gallantry; and while she steadily repressed it, could not but feel the reproof contained in his believing, that however long, and for whatever cause, his attentions had been withdrawn, her vanity would be gratified, and her preference secured, at any time, by their renewal.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 164,
-   "audio": "data/reading/audio/20261214-2.mp3",
-   "audioKB": 346,
-   "link": "https://www.gutenberg.org/ebooks/1342",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261214-3",
-   "date": "2026-12-14",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“I don’t think they play at all fairly,” Alice began, in rather a complaining tone, “and they all quarrel so dreadfully one can’t hear oneself speak—and they don’t seem to have any rules in particular; at least, if there are, nobody attends to them—and you’ve no idea how confusing it is all the things being alive; for instance, there’s the arch I’ve got to go through next walking about at the other end of the ground—and I should have croqueted the Queen’s hedgehog just now, only it ran away when it saw mine coming!”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 94,
-   "audio": "data/reading/audio/20261214-3.mp3",
-   "audioKB": 172,
-   "link": "https://www.gutenberg.org/ebooks/11",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261214-4",
-   "date": "2026-12-14",
+   "id": "20261215-1",
+   "date": "2026-12-15",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
@@ -108,28 +16,84 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "At that instant my father entered.",
+     "en": "I listened to this discourse with the extremest agony.",
      "zh": ""
     },
     {
-     "en": "I saw unhappiness deeply impressed on his countenance, but he endeavoured to welcome me cheerfully; and, after we had exchanged our mournful greeting, would have introduced some other topic than that of our disaster, had not Ernest exclaimed, “Good God, papa!",
+     "en": "I, not in deed, but in effect, was the true murderer.",
      "zh": ""
     },
     {
-     "en": "Victor says that he knows who was the murderer of poor William.”",
+     "en": "Elizabeth read my anguish in my countenance, and kindly taking my hand, said, “My dearest friend, you must calm yourself.",
+     "zh": ""
+    },
+    {
+     "en": "These events have affected me, God knows how deeply; but I am not so wretched as you are.",
+     "zh": ""
+    },
+    {
+     "en": "There is an expression of despair, and sometimes of revenge, in your countenance that makes me tremble.",
+     "zh": ""
+    },
+    {
+     "en": "Dear Victor, banish these dark passions.",
+     "zh": ""
+    },
+    {
+     "en": "Remember the friends around you, who centre all their hopes in you.",
+     "zh": ""
+    },
+    {
+     "en": "Have we lost the power of rendering you happy?",
+     "zh": ""
+    },
+    {
+     "en": "While we love, while we are true to each other, here in this land of peace and beauty, your native country, we may reap every tranquil blessing—what can disturb our peace?”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 59,
-   "audio": "data/reading/audio/20261214-4.mp3",
-   "audioKB": 131,
+   "words": 133,
+   "audio": "data/reading/audio/20261215-1.mp3",
+   "audioKB": 284,
    "link": "https://www.gutenberg.org/ebooks/84",
    "aiAssisted": true
   },
   {
-   "id": "20261214-5",
-   "date": "2026-12-14",
+   "id": "20261215-2",
+   "date": "2026-12-15",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Alice's Adventures in Wonderland（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Alice did not at all like the tone of this remark, and thought it would be as well to introduce some other subject of conversation.",
+     "zh": ""
+    },
+    {
+     "en": "While she was trying to fix on one, the cook took the cauldron of soup off the fire, and at once set to work throwing everything within her reach at the Duchess and the baby—the fire-irons came first; then followed a shower of saucepans, plates, and dishes.",
+     "zh": ""
+    },
+    {
+     "en": "The Duchess took no notice of them even when they hit her; and the baby was howling so much already, that it was quite impossible to say whether the blows hurt it or not.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 106,
+   "audio": "data/reading/audio/20261215-2.mp3",
+   "audioKB": 187,
+   "link": "https://www.gutenberg.org/ebooks/11",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261215-3",
+   "date": "2026-12-15",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
@@ -140,52 +104,132 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“It troubled her greatly, but in the end her odd affection for me triumphed, and for five of the nights of our acquaintance, including the last night of all, she slept with her head pillowed on my arm.",
+     "en": "“But I was not beaten yet.",
      "zh": ""
     },
     {
-     "en": "But my story slips away from me as I speak of her.",
+     "en": "I banged with my fist at the bronze panels.",
      "zh": ""
     },
     {
-     "en": "It must have been the night before her rescue that I was awakened about dawn.",
+     "en": "I thought I heard something stir inside—to be explicit, I thought I heard a sound like a chuckle—but I must have been mistaken.",
      "zh": ""
     },
     {
-     "en": "I had been restless, dreaming most disagreeably that I was drowned, and that sea anemones were feeling over my face with their soft palps.",
+     "en": "Then I got a big pebble from the river, and came and hammered till I had flattened a coil in the decorations, and the verdigris came off in powdery flakes.",
      "zh": ""
     },
     {
-     "en": "I woke with a start, and with an odd fancy that some greyish animal had just rushed out of the chamber.",
+     "en": "The delicate little people must have heard me hammering in gusty outbreaks a mile away on either hand, but nothing came of it.",
      "zh": ""
     },
     {
-     "en": "I tried to get to sleep again, but I felt restless and uncomfortable.",
+     "en": "I saw a crowd of them upon the slopes, looking furtively at me.",
      "zh": ""
     },
     {
-     "en": "It was that dim grey hour when things are just creeping out of darkness, when everything is colourless and clear cut, and yet unreal.",
+     "en": "At last, hot and tired, I sat down to watch the place.",
      "zh": ""
     },
     {
-     "en": "I got up, and went down into the great hall, and so out upon the flagstones in front of the palace.",
+     "en": "But I was too restless to watch long; I am too Occidental for a long vigil.",
      "zh": ""
     },
     {
-     "en": "I thought I would make a virtue of necessity, and see the sunrise.",
+     "en": "I could work at a problem for years, but to wait inactive for twenty-four hours—that is another matter.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 181,
-   "audio": "data/reading/audio/20261214-5.mp3",
-   "audioKB": 339,
+   "words": 150,
+   "audio": "data/reading/audio/20261215-3.mp3",
+   "audioKB": 294,
    "link": "https://www.gutenberg.org/ebooks/35",
    "aiAssisted": true
   },
   {
-   "id": "20261214-6",
-   "date": "2026-12-14",
+   "id": "20261215-4",
+   "date": "2026-12-15",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Adventures of Sherlock Holmes（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Lestrade laughed indulgently.",
+     "zh": ""
+    },
+    {
+     "en": "“You have, no doubt, already formed your conclusions from the newspapers,” he said.",
+     "zh": ""
+    },
+    {
+     "en": "“The case is as plain as a pikestaff, and the more one goes into it the plainer it becomes.",
+     "zh": ""
+    },
+    {
+     "en": "Still, of course, one can’t refuse a lady, and such a very positive one, too.",
+     "zh": ""
+    },
+    {
+     "en": "She has heard of you, and would have your opinion, though I repeatedly told her that there was nothing which you could do which I had not already done.",
+     "zh": ""
+    },
+    {
+     "en": "Why, bless my soul!",
+     "zh": ""
+    },
+    {
+     "en": "here is her carriage at the door.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 90,
+   "audio": "data/reading/audio/20261215-4.mp3",
+   "audioKB": 191,
+   "link": "https://www.gutenberg.org/ebooks/1661",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261215-5",
+   "date": "2026-12-15",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "It is something to have been an old soldier, but more still to have been a doctor.",
+     "zh": ""
+    },
+    {
+     "en": "There is no time to dilly-dally in our work.",
+     "zh": ""
+    },
+    {
+     "en": "And so now I made up my mind instantly, and with no time lost returned to the shore and jumped on board the jolly-boat.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 50,
+   "audio": "data/reading/audio/20261215-5.mp3",
+   "audioKB": 90,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261215-6",
+   "date": "2026-12-15",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Bram Stoker · Dracula · Project Gutenberg",
@@ -196,26 +240,34 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "I assured him sadly that it was so, and went on to suggest--for I felt that such a horrible doubt should not have life for a moment longer than I could help--that it often happened that after death faces became softened and even resolved into their youthful beauty; that this was especially so when death had been preceded by any acute or prolonged suffering.",
+     "en": "“By your letter to Mina last night.",
      "zh": ""
     },
     {
-     "en": "It seemed to quite do away with any doubt, and, after kneeling beside the couch for a while and looking at her lovingly and long, he turned aside.",
+     "en": "I was in doubt, and then everything took a hue of unreality, and I did not know what to trust, even the evidence of my own senses.",
      "zh": ""
     },
     {
-     "en": "I told him that that must be good-bye, as the coffin had to be prepared; so he went back and took her dead hand in his and kissed it, and bent over and kissed her forehead.",
+     "en": "Not knowing what to trust, I did not know what to do; and so had only to keep on working in what had hitherto been the groove of my life.",
      "zh": ""
     },
     {
-     "en": "He came away, fondly looking back over his shoulder at her as he came.",
+     "en": "The groove ceased to avail me, and I mistrusted myself.",
+     "zh": ""
+    },
+    {
+     "en": "Doctor, you don’t know what it is to doubt everything, even yourself.",
+     "zh": ""
+    },
+    {
+     "en": "No, you don’t; you couldn’t with eyebrows like yours.” He seemed pleased, and laughed as he said:--",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 142,
-   "audio": "data/reading/audio/20261214-6.mp3",
-   "audioKB": 251,
+   "words": 103,
+   "audio": "data/reading/audio/20261215-6.mp3",
+   "audioKB": 203,
    "link": "https://www.gutenberg.org/ebooks/345",
    "aiAssisted": true
   }
