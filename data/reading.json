@@ -1,203 +1,55 @@
 {
- "updated": "2026-12-15 16:02",
- "date": "2026-12-15",
- "source": "Project Gutenberg",
+ "updated": "2026-12-16 09:51",
+ "date": "2026-12-16",
+ "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261215-1",
-   "date": "2026-12-15",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
+   "id": "20261216-1",
+   "date": "2026-12-16",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Frankenstein（选段）",
+   "title": "Takako Doi",
    "titleZh": "",
    "sentences": [
     {
-     "en": "I listened to this discourse with the extremest agony.",
+     "en": "Takako Doi  was a Japanese politician.",
      "zh": ""
     },
     {
-     "en": "I, not in deed, but in effect, was the true murderer.",
+     "en": "She was active from 1980 until her retirement in 2005.",
      "zh": ""
     },
     {
-     "en": "Elizabeth read my anguish in my countenance, and kindly taking my hand, said, “My dearest friend, you must calm yourself.",
+     "en": "She also worked at National Parliament for Japan to sign the Convention on the Elimination of All Forms of Discrimination against Women.",
      "zh": ""
     },
     {
-     "en": "These events have affected me, God knows how deeply; but I am not so wretched as you are.",
+     "en": "She was the Chair of the Japan Socialist Party from 1986 until 1991.",
      "zh": ""
     },
     {
-     "en": "There is an expression of despair, and sometimes of revenge, in your countenance that makes me tremble.",
+     "en": "On 6 August 1991, she became the first female speaker of the House of Representatives.",
      "zh": ""
     },
     {
-     "en": "Dear Victor, banish these dark passions.",
-     "zh": ""
-    },
-    {
-     "en": "Remember the friends around you, who centre all their hopes in you.",
-     "zh": ""
-    },
-    {
-     "en": "Have we lost the power of rendering you happy?",
-     "zh": ""
-    },
-    {
-     "en": "While we love, while we are true to each other, here in this land of peace and beauty, your native country, we may reap every tranquil blessing—what can disturb our peace?”",
+     "en": "She was the Chair of the Social Democratic Party from 1996 until 2003.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 133,
-   "audio": "data/reading/audio/20261215-1.mp3",
-   "audioKB": 284,
-   "link": "https://www.gutenberg.org/ebooks/84",
+   "words": 79,
+   "audio": "data/reading/audio/20261216-1.mp3",
+   "audioKB": 207,
+   "link": "https://simple.wikipedia.org/wiki/Takako_Doi",
    "aiAssisted": true
   },
   {
-   "id": "20261215-2",
-   "date": "2026-12-15",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Alice did not at all like the tone of this remark, and thought it would be as well to introduce some other subject of conversation.",
-     "zh": ""
-    },
-    {
-     "en": "While she was trying to fix on one, the cook took the cauldron of soup off the fire, and at once set to work throwing everything within her reach at the Duchess and the baby—the fire-irons came first; then followed a shower of saucepans, plates, and dishes.",
-     "zh": ""
-    },
-    {
-     "en": "The Duchess took no notice of them even when they hit her; and the baby was howling so much already, that it was quite impossible to say whether the blows hurt it or not.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 106,
-   "audio": "data/reading/audio/20261215-2.mp3",
-   "audioKB": 187,
-   "link": "https://www.gutenberg.org/ebooks/11",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261215-3",
-   "date": "2026-12-15",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Time Machine（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“But I was not beaten yet.",
-     "zh": ""
-    },
-    {
-     "en": "I banged with my fist at the bronze panels.",
-     "zh": ""
-    },
-    {
-     "en": "I thought I heard something stir inside—to be explicit, I thought I heard a sound like a chuckle—but I must have been mistaken.",
-     "zh": ""
-    },
-    {
-     "en": "Then I got a big pebble from the river, and came and hammered till I had flattened a coil in the decorations, and the verdigris came off in powdery flakes.",
-     "zh": ""
-    },
-    {
-     "en": "The delicate little people must have heard me hammering in gusty outbreaks a mile away on either hand, but nothing came of it.",
-     "zh": ""
-    },
-    {
-     "en": "I saw a crowd of them upon the slopes, looking furtively at me.",
-     "zh": ""
-    },
-    {
-     "en": "At last, hot and tired, I sat down to watch the place.",
-     "zh": ""
-    },
-    {
-     "en": "But I was too restless to watch long; I am too Occidental for a long vigil.",
-     "zh": ""
-    },
-    {
-     "en": "I could work at a problem for years, but to wait inactive for twenty-four hours—that is another matter.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 150,
-   "audio": "data/reading/audio/20261215-3.mp3",
-   "audioKB": 294,
-   "link": "https://www.gutenberg.org/ebooks/35",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261215-4",
-   "date": "2026-12-15",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Adventures of Sherlock Holmes（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Lestrade laughed indulgently.",
-     "zh": ""
-    },
-    {
-     "en": "“You have, no doubt, already formed your conclusions from the newspapers,” he said.",
-     "zh": ""
-    },
-    {
-     "en": "“The case is as plain as a pikestaff, and the more one goes into it the plainer it becomes.",
-     "zh": ""
-    },
-    {
-     "en": "Still, of course, one can’t refuse a lady, and such a very positive one, too.",
-     "zh": ""
-    },
-    {
-     "en": "She has heard of you, and would have your opinion, though I repeatedly told her that there was nothing which you could do which I had not already done.",
-     "zh": ""
-    },
-    {
-     "en": "Why, bless my soul!",
-     "zh": ""
-    },
-    {
-     "en": "here is her carriage at the door.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 90,
-   "audio": "data/reading/audio/20261215-4.mp3",
-   "audioKB": 191,
-   "link": "https://www.gutenberg.org/ebooks/1661",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261215-5",
-   "date": "2026-12-15",
+   "id": "20261216-2",
+   "date": "2026-12-16",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
@@ -208,28 +60,108 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "It is something to have been an old soldier, but more still to have been a doctor.",
+     "en": "For some time she had been doing the worse thing possible for me--standing still.",
      "zh": ""
     },
     {
-     "en": "There is no time to dilly-dally in our work.",
+     "en": "She headed nearly due south, yawing, of course, all the time.",
      "zh": ""
     },
     {
-     "en": "And so now I made up my mind instantly, and with no time lost returned to the shore and jumped on board the jolly-boat.",
+     "en": "Each time she fell off, her sails partly filled, and these brought her in a moment right to the wind again.",
+     "zh": ""
+    },
+    {
+     "en": "I have said this was the worst thing possible for me, for helpless as she looked in this situation, with the canvas cracking like cannon and the blocks trundling and banging on the deck, she still continued to run away from me, not only with the speed of the current, but by the whole amount of her leeway, which was naturally great.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 50,
-   "audio": "data/reading/audio/20261215-5.mp3",
-   "audioKB": 90,
+   "words": 108,
+   "audio": "data/reading/audio/20261216-2.mp3",
+   "audioKB": 198,
    "link": "https://www.gutenberg.org/ebooks/120",
    "aiAssisted": true
   },
   {
-   "id": "20261215-6",
-   "date": "2026-12-15",
+   "id": "20261216-3",
+   "date": "2026-12-16",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "Manticore",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Manticores were creatures in Greek mythology.",
+     "zh": ""
+    },
+    {
+     "en": "They had the body of a lion, a human head, and three rows of teeth similar to sharks.",
+     "zh": ""
+    },
+    {
+     "en": "Although it changes from story to story, they also often had the tail of a dragon or a scorpion.",
+     "zh": ""
+    },
+    {
+     "en": "Sometimes they could shoot poisonous spines from their tails.",
+     "zh": ""
+    },
+    {
+     "en": "When early Greeks noticed that someone had gone missing, some said this as proof that manticores were real.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 70,
+   "audio": "data/reading/audio/20261216-3.mp3",
+   "audioKB": 154,
+   "link": "https://simple.wikipedia.org/wiki/Manticore",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261216-4",
+   "date": "2026-12-16",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Time Machine（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“As I walked I was watching for every impression that could possibly help to explain the condition of ruinous splendour in which I found the world—for ruinous it was.",
+     "zh": ""
+    },
+    {
+     "en": "A little way up the hill, for instance, was a great heap of granite, bound together by masses of aluminium, a vast labyrinth of precipitous walls and crumpled heaps, amidst which were thick heaps of very beautiful pagoda-like plants—nettles possibly—but wonderfully tinted with brown about the leaves, and incapable of stinging.",
+     "zh": ""
+    },
+    {
+     "en": "It was evidently the derelict remains of some vast structure, to what end built I could not determine.",
+     "zh": ""
+    },
+    {
+     "en": "It was here that I was destined, at a later date, to have a very strange experience—the first intimation of a still stranger discovery—but of that I will speak in its proper place.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 131,
+   "audio": "data/reading/audio/20261216-4.mp3",
+   "audioKB": 269,
+   "link": "https://www.gutenberg.org/ebooks/35",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261216-5",
+   "date": "2026-12-16",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Bram Stoker · Dracula · Project Gutenberg",
@@ -240,35 +172,111 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“By your letter to Mina last night.",
+     "en": "“No trifling with me!",
      "zh": ""
     },
     {
-     "en": "I was in doubt, and then everything took a hue of unreality, and I did not know what to trust, even the evidence of my own senses.",
+     "en": "There is grim purpose in all I do; and I warn you that you do not thwart me.",
      "zh": ""
     },
     {
-     "en": "Not knowing what to trust, I did not know what to do; and so had only to keep on working in what had hitherto been the groove of my life.",
+     "en": "Take care, for the sake of others if not for your own.” Then seeing poor Lucy scared, as she might well be, he went on more gently: “Oh, little miss, my dear, do not fear me.",
      "zh": ""
     },
     {
-     "en": "The groove ceased to avail me, and I mistrusted myself.",
+     "en": "I only do for your good; but there is much virtue to you in those so common flowers.",
      "zh": ""
     },
     {
-     "en": "Doctor, you don’t know what it is to doubt everything, even yourself.",
+     "en": "See, I place them myself in your room.",
      "zh": ""
     },
     {
-     "en": "No, you don’t; you couldn’t with eyebrows like yours.” He seemed pleased, and laughed as he said:--",
+     "en": "I make myself the wreath that you are to wear.",
+     "zh": ""
+    },
+    {
+     "en": "no telling to others that make so inquisitive questions.",
+     "zh": ""
+    },
+    {
+     "en": "We must obey, and silence is a part of obedience; and obedience is to bring you strong and well into loving arms that wait for you.",
+     "zh": ""
+    },
+    {
+     "en": "Now sit still awhile.",
+     "zh": ""
+    },
+    {
+     "en": "Come with me, friend John, and you shall help me deck the room with my garlic, which is all the way from Haarlem, where my friend Vanderpool raise herb in his glass-houses all the year.",
+     "zh": ""
+    },
+    {
+     "en": "I had to telegraph yesterday, or they would not have been here.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 103,
-   "audio": "data/reading/audio/20261215-6.mp3",
-   "audioKB": 203,
+   "words": 180,
+   "audio": "data/reading/audio/20261216-5.mp3",
+   "audioKB": 351,
    "link": "https://www.gutenberg.org/ebooks/345",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261216-6",
+   "date": "2026-12-16",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Pride and Prejudice（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Nay,” said Elizabeth, “this is not fair.",
+     "zh": ""
+    },
+    {
+     "en": "_You_ wish to think all the world respectable, and are hurt if I speak ill of anybody.",
+     "zh": ""
+    },
+    {
+     "en": "_I_ only want to think _you_ perfect, and you set yourself against it.",
+     "zh": ""
+    },
+    {
+     "en": "Do not be afraid of my running into any excess, of my encroaching on your privilege of universal good-will.",
+     "zh": ""
+    },
+    {
+     "en": "There are few people whom I really love, and still fewer of whom I think well.",
+     "zh": ""
+    },
+    {
+     "en": "The more I see of the world the more am I dissatisfied with it; and every day confirms my belief of the inconsistency of all human characters, and of the little dependence that can be placed on the appearance of either merit or sense.",
+     "zh": ""
+    },
+    {
+     "en": "I have met with two instances lately: one I will not mention, the other is Charlotte’s marriage.",
+     "zh": ""
+    },
+    {
+     "en": "It is unaccountable!",
+     "zh": ""
+    },
+    {
+     "en": "in every view it is unaccountable!”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 142,
+   "audio": "data/reading/audio/20261216-6.mp3",
+   "audioKB": 306,
+   "link": "https://www.gutenberg.org/ebooks/1342",
    "aiAssisted": true
   }
  ]
