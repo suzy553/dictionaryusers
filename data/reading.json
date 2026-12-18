@@ -1,123 +1,115 @@
 {
- "updated": "2026-12-17 02:27",
- "date": "2026-12-17",
+ "updated": "2026-12-18 01:30",
+ "date": "2026-12-18",
  "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261217-1",
-   "date": "2026-12-17",
+   "id": "20261218-1",
+   "date": "2026-12-18",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Legendary creature",
+   "title": "Betty Siegel",
    "titleZh": "",
    "sentences": [
     {
-     "en": "A legendary creature is a type of supernatural entity, that has not been proved.",
+     "en": "Siegel was an American author and educator.",
      "zh": ""
     },
     {
-     "en": "Mythical creatures may be described in legends, fantasy, mythology, fables, folklore, poetry, fairy tales, novels and fiction, but in historical accounts before history became a science.",
+     "en": "He was president of Kennesaw State University.",
      "zh": ""
     },
     {
-     "en": "Examples are:Dragon\nGriffin\nUnicorn",
+     "en": "She was the first female president of the University System of Georgia.",
+     "zh": ""
+    },
+    {
+     "en": "She was in that position for 25 years, making her the longest serving female president of a state university in the United States from 1981 to 2006.",
+     "zh": ""
+    },
+    {
+     "en": "Siegel was born in Cumberland, Kentucky.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 44,
-   "audio": "data/reading/audio/20261217-1.mp3",
-   "audioKB": 140,
-   "link": "https://simple.wikipedia.org/wiki/Legendary_creature",
+   "words": 59,
+   "audio": "data/reading/audio/20261218-1.mp3",
+   "audioKB": 149,
+   "link": "https://simple.wikipedia.org/wiki/Betty_Siegel",
    "aiAssisted": true
   },
   {
-   "id": "20261217-2",
-   "date": "2026-12-17",
+   "id": "20261218-2",
+   "date": "2026-12-18",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Pride and Prejudice（选段）",
+   "title": "The Time Machine（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Miss Bingley’s letter arrived, and put an end to doubt.",
+     "en": "“The moon was setting, and the dying moonlight and the first pallor of dawn were mingled in a ghastly half-light.",
      "zh": ""
     },
     {
-     "en": "The very first sentence conveyed the assurance of their being all settled in London for the winter, and concluded with her brother’s regret at not having had time to pay his respects to his friends in Hertfordshire before he left the country.",
+     "en": "The bushes were inky black, the ground a sombre grey, the sky colourless and cheerless.",
+     "zh": ""
+    },
+    {
+     "en": "And up the hill I thought I could see ghosts.",
+     "zh": ""
+    },
+    {
+     "en": "Three several times, as I scanned the slope, I saw white figures.",
+     "zh": ""
+    },
+    {
+     "en": "Twice I fancied I saw a solitary white, ape-like creature running rather quickly up the hill, and once near the ruins I saw a leash of them carrying some dark body.",
+     "zh": ""
+    },
+    {
+     "en": "They moved hastily.",
+     "zh": ""
+    },
+    {
+     "en": "I did not see what became of them.",
+     "zh": ""
+    },
+    {
+     "en": "It seemed that they vanished among the bushes.",
+     "zh": ""
+    },
+    {
+     "en": "The dawn was still indistinct, you must understand.",
+     "zh": ""
+    },
+    {
+     "en": "I was feeling that chill, uncertain, early-morning feeling you may have known.",
+     "zh": ""
+    },
+    {
+     "en": "I doubted my eyes.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 52,
-   "audio": "data/reading/audio/20261217-2.mp3",
-   "audioKB": 98,
-   "link": "https://www.gutenberg.org/ebooks/1342",
+   "words": 131,
+   "audio": "data/reading/audio/20261218-2.mp3",
+   "audioKB": 287,
+   "link": "https://www.gutenberg.org/ebooks/35",
    "aiAssisted": true
   },
   {
-   "id": "20261217-3",
-   "date": "2026-12-17",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Gioachino Rossini",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Gioachino Rossini was an Italian composer.",
-     "zh": ""
-    },
-    {
-     "en": "He was the most famous composer of operas in his time.",
-     "zh": ""
-    },
-    {
-     "en": "His operas had lots of new ideas.",
-     "zh": ""
-    },
-    {
-     "en": "Italian operas had become rather unimaginative, with composers such as Cimarosa and Paisiello writing the same sort of thing each time.",
-     "zh": ""
-    },
-    {
-     "en": "Rossini made his operas interesting by writing skillfully for the singers, giving them good tunes, as well as giving the orchestra interesting music, and by choosing a variety of stories for his operas.",
-     "zh": ""
-    },
-    {
-     "en": "The opera for which he is best known today is the Il Barbiere di Siviglia.",
-     "zh": ""
-    },
-    {
-     "en": "Many of the overtures to his operas are played at orchestral concerts.",
-     "zh": ""
-    },
-    {
-     "en": "The most popular is the overture to his opera Guillaume Tell with its feature in the British TV show The Adventures of William Tell.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 129,
-   "audio": "data/reading/audio/20261217-3.mp3",
-   "audioKB": 289,
-   "link": "https://simple.wikipedia.org/wiki/Gioachino_Rossini",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261217-4",
-   "date": "2026-12-17",
+   "id": "20261218-3",
+   "date": "2026-12-18",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
@@ -128,24 +120,36 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“How kind and generous you are!",
+     "en": "“This day was passed in the same routine as that which preceded it.",
      "zh": ""
     },
     {
-     "en": "every one else believes in her guilt, and that made me wretched, for I knew that it was impossible: and to see every one else prejudiced in so deadly a manner rendered me hopeless and despairing.” She wept.",
+     "en": "The young man was constantly employed out of doors, and the girl in various laborious occupations within.",
+     "zh": ""
+    },
+    {
+     "en": "The old man, whom I soon perceived to be blind, employed his leisure hours on his instrument or in contemplation.",
+     "zh": ""
+    },
+    {
+     "en": "Nothing could exceed the love and respect which the younger cottagers exhibited towards their venerable companion.",
+     "zh": ""
+    },
+    {
+     "en": "They performed towards him every little office of affection and duty with gentleness, and he rewarded them by his benevolent smiles.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 44,
-   "audio": "data/reading/audio/20261217-4.mp3",
-   "audioKB": 90,
+   "words": 87,
+   "audio": "data/reading/audio/20261218-3.mp3",
+   "audioKB": 192,
    "link": "https://www.gutenberg.org/ebooks/84",
    "aiAssisted": true
   },
   {
-   "id": "20261217-5",
-   "date": "2026-12-17",
+   "id": "20261218-4",
+   "date": "2026-12-18",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
@@ -156,24 +160,60 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“The first thing I’ve got to do,” said Alice to herself, as she wandered about in the wood, “is to grow to my right size again; and the second thing is to find my way into that lovely garden.",
+     "en": "“Of course it is,” said the Duchess, who seemed ready to agree to everything that Alice said; “there’s a large mustard-mine near here.",
      "zh": ""
     },
     {
-     "en": "I think that will be the best plan.”",
+     "en": "And the moral of that is—‘The more there is of mine, the less there is of yours.’”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 47,
-   "audio": "data/reading/audio/20261217-5.mp3",
-   "audioKB": 80,
+   "words": 40,
+   "audio": "data/reading/audio/20261218-4.mp3",
+   "audioKB": 75,
    "link": "https://www.gutenberg.org/ebooks/11",
    "aiAssisted": true
   },
   {
-   "id": "20261217-6",
-   "date": "2026-12-17",
+   "id": "20261218-5",
+   "date": "2026-12-18",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Pride and Prejudice（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "It was not often that she could turn her eyes on Mr.",
+     "zh": ""
+    },
+    {
+     "en": "Darcy himself; but whenever she did catch a glimpse she saw an expression of general complaisance, and in all that he said, she heard an accent so far removed from _hauteur_ or disdain of his companions, as convinced her that the improvement of manners which she had yesterday witnessed, however temporary its existence might prove, had at least outlived one day.",
+     "zh": ""
+    },
+    {
+     "en": "When she saw him thus seeking the acquaintance, and courting the good opinion of people with whom any intercourse a few months ago would have been a disgrace; when she saw him thus civil, not only to herself, but to the very relations whom he had openly disdained, and recollected their last lively scene in Hunsford Parsonage, the difference, the change was so great, and struck so forcibly on her mind, that she could hardly restrain her astonishment from being visible.",
+     "zh": ""
+    },
+    {
+     "en": "Never, even in the company of his dear friends at Netherfield, or his dignified relations at Rosings, had she seen him so desirous to please, so free from self-consequence or unbending reserve, as now, when no importance could result from the success of his endeavours, and when even the acquaintance of those to whom his attentions were addressed, would draw down the ridicule and censure of the ladies both of Netherfield and Rosings.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 227,
+   "audio": "data/reading/audio/20261218-5.mp3",
+   "audioKB": 446,
+   "link": "https://www.gutenberg.org/ebooks/1342",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261218-6",
+   "date": "2026-12-18",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
@@ -184,26 +224,22 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "Being only ‘a glorious human boy’, of course he frolicked and flirted, grew dandified, aquatic, sentimental, or gymnastic, as college fashions ordained, hazed and was hazed, talked slang, and more than once came perilously near suspension and expulsion.",
+     "en": "“I have been every day, but the baby is sick, and I don’t know what to do for it.",
      "zh": ""
     },
     {
-     "en": "But as high spirits and the love of fun were the causes of these pranks, he always managed to save himself by frank confession, honorable atonement, or the irresistible power of persuasion which he possessed in perfection.",
+     "en": "Hummel goes away to work, and Lottchen takes care of it.",
      "zh": ""
     },
     {
-     "en": "In fact, he rather prided himself on his narrow escapes, and liked to thrill the girls with graphic accounts of his triumphs over wrathful tutors, dignified professors, and vanquished enemies.",
-     "zh": ""
-    },
-    {
-     "en": "The ‘men of my class’, were heroes in the eyes of the girls, who never wearied of the exploits of ‘our fellows’, and were frequently allowed to bask in the smiles of these great creatures, when Laurie brought them home with him.",
+     "en": "But it gets sicker and sicker, and I think you or Hannah ought to go.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 147,
-   "audio": "data/reading/audio/20261217-6.mp3",
-   "audioKB": 315,
+   "words": 45,
+   "audio": "data/reading/audio/20261218-6.mp3",
+   "audioKB": 78,
    "link": "https://www.gutenberg.org/ebooks/514",
    "aiAssisted": true
   }
