@@ -1,39 +1,111 @@
 {
- "updated": "2026-12-20 00:59",
- "date": "2026-12-20",
+ "updated": "2026-12-21 01:17",
+ "date": "2026-12-21",
  "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261220-1",
-   "date": "2026-12-20",
+   "id": "20261221-1",
+   "date": "2026-12-21",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Spider-Man Noir",
+   "title": "Capibaribe River",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Spider-Man Noir, also known as Spider-Man, Spider-Noir, or simply Noir, is a fictional character and superhero that appears in Marvel Comics.",
+     "en": "The Capibaribe River is a watercourse that bathes the Brazilian state of Pernambuco.",
      "zh": ""
     },
     {
-     "en": "He was created by David Hine, Fabrice Sapolsky, and Carmine Di Giandomenico, and first appeared in Spider-Man: Noir #1 in December of 2008, before starring in Spider-Man Noir: Eyes Without a Face, Spider-Verse, Web Warriors, Spider-Geddon, Spider-Man Noir: Twilight in Babylon, and Spider-Man Noir: The Gwen Stacy Affair.",
+     "en": "Its course is divided into high and medium courses, located in the Polígono das Secas, where the river has a temporary regime, and the low course, where it becomes perennial, starting in the municipality of Limoeiro, in the wild of the state.",
+     "zh": ""
+    },
+    {
+     "en": "Before emptying into the Atlantic Ocean, it passes through the city center of Recife.",
      "zh": ""
     }
    ],
    "glossary": [],
    "words": 69,
-   "audio": "data/reading/audio/20261220-1.mp3",
-   "audioKB": 191,
-   "link": "https://simple.wikipedia.org/wiki/Spider-Man_Noir",
+   "audio": "data/reading/audio/20261221-1.mp3",
+   "audioKB": 154,
+   "link": "https://simple.wikipedia.org/wiki/Capibaribe_River",
    "aiAssisted": true
   },
   {
-   "id": "20261220-2",
-   "date": "2026-12-20",
+   "id": "20261221-2",
+   "date": "2026-12-21",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Dracula（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Friend John, have no fear.",
+     "zh": ""
+    },
+    {
+     "en": "We are trying to do our duty in a very sad and terrible case; we can only do as we deem best.",
+     "zh": ""
+    },
+    {
+     "en": "What else have we to hope for, except the pity of the good God?” Lord Godalming had slipped away for a few minutes, but now he returned.",
+     "zh": ""
+    },
+    {
+     "en": "He held up a little silver whistle, as he remarked:--",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 64,
+   "audio": "data/reading/audio/20261221-2.mp3",
+   "audioKB": 127,
+   "link": "https://www.gutenberg.org/ebooks/345",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261221-3",
+   "date": "2026-12-21",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "Lin Biao",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Lin Biao was a Chinese communist military leader.",
+     "zh": ""
+    },
+    {
+     "en": "Lin was a general in the First Chinese Civil War (1927-1936),the Second Sino-Japanese War (1937-1945),World War 2 (1939-1945) the Second Chinese Civil War (1945-1949),the Korean War (1950-1953),and the Cultural Revolution (1966).",
+     "zh": ""
+    },
+    {
+     "en": "He was general of the People's Liberation Army from 1927-1971.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 49,
+   "audio": "data/reading/audio/20261221-3.mp3",
+   "audioKB": 212,
+   "link": "https://simple.wikipedia.org/wiki/Lin_Biao",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261221-4",
+   "date": "2026-12-21",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
@@ -44,68 +116,68 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Money is a good and useful thing, Jo, and I hope my girls will never feel the need of it too bitterly, nor be tempted by too much.",
-     "zh": ""
-    },
-    {
-     "en": "I should like to know that John was firmly established in some good business, which gave him an income large enough to keep free from debt and make Meg comfortable.",
-     "zh": ""
-    },
-    {
-     "en": "I’m not ambitious for a splendid fortune, a fashionable position, or a great name for my girls.",
-     "zh": ""
-    },
-    {
-     "en": "If rank and money come with love and virtue, also, I should accept them gratefully, and enjoy your good fortune, but I know, by experience, how much genuine happiness can be had in a plain little house, where the daily bread is earned, and some privations give sweetness to the few pleasures.",
-     "zh": ""
-    },
-    {
-     "en": "I am content to see Meg begin humbly, for if I am not mistaken, she will be rich in the possession of a good man’s heart, and that is better than a fortune.”",
+     "en": "“Jo, dear, I’m very selfish, but I couldn’t spare you, and I’m glad you are not going quite yet,” whispered Beth, embracing her, basket and all, with such a clinging touch and loving face that Jo felt comforted in spite of the sharp regret that made her want to box her own ears, and humbly beg Aunt Carrol to burden her with this favor, and see how gratefully she would bear it.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 160,
-   "audio": "data/reading/audio/20261220-2.mp3",
-   "audioKB": 290,
+   "words": 72,
+   "audio": "data/reading/audio/20261221-4.mp3",
+   "audioKB": 127,
    "link": "https://www.gutenberg.org/ebooks/514",
    "aiAssisted": true
   },
   {
-   "id": "20261220-3",
-   "date": "2026-12-20",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
-   "topic": "文学",
+   "id": "20261221-5",
+   "date": "2026-12-21",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "The Adventures of Sherlock Holmes（选段）",
+   "title": "Ngadi Chuli",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“It appears that his arrest did not take place at once, but after the return to Hatherley Farm.",
+     "en": "Ngadi Chuli is a 7,871 metres (25,823 ft) mountain in the Himalayas range, in Nepal.",
      "zh": ""
     },
     {
-     "en": "On the inspector of constabulary informing him that he was a prisoner, he remarked that he was not surprised to hear it, and that it was no more than his deserts.",
+     "en": "It is also known as Peak 29, Dakura, Dakum, Dunapurna, and Gurkha Massif.",
      "zh": ""
     },
     {
-     "en": "This observation of his had the natural effect of removing any traces of doubt which might have remained in the minds of the coroner’s jury.”",
+     "en": "It is the 20th highest mountain in the world.",
+     "zh": ""
+    },
+    {
+     "en": "The first confirmed people to reach the top were Ryszard Gajewski and Maciej Pawlikowski, in 1979.",
+     "zh": ""
+    },
+    {
+     "en": "Hiroshi Watanabe and Lhakpa Tsering may have made it to the top earlier, in 1970.",
+     "zh": ""
+    },
+    {
+     "en": "However, they died on the way down, and their camera was damaged.",
+     "zh": ""
+    },
+    {
+     "en": "So, while the other members of their expedition believed that they made it, it cannot be confirmed.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 74,
-   "audio": "data/reading/audio/20261220-3.mp3",
-   "audioKB": 136,
-   "link": "https://www.gutenberg.org/ebooks/1661",
+   "words": 97,
+   "audio": "data/reading/audio/20261221-5.mp3",
+   "audioKB": 259,
+   "link": "https://simple.wikipedia.org/wiki/Ngadi_Chuli",
    "aiAssisted": true
   },
   {
-   "id": "20261220-4",
-   "date": "2026-12-20",
+   "id": "20261221-6",
+   "date": "2026-12-21",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
@@ -116,91 +188,31 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“You must decide for yourself,” said Elizabeth; “and if, upon mature deliberation, you find that the misery of disobliging his two sisters is more than equivalent to the happiness of being his wife, I advise you, by all means, to refuse him.”",
+     "en": "From the entrance hall, of which Mr.",
+     "zh": ""
+    },
+    {
+     "en": "Collins pointed out, with a rapturous air, the fine proportion and finished ornaments, they followed the servants through an antechamber to the room where Lady Catherine, her daughter, and Mrs.",
+     "zh": ""
+    },
+    {
+     "en": "Jenkinson were sitting.",
+     "zh": ""
+    },
+    {
+     "en": "Her Ladyship, with great condescension, arose to receive them; and as Mrs.",
+     "zh": ""
+    },
+    {
+     "en": "Collins had settled it with her husband that the office of introduction should be hers, it was performed in a proper manner, without any of those apologies and thanks which he would have thought necessary.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 42,
-   "audio": "data/reading/audio/20261220-4.mp3",
-   "audioKB": 85,
+   "words": 87,
+   "audio": "data/reading/audio/20261221-6.mp3",
+   "audioKB": 174,
    "link": "https://www.gutenberg.org/ebooks/1342",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261220-5",
-   "date": "2026-12-20",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Time Machine（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“I do not know how long I sat peering down that well.",
-     "zh": ""
-    },
-    {
-     "en": "It was not for some time that I could succeed in persuading myself that the thing I had seen was human.",
-     "zh": ""
-    },
-    {
-     "en": "But, gradually, the truth dawned on me: that Man had not remained one species, but had differentiated into two distinct animals: that my graceful children of the Upper World were not the sole descendants of our generation, but that this bleached, obscene, nocturnal Thing, which had flashed before me, was also heir to all the ages.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 89,
-   "audio": "data/reading/audio/20261220-5.mp3",
-   "audioKB": 173,
-   "link": "https://www.gutenberg.org/ebooks/35",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261220-6",
-   "date": "2026-12-20",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“It was morning when I awoke, and my first care was to visit the fire.",
-     "zh": ""
-    },
-    {
-     "en": "I uncovered it, and a gentle breeze quickly fanned it into a flame.",
-     "zh": ""
-    },
-    {
-     "en": "I observed this also and contrived a fan of branches, which roused the embers when they were nearly extinguished.",
-     "zh": ""
-    },
-    {
-     "en": "When night came again I found, with pleasure, that the fire gave light as well as heat and that the discovery of this element was useful to me in my food, for I found some of the offals that the travellers had left had been roasted, and tasted much more savoury than the berries I gathered from the trees.",
-     "zh": ""
-    },
-    {
-     "en": "I tried, therefore, to dress my food in the same manner, placing it on the live embers.",
-     "zh": ""
-    },
-    {
-     "en": "I found that the berries were spoiled by this operation, and the nuts and roots much improved.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 140,
-   "audio": "data/reading/audio/20261220-6.mp3",
-   "audioKB": 258,
-   "link": "https://www.gutenberg.org/ebooks/84",
    "aiAssisted": true
   }
  ]
