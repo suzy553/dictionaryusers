@@ -1,119 +1,71 @@
 {
- "updated": "2026-12-22 03:20",
- "date": "2026-12-22",
+ "updated": "2026-12-23 02:22",
+ "date": "2026-12-23",
  "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261222-1",
-   "date": "2026-12-22",
+   "id": "20261223-1",
+   "date": "2026-12-23",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Welsh Springer Spaniel",
+   "title": "Morning Musume",
    "titleZh": "",
    "sentences": [
     {
-     "en": "The Welsh Springer Spaniel is a breed of dog and a member of the spaniel family.",
+     "en": "Morning Musume  is a Japanese girl group.",
      "zh": ""
     },
     {
-     "en": "They are similar to the English Springer Spaniel and historically have also been called the Welsh Spaniel and the Welsh Cocker Spaniel.",
+     "en": "They are what is known as an \"idol group\", although they have distanced themselves from the \"idol\" stereotype.",
      "zh": ""
     },
     {
-     "en": "This breed is usually energetic and helps hunters.",
+     "en": "Most of their songs are happy songs with upbeat music, but they have sad and angry songs too.",
      "zh": ""
     },
     {
-     "en": "They are used as a flushing dog.",
+     "en": "The group can also be called Momusu .",
      "zh": ""
     },
     {
-     "en": "They are closely related to the English Springer Spaniel and the Cocker Spaniel.",
+     "en": "They are the most important group in the Hello!",
+     "zh": ""
+    },
+    {
+     "en": "Project company.",
+     "zh": ""
+    },
+    {
+     "en": "The group is managed by Tsunku, who writes all the lyrics and most of the music the songs, and even produces them.",
+     "zh": ""
+    },
+    {
+     "en": "They were the best-selling female group in Japan for several years, but their sales dropped quite a lot later on, perhaps due to the loss of certain popular members, or because of decisions made by Tsunku or someone else at Hello!",
+     "zh": ""
+    },
+    {
+     "en": "Project or their management company Up-Front Works.",
+     "zh": ""
+    },
+    {
+     "en": "In the past couple of years, however, they have regained some of their popularity in Japan, and they have also gained more foreign fans.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 66,
-   "audio": "data/reading/audio/20261222-1.mp3",
-   "audioKB": 140,
-   "link": "https://simple.wikipedia.org/wiki/Welsh_Springer_Spaniel",
+   "words": 156,
+   "audio": "data/reading/audio/20261223-1.mp3",
+   "audioKB": 331,
+   "link": "https://simple.wikipedia.org/wiki/Morning_Musume",
    "aiAssisted": true
   },
   {
-   "id": "20261222-2",
-   "date": "2026-12-22",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Treasure Island（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“Sir,” said the captain, “if I risk another order, the whole ship’ll come about our ears by the run.",
-     "zh": ""
-    },
-    {
-     "en": "You see, sir, here it is.",
-     "zh": ""
-    },
-    {
-     "en": "I get a rough answer, do I not?",
-     "zh": ""
-    },
-    {
-     "en": "Well, if I speak back, pikes will be going in two shakes; if I don’t, Silver will see there’s something under that, and the game’s up.",
-     "zh": ""
-    },
-    {
-     "en": "Now, we’ve only one man to rely on.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 67,
-   "audio": "data/reading/audio/20261222-2.mp3",
-   "audioKB": 138,
-   "link": "https://www.gutenberg.org/ebooks/120",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261222-3",
-   "date": "2026-12-22",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“During the ensuing days, while the preparations were going forward for the escape of the merchant, the zeal of Felix was warmed by several letters that he received from this lovely girl, who found means to express her thoughts in the language of her lover by the aid of an old man, a servant of her father who understood French.",
-     "zh": ""
-    },
-    {
-     "en": "She thanked him in the most ardent terms for his intended services towards her parent, and at the same time she gently deplored her own fate.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 86,
-   "audio": "data/reading/audio/20261222-3.mp3",
-   "audioKB": 155,
-   "link": "https://www.gutenberg.org/ebooks/84",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261222-4",
-   "date": "2026-12-22",
+   "id": "20261223-2",
+   "date": "2026-12-23",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
@@ -124,80 +76,132 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“It seemed to me that I had happened upon humanity upon the wane.",
+     "en": "“Looking at these stars suddenly dwarfed my own troubles and all the gravities of terrestrial life.",
      "zh": ""
     },
     {
-     "en": "The ruddy sunset set me thinking of the sunset of mankind.",
+     "en": "I thought of their unfathomable distance, and the slow inevitable drift of their movements out of the unknown past into the unknown future.",
      "zh": ""
     },
     {
-     "en": "For the first time I began to realise an odd consequence of the social effort in which we are at present engaged.",
+     "en": "I thought of the great precessional cycle that the pole of the earth describes.",
      "zh": ""
     },
     {
-     "en": "And yet, come to think, it is a logical consequence enough.",
+     "en": "Only forty times had that silent revolution occurred during all the years that I had traversed.",
      "zh": ""
     },
     {
-     "en": "Strength is the outcome of need; security sets a premium on feebleness.",
+     "en": "And during these few revolutions all the activity, all the traditions, the complex organisations, the nations, languages, literatures, aspirations, even the mere memory of Man as I knew him, had been swept out of existence.",
      "zh": ""
     },
     {
-     "en": "The work of ameliorating the conditions of life—the true civilising process that makes life more and more secure—had gone steadily on to a climax.",
+     "en": "Instead were these frail creatures who had forgotten their high ancestry, and the white Things of which I went in terror.",
      "zh": ""
     },
     {
-     "en": "One triumph of a united humanity over Nature had followed another.",
+     "en": "Then I thought of the Great Fear that was between the two species, and for the first time, with a sudden shiver, came the clear knowledge of what the meat I had seen might be.",
      "zh": ""
     },
     {
-     "en": "Things that are now mere dreams had become projects deliberately put in hand and carried forward.",
+     "en": "Yet it was too horrible!",
      "zh": ""
     },
     {
-     "en": "And the harvest was what I saw!",
+     "en": "I looked at little Weena sleeping beside me, her face white and starlike under the stars, and forthwith dismissed the thought.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 127,
-   "audio": "data/reading/audio/20261222-4.mp3",
-   "audioKB": 280,
+   "words": 186,
+   "audio": "data/reading/audio/20261223-2.mp3",
+   "audioKB": 382,
    "link": "https://www.gutenberg.org/ebooks/35",
    "aiAssisted": true
   },
   {
-   "id": "20261222-5",
-   "date": "2026-12-22",
+   "id": "20261223-3",
+   "date": "2026-12-23",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
+   "title": "Dracula（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Get to your places!” shouted the Queen in a voice of thunder, and people began running about in all directions, tumbling up against each other; however, they got settled down in a minute or two, and the game began.",
+     "en": "Let all be put down exactly.",
      "zh": ""
     },
     {
-     "en": "Alice thought she had never seen such a curious croquet-ground in her life; it was all ridges and furrows; the balls were live hedgehogs, the mallets live flamingoes, and the soldiers had to double themselves up and to stand on their hands and feet, to make the arches.",
+     "en": "Van Helsing and I arrived at Hillingham at eight o’clock.",
+     "zh": ""
+    },
+    {
+     "en": "It was a lovely morning; the bright sunshine and all the fresh feeling of early autumn seemed like the completion of nature’s annual work.",
+     "zh": ""
+    },
+    {
+     "en": "The leaves were turning to all kinds of beautiful colours, but had not yet begun to drop from the trees.",
+     "zh": ""
+    },
+    {
+     "en": "When we entered we met Mrs.",
+     "zh": ""
+    },
+    {
+     "en": "Westenra coming out of the morning room.",
+     "zh": ""
+    },
+    {
+     "en": "She is always an early riser.",
+     "zh": ""
+    },
+    {
+     "en": "She greeted us warmly and said:--",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 87,
-   "audio": "data/reading/audio/20261222-5.mp3",
-   "audioKB": 165,
-   "link": "https://www.gutenberg.org/ebooks/11",
+   "words": 85,
+   "audio": "data/reading/audio/20261223-3.mp3",
+   "audioKB": 178,
+   "link": "https://www.gutenberg.org/ebooks/345",
    "aiAssisted": true
   },
   {
-   "id": "20261222-6",
-   "date": "2026-12-22",
+   "id": "20261223-4",
+   "date": "2026-12-23",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Alexander Smollett, master; David Livesey, ship’s doctor; Abraham Gray, carpenter’s mate; John Trelawney, owner; John Hunter and Richard Joyce, owner’s servants, landsmen--being all that is left faithful of the ship’s company--with stores for ten days at short rations, came ashore this day and flew British colours on the log-house in Treasure Island.",
+     "zh": ""
+    },
+    {
+     "en": "Thomas Redruth, owner’s servant, landsman, shot by the mutineers; James Hawkins, cabin-boy--",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 64,
+   "audio": "data/reading/audio/20261223-4.mp3",
+   "audioKB": 167,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261223-5",
+   "date": "2026-12-23",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
@@ -208,31 +212,67 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "The introduction, however, was immediately made; and as she named their relationship to herself, she stole a sly look at him, to see how he bore it; and was not without the expectation of his decamping as fast as he could from such disgraceful companions.",
+     "en": "“It gives me the greatest pleasure to hear that you have passed your time not disagreeably.",
      "zh": ""
     },
     {
-     "en": "That he was _surprised_ by the connection was evident: he sustained it, however, with fortitude: and, so far from going away, turned back with them, and entered into conversation with Mr.",
+     "en": "We have certainly done our best; and most fortunately having it in our power to introduce you to very superior society, and from our connection with Rosings, the frequent means of varying the humble home scene, I think we may flatter ourselves that your Hunsford visit cannot have been entirely irksome.",
      "zh": ""
     },
     {
-     "en": "Elizabeth could not but be pleased, could not but triumph.",
+     "en": "Our situation with regard to Lady Catherine’s family is, indeed, the sort of extraordinary advantage and blessing which few can boast.",
      "zh": ""
     },
     {
-     "en": "It was consoling that he should know she had some relations for whom there was no need to blush.",
+     "en": "You see on what a footing we are.",
      "zh": ""
     },
     {
-     "en": "She listened most attentively to all that passed between them, and gloried in every expression, every sentence of her uncle, which marked his intelligence, his taste, or his good manners.",
+     "en": "You see how continually we are engaged there.",
+     "zh": ""
+    },
+    {
+     "en": "In truth, I must acknowledge, that, with all the disadvantages of this humble parsonage, I should not think anyone abiding in it an object of compassion, while they are sharers of our intimacy at Rosings.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 135,
-   "audio": "data/reading/audio/20261222-6.mp3",
-   "audioKB": 281,
+   "words": 139,
+   "audio": "data/reading/audio/20261223-5.mp3",
+   "audioKB": 285,
    "link": "https://www.gutenberg.org/ebooks/1342",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261223-6",
+   "date": "2026-12-23",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Alice's Adventures in Wonderland（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Once more she found herself in the long hall, and close to the little glass table.",
+     "zh": ""
+    },
+    {
+     "en": "“Now, I’ll manage better this time,” she said to herself, and began by taking the little golden key, and unlocking the door that led into the garden.",
+     "zh": ""
+    },
+    {
+     "en": "Then she went to work nibbling at the mushroom (she had kept a piece of it in her pocket) till she was about a foot high: then she walked down the little passage: and _then_—she found herself at last in the beautiful garden, among the bright flower-beds and the cool fountains.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 94,
+   "audio": "data/reading/audio/20261223-6.mp3",
+   "audioKB": 181,
+   "link": "https://www.gutenberg.org/ebooks/11",
    "aiAssisted": true
   }
  ]
