@@ -1,71 +1,51 @@
 {
- "updated": "2026-12-23 02:22",
- "date": "2026-12-23",
+ "updated": "2026-12-24 02:39",
+ "date": "2026-12-24",
  "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261223-1",
-   "date": "2026-12-23",
+   "id": "20261224-1",
+   "date": "2026-12-24",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Morning Musume",
+   "title": "President of Finland",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Morning Musume  is a Japanese girl group.",
+     "en": "The President of the Republic of Finland is the nation's head of state.",
      "zh": ""
     },
     {
-     "en": "They are what is known as an \"idol group\", although they have distanced themselves from the \"idol\" stereotype.",
+     "en": "The president is elected directly by the people of Finland for a term of six years.",
      "zh": ""
     },
     {
-     "en": "Most of their songs are happy songs with upbeat music, but they have sad and angry songs too.",
+     "en": "Since 1991, no president may be elected for more than two consecutive terms.",
      "zh": ""
     },
     {
-     "en": "The group can also be called Momusu .",
+     "en": "The president must be a native-born Finnish citizen.",
      "zh": ""
     },
     {
-     "en": "They are the most important group in the Hello!",
-     "zh": ""
-    },
-    {
-     "en": "Project company.",
-     "zh": ""
-    },
-    {
-     "en": "The group is managed by Tsunku, who writes all the lyrics and most of the music the songs, and even produces them.",
-     "zh": ""
-    },
-    {
-     "en": "They were the best-selling female group in Japan for several years, but their sales dropped quite a lot later on, perhaps due to the loss of certain popular members, or because of decisions made by Tsunku or someone else at Hello!",
-     "zh": ""
-    },
-    {
-     "en": "Project or their management company Up-Front Works.",
-     "zh": ""
-    },
-    {
-     "en": "In the past couple of years, however, they have regained some of their popularity in Japan, and they have also gained more foreign fans.",
+     "en": "The office was created by the Constitution Act of 1919.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 156,
-   "audio": "data/reading/audio/20261223-1.mp3",
-   "audioKB": 331,
-   "link": "https://simple.wikipedia.org/wiki/Morning_Musume",
+   "words": 60,
+   "audio": "data/reading/audio/20261224-1.mp3",
+   "audioKB": 141,
+   "link": "https://simple.wikipedia.org/wiki/President_of_Finland",
    "aiAssisted": true
   },
   {
-   "id": "20261223-2",
-   "date": "2026-12-23",
+   "id": "20261224-2",
+   "date": "2026-12-24",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
@@ -76,52 +56,60 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Looking at these stars suddenly dwarfed my own troubles and all the gravities of terrestrial life.",
+     "en": "“The material of the Palace proved on examination to be indeed porcelain, and along the face of it I saw an inscription in some unknown character.",
      "zh": ""
     },
     {
-     "en": "I thought of their unfathomable distance, and the slow inevitable drift of their movements out of the unknown past into the unknown future.",
+     "en": "I thought, rather foolishly, that Weena might help me to interpret this, but I only learnt that the bare idea of writing had never entered her head.",
      "zh": ""
     },
     {
-     "en": "I thought of the great precessional cycle that the pole of the earth describes.",
-     "zh": ""
-    },
-    {
-     "en": "Only forty times had that silent revolution occurred during all the years that I had traversed.",
-     "zh": ""
-    },
-    {
-     "en": "And during these few revolutions all the activity, all the traditions, the complex organisations, the nations, languages, literatures, aspirations, even the mere memory of Man as I knew him, had been swept out of existence.",
-     "zh": ""
-    },
-    {
-     "en": "Instead were these frail creatures who had forgotten their high ancestry, and the white Things of which I went in terror.",
-     "zh": ""
-    },
-    {
-     "en": "Then I thought of the Great Fear that was between the two species, and for the first time, with a sudden shiver, came the clear knowledge of what the meat I had seen might be.",
-     "zh": ""
-    },
-    {
-     "en": "Yet it was too horrible!",
-     "zh": ""
-    },
-    {
-     "en": "I looked at little Weena sleeping beside me, her face white and starlike under the stars, and forthwith dismissed the thought.",
+     "en": "She always seemed to me, I fancy, more human than she was, perhaps because her affection was so human.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 186,
-   "audio": "data/reading/audio/20261223-2.mp3",
-   "audioKB": 382,
+   "words": 72,
+   "audio": "data/reading/audio/20261224-2.mp3",
+   "audioKB": 145,
    "link": "https://www.gutenberg.org/ebooks/35",
    "aiAssisted": true
   },
   {
-   "id": "20261223-3",
-   "date": "2026-12-23",
+   "id": "20261224-3",
+   "date": "2026-12-24",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "ISRO",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "The Indian Space Research Organisation is the agency of India that deals with space exploration and astronomy.",
+     "zh": ""
+    },
+    {
+     "en": "Also known as ISRO, the organisation has made many successes since its creation in 1969.",
+     "zh": ""
+    },
+    {
+     "en": "It built and launched the Mars Orbiter Mission which made India the first country to get to Mars on its first try.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 54,
+   "audio": "data/reading/audio/20261224-3.mp3",
+   "audioKB": 124,
+   "link": "https://simple.wikipedia.org/wiki/ISRO",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261224-4",
+   "date": "2026-12-24",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Bram Stoker · Dracula · Project Gutenberg",
@@ -132,76 +120,24 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "Let all be put down exactly.",
+     "en": "So I can finish this diary; and God only knows if I shall ever begin another.",
      "zh": ""
     },
     {
-     "en": "Van Helsing and I arrived at Hillingham at eight o’clock.",
-     "zh": ""
-    },
-    {
-     "en": "It was a lovely morning; the bright sunshine and all the fresh feeling of early autumn seemed like the completion of nature’s annual work.",
-     "zh": ""
-    },
-    {
-     "en": "The leaves were turning to all kinds of beautiful colours, but had not yet begun to drop from the trees.",
-     "zh": ""
-    },
-    {
-     "en": "When we entered we met Mrs.",
-     "zh": ""
-    },
-    {
-     "en": "Westenra coming out of the morning room.",
-     "zh": ""
-    },
-    {
-     "en": "She is always an early riser.",
-     "zh": ""
-    },
-    {
-     "en": "She greeted us warmly and said:--",
+     "en": "If I do, or if I even open this again, it will be to deal with different people and different themes; for here at the end, where the romance of my life is told, ere I go back to take up the thread of my life-work, I say sadly and without hope,",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 85,
-   "audio": "data/reading/audio/20261223-3.mp3",
-   "audioKB": 178,
+   "words": 68,
+   "audio": "data/reading/audio/20261224-4.mp3",
+   "audioKB": 116,
    "link": "https://www.gutenberg.org/ebooks/345",
    "aiAssisted": true
   },
   {
-   "id": "20261223-4",
-   "date": "2026-12-23",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Treasure Island（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Alexander Smollett, master; David Livesey, ship’s doctor; Abraham Gray, carpenter’s mate; John Trelawney, owner; John Hunter and Richard Joyce, owner’s servants, landsmen--being all that is left faithful of the ship’s company--with stores for ten days at short rations, came ashore this day and flew British colours on the log-house in Treasure Island.",
-     "zh": ""
-    },
-    {
-     "en": "Thomas Redruth, owner’s servant, landsman, shot by the mutineers; James Hawkins, cabin-boy--",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 64,
-   "audio": "data/reading/audio/20261223-4.mp3",
-   "audioKB": 167,
-   "link": "https://www.gutenberg.org/ebooks/120",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261223-5",
-   "date": "2026-12-23",
+   "id": "20261224-5",
+   "date": "2026-12-24",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
@@ -212,67 +148,67 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“It gives me the greatest pleasure to hear that you have passed your time not disagreeably.",
+     "en": "Colonel Fitzwilliam’s manners were very much admired at the Parsonage, and the ladies all felt that he must add considerably to the pleasure of their engagements at Rosings.",
      "zh": ""
     },
     {
-     "en": "We have certainly done our best; and most fortunately having it in our power to introduce you to very superior society, and from our connection with Rosings, the frequent means of varying the humble home scene, I think we may flatter ourselves that your Hunsford visit cannot have been entirely irksome.",
+     "en": "It was some days, however, before they received any invitation thither, for while there were visitors in the house they could not be necessary; and it was not till Easter-day, almost a week after the gentlemen’s arrival, that they were honoured by such an attention, and then they were merely asked on leaving church to come there in the evening.",
      "zh": ""
     },
     {
-     "en": "Our situation with regard to Lady Catherine’s family is, indeed, the sort of extraordinary advantage and blessing which few can boast.",
+     "en": "For the last week they had seen very little of either Lady Catherine or her daughter.",
      "zh": ""
     },
     {
-     "en": "You see on what a footing we are.",
+     "en": "Colonel Fitzwilliam had called at the Parsonage more than once during the time, but Mr.",
      "zh": ""
     },
     {
-     "en": "You see how continually we are engaged there.",
-     "zh": ""
-    },
-    {
-     "en": "In truth, I must acknowledge, that, with all the disadvantages of this humble parsonage, I should not think anyone abiding in it an object of compassion, while they are sharers of our intimacy at Rosings.”",
+     "en": "Darcy they had only seen at church.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 139,
-   "audio": "data/reading/audio/20261223-5.mp3",
-   "audioKB": 285,
+   "words": 126,
+   "audio": "data/reading/audio/20261224-5.mp3",
+   "audioKB": 241,
    "link": "https://www.gutenberg.org/ebooks/1342",
    "aiAssisted": true
   },
   {
-   "id": "20261223-6",
-   "date": "2026-12-23",
+   "id": "20261224-6",
+   "date": "2026-12-24",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
+   "title": "The Adventures of Sherlock Holmes（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Once more she found herself in the long hall, and close to the little glass table.",
+     "en": "We will talk about that.",
      "zh": ""
     },
     {
-     "en": "“Now, I’ll manage better this time,” she said to herself, and began by taking the little golden key, and unlocking the door that led into the garden.",
+     "en": "And now let us hear a true account of the next act.",
      "zh": ""
     },
     {
-     "en": "Then she went to work nibbling at the mushroom (she had kept a piece of it in her pocket) till she was about a foot high: then she walked down the little passage: and _then_—she found herself at last in the beautiful garden, among the bright flower-beds and the cool fountains.",
+     "en": "How came the stone into the goose, and how came the goose into the open market?",
+     "zh": ""
+    },
+    {
+     "en": "Tell us the truth, for there lies your only hope of safety.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 94,
-   "audio": "data/reading/audio/20261223-6.mp3",
-   "audioKB": 181,
-   "link": "https://www.gutenberg.org/ebooks/11",
+   "words": 45,
+   "audio": "data/reading/audio/20261224-6.mp3",
+   "audioKB": 87,
+   "link": "https://www.gutenberg.org/ebooks/1661",
    "aiAssisted": true
   }
  ]
