@@ -1,183 +1,11 @@
 {
- "updated": "2026-12-24 02:39",
- "date": "2026-12-24",
- "source": "Project Gutenberg / Simple Wikipedia",
+ "updated": "2026-12-25 02:36",
+ "date": "2026-12-25",
+ "source": "Project Gutenberg",
  "items": [
   {
-   "id": "20261224-1",
-   "date": "2026-12-24",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "President of Finland",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "The President of the Republic of Finland is the nation's head of state.",
-     "zh": ""
-    },
-    {
-     "en": "The president is elected directly by the people of Finland for a term of six years.",
-     "zh": ""
-    },
-    {
-     "en": "Since 1991, no president may be elected for more than two consecutive terms.",
-     "zh": ""
-    },
-    {
-     "en": "The president must be a native-born Finnish citizen.",
-     "zh": ""
-    },
-    {
-     "en": "The office was created by the Constitution Act of 1919.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 60,
-   "audio": "data/reading/audio/20261224-1.mp3",
-   "audioKB": 141,
-   "link": "https://simple.wikipedia.org/wiki/President_of_Finland",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261224-2",
-   "date": "2026-12-24",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Time Machine（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“The material of the Palace proved on examination to be indeed porcelain, and along the face of it I saw an inscription in some unknown character.",
-     "zh": ""
-    },
-    {
-     "en": "I thought, rather foolishly, that Weena might help me to interpret this, but I only learnt that the bare idea of writing had never entered her head.",
-     "zh": ""
-    },
-    {
-     "en": "She always seemed to me, I fancy, more human than she was, perhaps because her affection was so human.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 72,
-   "audio": "data/reading/audio/20261224-2.mp3",
-   "audioKB": 145,
-   "link": "https://www.gutenberg.org/ebooks/35",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261224-3",
-   "date": "2026-12-24",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "ISRO",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "The Indian Space Research Organisation is the agency of India that deals with space exploration and astronomy.",
-     "zh": ""
-    },
-    {
-     "en": "Also known as ISRO, the organisation has made many successes since its creation in 1969.",
-     "zh": ""
-    },
-    {
-     "en": "It built and launched the Mars Orbiter Mission which made India the first country to get to Mars on its first try.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 54,
-   "audio": "data/reading/audio/20261224-3.mp3",
-   "audioKB": 124,
-   "link": "https://simple.wikipedia.org/wiki/ISRO",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261224-4",
-   "date": "2026-12-24",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Dracula（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "So I can finish this diary; and God only knows if I shall ever begin another.",
-     "zh": ""
-    },
-    {
-     "en": "If I do, or if I even open this again, it will be to deal with different people and different themes; for here at the end, where the romance of my life is told, ere I go back to take up the thread of my life-work, I say sadly and without hope,",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 68,
-   "audio": "data/reading/audio/20261224-4.mp3",
-   "audioKB": 116,
-   "link": "https://www.gutenberg.org/ebooks/345",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261224-5",
-   "date": "2026-12-24",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Pride and Prejudice（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Colonel Fitzwilliam’s manners were very much admired at the Parsonage, and the ladies all felt that he must add considerably to the pleasure of their engagements at Rosings.",
-     "zh": ""
-    },
-    {
-     "en": "It was some days, however, before they received any invitation thither, for while there were visitors in the house they could not be necessary; and it was not till Easter-day, almost a week after the gentlemen’s arrival, that they were honoured by such an attention, and then they were merely asked on leaving church to come there in the evening.",
-     "zh": ""
-    },
-    {
-     "en": "For the last week they had seen very little of either Lady Catherine or her daughter.",
-     "zh": ""
-    },
-    {
-     "en": "Colonel Fitzwilliam had called at the Parsonage more than once during the time, but Mr.",
-     "zh": ""
-    },
-    {
-     "en": "Darcy they had only seen at church.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 126,
-   "audio": "data/reading/audio/20261224-5.mp3",
-   "audioKB": 241,
-   "link": "https://www.gutenberg.org/ebooks/1342",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261224-6",
-   "date": "2026-12-24",
+   "id": "20261225-1",
+   "date": "2026-12-25",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
@@ -188,27 +16,203 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "We will talk about that.",
+     "en": "“Is such as we might expect.",
      "zh": ""
     },
     {
-     "en": "And now let us hear a true account of the next act.",
+     "en": "It ran, if I remember right, ‘sent the pips to A, B, and C’—that is, sent the society’s warning to them.",
      "zh": ""
     },
     {
-     "en": "How came the stone into the goose, and how came the goose into the open market?",
+     "en": "Then there are successive entries that A and B cleared, or left the country, and finally that C was visited, with, I fear, a sinister result for C.",
      "zh": ""
     },
     {
-     "en": "Tell us the truth, for there lies your only hope of safety.”",
+     "en": "Well, I think, Doctor, that we may let some light into this dark place, and I believe that the only chance young Openshaw has in the meantime is to do what I have told him.",
+     "zh": ""
+    },
+    {
+     "en": "There is nothing more to be said or to be done to-night, so hand me over my violin and let us try to forget for half an hour the miserable weather and the still more miserable ways of our fellow men.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 131,
+   "audio": "data/reading/audio/20261225-1.mp3",
+   "audioKB": 239,
+   "link": "https://www.gutenberg.org/ebooks/1661",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261225-2",
+   "date": "2026-12-25",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Little Women（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Never till I’m stiff and old and have to use a crutch.",
+     "zh": ""
+    },
+    {
+     "en": "Don’t try to make me grow up before my time, Meg.",
+     "zh": ""
+    },
+    {
+     "en": "It’s hard enough to have you change all of a sudden.",
+     "zh": ""
+    },
+    {
+     "en": "Let me be a little girl as long as I can.”",
      "zh": ""
     }
    ],
    "glossary": [],
    "words": 45,
-   "audio": "data/reading/audio/20261224-6.mp3",
-   "audioKB": 87,
-   "link": "https://www.gutenberg.org/ebooks/1661",
+   "audio": "data/reading/audio/20261225-2.mp3",
+   "audioKB": 82,
+   "link": "https://www.gutenberg.org/ebooks/514",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261225-3",
+   "date": "2026-12-25",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“A few days after, the Turk entered his daughter’s apartment and told her hastily that he had reason to believe that his residence at Leghorn had been divulged and that he should speedily be delivered up to the French government; he had consequently hired a vessel to convey him to Constantinople, for which city he should sail in a few hours.",
+     "zh": ""
+    },
+    {
+     "en": "He intended to leave his daughter under the care of a confidential servant, to follow at her leisure with the greater part of his property, which had not yet arrived at Leghorn.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 93,
+   "audio": "data/reading/audio/20261225-3.mp3",
+   "audioKB": 167,
+   "link": "https://www.gutenberg.org/ebooks/84",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261225-4",
+   "date": "2026-12-25",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Alice's Adventures in Wonderland（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Very soon the Rabbit noticed Alice, as she went hunting about, and called out to her in an angry tone, “Why, Mary Ann, what _are_ you doing out here?",
+     "zh": ""
+    },
+    {
+     "en": "Run home this moment, and fetch me a pair of gloves and a fan!",
+     "zh": ""
+    },
+    {
+     "en": "Quick, now!” And Alice was so much frightened that she ran off at once in the direction it pointed to, without trying to explain the mistake it had made.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 72,
+   "audio": "data/reading/audio/20261225-4.mp3",
+   "audioKB": 148,
+   "link": "https://www.gutenberg.org/ebooks/11",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261225-5",
+   "date": "2026-12-25",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Wounded as he was, it was wonderful how fast he could move, his grizzled hair tumbling over his face, and his face itself as red as a red ensign with his haste and fury.",
+     "zh": ""
+    },
+    {
+     "en": "I had no time to try my other pistol, nor indeed much inclination, for I was sure it would be useless.",
+     "zh": ""
+    },
+    {
+     "en": "One thing I saw plainly: I must not simply retreat before him, or he would speedily hold me boxed into the bows, as a moment since he had so nearly boxed me in the stern.",
+     "zh": ""
+    },
+    {
+     "en": "Once so caught, and nine or ten inches of the blood-stained dirk would be my last experience on this side of eternity.",
+     "zh": ""
+    },
+    {
+     "en": "I placed my palms against the main-mast, which was of a goodish bigness, and waited, every nerve upon the stretch.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 132,
+   "audio": "data/reading/audio/20261225-5.mp3",
+   "audioKB": 247,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261225-6",
+   "date": "2026-12-25",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Pride and Prejudice（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Colonel Forster did own that he had often suspected some partiality, especially on Lydia’s side, but nothing to give him any alarm.",
+     "zh": ""
+    },
+    {
+     "en": "I am so grieved for him.",
+     "zh": ""
+    },
+    {
+     "en": "His behaviour was attentive and kind to the utmost.",
+     "zh": ""
+    },
+    {
+     "en": "He _was_ coming to us, in order to assure us of his concern, before he had any idea of their not being gone to Scotland: when that apprehension first got abroad, it hastened his journey.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 72,
+   "audio": "data/reading/audio/20261225-6.mp3",
+   "audioKB": 157,
+   "link": "https://www.gutenberg.org/ebooks/1342",
    "aiAssisted": true
   }
  ]
