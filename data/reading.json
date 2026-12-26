@@ -1,115 +1,43 @@
 {
- "updated": "2026-12-25 02:36",
- "date": "2026-12-25",
+ "updated": "2026-12-26 02:21",
+ "date": "2026-12-26",
  "source": "Project Gutenberg",
  "items": [
   {
-   "id": "20261225-1",
-   "date": "2026-12-25",
+   "id": "20261226-1",
+   "date": "2026-12-26",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
+   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "The Adventures of Sherlock Holmes（选段）",
+   "title": "Dracula（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Is such as we might expect.",
+     "en": "“I agree with you with all my heart,” I answered earnestly, for I did not want him to weaken in this matter.",
      "zh": ""
     },
     {
-     "en": "It ran, if I remember right, ‘sent the pips to A, B, and C’—that is, sent the society’s warning to them.",
+     "en": "Harker is better out of it.",
      "zh": ""
     },
     {
-     "en": "Then there are successive entries that A and B cleared, or left the country, and finally that C was visited, with, I fear, a sinister result for C.",
-     "zh": ""
-    },
-    {
-     "en": "Well, I think, Doctor, that we may let some light into this dark place, and I believe that the only chance young Openshaw has in the meantime is to do what I have told him.",
-     "zh": ""
-    },
-    {
-     "en": "There is nothing more to be said or to be done to-night, so hand me over my violin and let us try to forget for half an hour the miserable weather and the still more miserable ways of our fellow men.”",
+     "en": "Things are quite bad enough for us, all men of the world, and who have been in many tight places in our time; but it is no place for a woman, and if she had remained in touch with the affair, it would in time infallibly have wrecked her.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 131,
-   "audio": "data/reading/audio/20261225-1.mp3",
-   "audioKB": 239,
-   "link": "https://www.gutenberg.org/ebooks/1661",
+   "words": 77,
+   "audio": "data/reading/audio/20261226-1.mp3",
+   "audioKB": 126,
+   "link": "https://www.gutenberg.org/ebooks/345",
    "aiAssisted": true
   },
   {
-   "id": "20261225-2",
-   "date": "2026-12-25",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Little Women（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“Never till I’m stiff and old and have to use a crutch.",
-     "zh": ""
-    },
-    {
-     "en": "Don’t try to make me grow up before my time, Meg.",
-     "zh": ""
-    },
-    {
-     "en": "It’s hard enough to have you change all of a sudden.",
-     "zh": ""
-    },
-    {
-     "en": "Let me be a little girl as long as I can.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 45,
-   "audio": "data/reading/audio/20261225-2.mp3",
-   "audioKB": 82,
-   "link": "https://www.gutenberg.org/ebooks/514",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261225-3",
-   "date": "2026-12-25",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“A few days after, the Turk entered his daughter’s apartment and told her hastily that he had reason to believe that his residence at Leghorn had been divulged and that he should speedily be delivered up to the French government; he had consequently hired a vessel to convey him to Constantinople, for which city he should sail in a few hours.",
-     "zh": ""
-    },
-    {
-     "en": "He intended to leave his daughter under the care of a confidential servant, to follow at her leisure with the greater part of his property, which had not yet arrived at Leghorn.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 93,
-   "audio": "data/reading/audio/20261225-3.mp3",
-   "audioKB": 167,
-   "link": "https://www.gutenberg.org/ebooks/84",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261225-4",
-   "date": "2026-12-25",
+   "id": "20261226-2",
+   "date": "2026-12-26",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
@@ -120,68 +48,76 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "Very soon the Rabbit noticed Alice, as she went hunting about, and called out to her in an angry tone, “Why, Mary Ann, what _are_ you doing out here?",
-     "zh": ""
-    },
-    {
-     "en": "Run home this moment, and fetch me a pair of gloves and a fan!",
-     "zh": ""
-    },
-    {
-     "en": "Quick, now!” And Alice was so much frightened that she ran off at once in the direction it pointed to, without trying to explain the mistake it had made.",
+     "en": "“Come, my head’s free at last!” said Alice in a tone of delight, which changed into alarm in another moment, when she found that her shoulders were nowhere to be found: all she could see, when she looked down, was an immense length of neck, which seemed to rise like a stalk out of a sea of green leaves that lay far below her.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 72,
-   "audio": "data/reading/audio/20261225-4.mp3",
-   "audioKB": 148,
+   "words": 64,
+   "audio": "data/reading/audio/20261226-2.mp3",
+   "audioKB": 106,
    "link": "https://www.gutenberg.org/ebooks/11",
    "aiAssisted": true
   },
   {
-   "id": "20261225-5",
-   "date": "2026-12-25",
+   "id": "20261226-3",
+   "date": "2026-12-26",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Treasure Island（选段）",
+   "title": "Little Women（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Wounded as he was, it was wonderful how fast he could move, his grizzled hair tumbling over his face, and his face itself as red as a red ensign with his haste and fury.",
+     "en": "Why, Jo, your stories are works of Shakespeare compared to half the rubbish that is published every day.",
      "zh": ""
     },
     {
-     "en": "I had no time to try my other pistol, nor indeed much inclination, for I was sure it would be useless.",
-     "zh": ""
-    },
-    {
-     "en": "One thing I saw plainly: I must not simply retreat before him, or he would speedily hold me boxed into the bows, as a moment since he had so nearly boxed me in the stern.",
-     "zh": ""
-    },
-    {
-     "en": "Once so caught, and nine or ten inches of the blood-stained dirk would be my last experience on this side of eternity.",
-     "zh": ""
-    },
-    {
-     "en": "I placed my palms against the main-mast, which was of a goodish bigness, and waited, every nerve upon the stretch.",
+     "en": "Won’t it be fun to see them in print, and shan’t we feel proud of our authoress?”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 132,
-   "audio": "data/reading/audio/20261225-5.mp3",
-   "audioKB": 247,
-   "link": "https://www.gutenberg.org/ebooks/120",
+   "words": 35,
+   "audio": "data/reading/audio/20261226-3.mp3",
+   "audioKB": 66,
+   "link": "https://www.gutenberg.org/ebooks/514",
    "aiAssisted": true
   },
   {
-   "id": "20261225-6",
-   "date": "2026-12-25",
+   "id": "20261226-4",
+   "date": "2026-12-26",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "But he found that a traveller’s life is one that includes much pain amidst its enjoyments.",
+     "zh": ""
+    },
+    {
+     "en": "His feelings are for ever on the stretch; and when he begins to sink into repose, he finds himself obliged to quit that on which he rests in pleasure for something new, which again engages his attention, and which also he forsakes for other novelties.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 61,
+   "audio": "data/reading/audio/20261226-4.mp3",
+   "audioKB": 118,
+   "link": "https://www.gutenberg.org/ebooks/84",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261226-5",
+   "date": "2026-12-26",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
@@ -192,27 +128,75 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Colonel Forster did own that he had often suspected some partiality, especially on Lydia’s side, but nothing to give him any alarm.",
+     "en": "On the following Monday, Mrs.",
      "zh": ""
     },
     {
-     "en": "I am so grieved for him.",
+     "en": "Bennet had the pleasure of receiving her brother and his wife, who came, as usual, to spend the Christmas at Longbourn.",
      "zh": ""
     },
     {
-     "en": "His behaviour was attentive and kind to the utmost.",
+     "en": "Gardiner was a sensible, gentlemanlike man, greatly superior to his sister, as well by nature as education.",
      "zh": ""
     },
     {
-     "en": "He _was_ coming to us, in order to assure us of his concern, before he had any idea of their not being gone to Scotland: when that apprehension first got abroad, it hastened his journey.”",
+     "en": "The Netherfield ladies would have had difficulty in believing that a man who lived by trade, and within view of his own warehouses, could have been so well-bred and agreeable.",
+     "zh": ""
+    },
+    {
+     "en": "Gardiner, who was several years younger than Mrs.",
+     "zh": ""
+    },
+    {
+     "en": "Philips, was an amiable, intelligent, elegant woman, and a great favourite with her Longbourn nieces.",
+     "zh": ""
+    },
+    {
+     "en": "Between the two eldest and herself especially, there subsisted a very particular regard.",
+     "zh": ""
+    },
+    {
+     "en": "They had frequently been staying with her in town.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 72,
-   "audio": "data/reading/audio/20261225-6.mp3",
-   "audioKB": 157,
+   "words": 118,
+   "audio": "data/reading/audio/20261226-5.mp3",
+   "audioKB": 266,
    "link": "https://www.gutenberg.org/ebooks/1342",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261226-6",
+   "date": "2026-12-26",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "One was the great fire on shore, by which the defeated pirates lay carousing in the swamp.",
+     "zh": ""
+    },
+    {
+     "en": "The other, a mere blur of light upon the darkness, indicated the position of the anchored ship.",
+     "zh": ""
+    },
+    {
+     "en": "She had swung round to the ebb--her bow was now towards me--the only lights on board were in the cabin, and what I saw was merely a reflection on the fog of the strong rays that flowed from the stern window.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 75,
+   "audio": "data/reading/audio/20261226-6.mp3",
+   "audioKB": 138,
+   "link": "https://www.gutenberg.org/ebooks/120",
    "aiAssisted": true
   }
  ]
