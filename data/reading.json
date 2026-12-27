@@ -1,11 +1,55 @@
 {
- "updated": "2026-12-26 02:21",
- "date": "2026-12-26",
- "source": "Project Gutenberg",
+ "updated": "2026-12-27 01:30",
+ "date": "2026-12-27",
+ "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261226-1",
-   "date": "2026-12-26",
+   "id": "20261227-1",
+   "date": "2026-12-27",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "Hyderabad District",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Hyderābād District, is a district of Sindh, Pakistan.",
+     "zh": ""
+    },
+    {
+     "en": "It used to be an administrative division of Sindh until the year 2000 when divisions were abolished.",
+     "zh": ""
+    },
+    {
+     "en": "The capital is the city of Hyderabad.",
+     "zh": ""
+    },
+    {
+     "en": "The Kirthar National Park is in Hyderabad district.",
+     "zh": ""
+    },
+    {
+     "en": "According to the 1998 census of Pakistan.",
+     "zh": ""
+    },
+    {
+     "en": "It had a population of 4,339,445 of which 50.07% were urban, making it the second-most urbanised district of Sindh.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 66,
+   "audio": "data/reading/audio/20261227-1.mp3",
+   "audioKB": 191,
+   "link": "https://simple.wikipedia.org/wiki/Hyderabad_District",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261227-2",
+   "date": "2026-12-27",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Bram Stoker · Dracula · Project Gutenberg",
@@ -16,160 +60,40 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“I agree with you with all my heart,” I answered earnestly, for I did not want him to weaken in this matter.",
+     "en": "I found all the others at home.",
      "zh": ""
     },
     {
-     "en": "Harker is better out of it.",
+     "en": "Mina was looking tired and pale, but she made a gallant effort to be bright and cheerful, it wrung my heart to think that I had had to keep anything from her and so caused her inquietude.",
      "zh": ""
     },
     {
-     "en": "Things are quite bad enough for us, all men of the world, and who have been in many tight places in our time; but it is no place for a woman, and if she had remained in touch with the affair, it would in time infallibly have wrecked her.”",
+     "en": "Thank God, this will be the last night of her looking on at our conferences, and feeling the sting of our not showing our confidence.",
+     "zh": ""
+    },
+    {
+     "en": "It took all my courage to hold to the wise resolution of keeping her out of our grim task.",
+     "zh": ""
+    },
+    {
+     "en": "She seems somehow more reconciled; or else the very subject seems to have become repugnant to her, for when any accidental allusion is made she actually shudders.",
+     "zh": ""
+    },
+    {
+     "en": "I am glad we made our resolution in time, as with such a feeling as this, our growing knowledge would be torture to her.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 77,
-   "audio": "data/reading/audio/20261226-1.mp3",
-   "audioKB": 126,
+   "words": 139,
+   "audio": "data/reading/audio/20261227-2.mp3",
+   "audioKB": 257,
    "link": "https://www.gutenberg.org/ebooks/345",
    "aiAssisted": true
   },
   {
-   "id": "20261226-2",
-   "date": "2026-12-26",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“Come, my head’s free at last!” said Alice in a tone of delight, which changed into alarm in another moment, when she found that her shoulders were nowhere to be found: all she could see, when she looked down, was an immense length of neck, which seemed to rise like a stalk out of a sea of green leaves that lay far below her.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 64,
-   "audio": "data/reading/audio/20261226-2.mp3",
-   "audioKB": 106,
-   "link": "https://www.gutenberg.org/ebooks/11",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261226-3",
-   "date": "2026-12-26",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Little Women（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Why, Jo, your stories are works of Shakespeare compared to half the rubbish that is published every day.",
-     "zh": ""
-    },
-    {
-     "en": "Won’t it be fun to see them in print, and shan’t we feel proud of our authoress?”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 35,
-   "audio": "data/reading/audio/20261226-3.mp3",
-   "audioKB": 66,
-   "link": "https://www.gutenberg.org/ebooks/514",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261226-4",
-   "date": "2026-12-26",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "But he found that a traveller’s life is one that includes much pain amidst its enjoyments.",
-     "zh": ""
-    },
-    {
-     "en": "His feelings are for ever on the stretch; and when he begins to sink into repose, he finds himself obliged to quit that on which he rests in pleasure for something new, which again engages his attention, and which also he forsakes for other novelties.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 61,
-   "audio": "data/reading/audio/20261226-4.mp3",
-   "audioKB": 118,
-   "link": "https://www.gutenberg.org/ebooks/84",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261226-5",
-   "date": "2026-12-26",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Pride and Prejudice（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "On the following Monday, Mrs.",
-     "zh": ""
-    },
-    {
-     "en": "Bennet had the pleasure of receiving her brother and his wife, who came, as usual, to spend the Christmas at Longbourn.",
-     "zh": ""
-    },
-    {
-     "en": "Gardiner was a sensible, gentlemanlike man, greatly superior to his sister, as well by nature as education.",
-     "zh": ""
-    },
-    {
-     "en": "The Netherfield ladies would have had difficulty in believing that a man who lived by trade, and within view of his own warehouses, could have been so well-bred and agreeable.",
-     "zh": ""
-    },
-    {
-     "en": "Gardiner, who was several years younger than Mrs.",
-     "zh": ""
-    },
-    {
-     "en": "Philips, was an amiable, intelligent, elegant woman, and a great favourite with her Longbourn nieces.",
-     "zh": ""
-    },
-    {
-     "en": "Between the two eldest and herself especially, there subsisted a very particular regard.",
-     "zh": ""
-    },
-    {
-     "en": "They had frequently been staying with her in town.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 118,
-   "audio": "data/reading/audio/20261226-5.mp3",
-   "audioKB": 266,
-   "link": "https://www.gutenberg.org/ebooks/1342",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261226-6",
-   "date": "2026-12-26",
+   "id": "20261227-3",
+   "date": "2026-12-27",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
@@ -180,23 +104,107 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "One was the great fire on shore, by which the defeated pirates lay carousing in the swamp.",
+     "en": "Dick was gone but a little while, and during his absence Israel spoke straight on in the cook’s ear.",
      "zh": ""
     },
     {
-     "en": "The other, a mere blur of light upon the darkness, indicated the position of the anchored ship.",
-     "zh": ""
-    },
-    {
-     "en": "She had swung round to the ebb--her bow was now towards me--the only lights on board were in the cabin, and what I saw was merely a reflection on the fog of the strong rays that flowed from the stern window.",
+     "en": "It was but a word or two that I could catch, and yet I gathered some important news, for besides other scraps that tended to the same purpose, this whole clause was audible: “Not another man of them’ll jine.” Hence there were still faithful men on board.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 75,
-   "audio": "data/reading/audio/20261226-6.mp3",
-   "audioKB": 138,
+   "words": 66,
+   "audio": "data/reading/audio/20261227-3.mp3",
+   "audioKB": 123,
    "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261227-4",
+   "date": "2026-12-27",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Time Machine（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Seeing the ease and security in which these people were living, I felt that this close resemblance of the sexes was after all what one would expect; for the strength of a man and the softness of a woman, the institution of the family, and the differentiation of occupations are mere militant necessities of an age of physical force.",
+     "zh": ""
+    },
+    {
+     "en": "Where population is balanced and abundant, much childbearing becomes an evil rather than a blessing to the State; where violence comes but rarely and offspring are secure, there is less necessity—indeed there is no necessity—for an efficient family, and the specialisation of the sexes with reference to their children’s needs disappears.",
+     "zh": ""
+    },
+    {
+     "en": "We see some beginnings of this even in our own time, and in this future age it was complete.",
+     "zh": ""
+    },
+    {
+     "en": "This, I must remind you, was my speculation at the time.",
+     "zh": ""
+    },
+    {
+     "en": "Later, I was to appreciate how far it fell short of the reality.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 153,
+   "audio": "data/reading/audio/20261227-4.mp3",
+   "audioKB": 309,
+   "link": "https://www.gutenberg.org/ebooks/35",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261227-5",
+   "date": "2026-12-27",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Little Women（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "This note, prettily written on scented paper, was a great contrast to the next, which was scribbled on a big sheet of thin foreign paper, ornamented with blots and all manner of flourishes and curly-tailed letters.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 36,
+   "audio": "data/reading/audio/20261227-5.mp3",
+   "audioKB": 75,
+   "link": "https://www.gutenberg.org/ebooks/514",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261227-6",
+   "date": "2026-12-27",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Felix conducted the fugitives through France to Lyons and across Mont Cenis to Leghorn, where the merchant had decided to wait a favourable opportunity of passing into some part of the Turkish dominions.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 33,
+   "audio": "data/reading/audio/20261227-6.mp3",
+   "audioKB": 71,
+   "link": "https://www.gutenberg.org/ebooks/84",
    "aiAssisted": true
   }
  ]
