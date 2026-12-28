@@ -1,167 +1,183 @@
 {
- "updated": "2026-12-27 01:30",
- "date": "2026-12-27",
+ "updated": "2026-12-28 02:10",
+ "date": "2026-12-28",
  "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261227-1",
-   "date": "2026-12-27",
+   "id": "20261228-1",
+   "date": "2026-12-28",
    "source": "Simple Wikipedia",
    "license": "CC BY-SA 4.0",
    "attribution": "Simple English Wikipedia",
    "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "Hyderabad District",
+   "title": "Human sexuality",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Hyderābād District, is a district of Sindh, Pakistan.",
+     "en": "Human sexuality is the ability of people to have sexual experiences and feelings.",
      "zh": ""
     },
     {
-     "en": "It used to be an administrative division of Sindh until the year 2000 when divisions were abolished.",
+     "en": "This involves biological, erotic, physical, emotional, social, or spiritual feelings and behaviors.",
      "zh": ""
     },
     {
-     "en": "The capital is the city of Hyderabad.",
+     "en": "The most common form of human sexuality is heterosexuality, but homosexuality, bisexuality and asexuality exist too.",
      "zh": ""
     },
     {
-     "en": "The Kirthar National Park is in Hyderabad district.",
-     "zh": ""
-    },
-    {
-     "en": "According to the 1998 census of Pakistan.",
-     "zh": ""
-    },
-    {
-     "en": "It had a population of 4,339,445 of which 50.07% were urban, making it the second-most urbanised district of Sindh.",
+     "en": "An abnormal form of sexuality is called a paraphilia, while a normal one is called a normophilia.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 66,
-   "audio": "data/reading/audio/20261227-1.mp3",
-   "audioKB": 191,
-   "link": "https://simple.wikipedia.org/wiki/Hyderabad_District",
+   "words": 58,
+   "audio": "data/reading/audio/20261228-1.mp3",
+   "audioKB": 173,
+   "link": "https://simple.wikipedia.org/wiki/Human_sexuality",
    "aiAssisted": true
   },
   {
-   "id": "20261227-2",
-   "date": "2026-12-27",
+   "id": "20261228-2",
+   "date": "2026-12-28",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Dracula（选段）",
+   "title": "Alice's Adventures in Wonderland（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "I found all the others at home.",
+     "en": "“And yet what a dear little puppy it was!” said Alice, as she leant against a buttercup to rest herself, and fanned herself with one of the leaves: “I should have liked teaching it tricks very much, if—if I’d only been the right size to do it!",
      "zh": ""
     },
     {
-     "en": "Mina was looking tired and pale, but she made a gallant effort to be bright and cheerful, it wrung my heart to think that I had had to keep anything from her and so caused her inquietude.",
+     "en": "I’d nearly forgotten that I’ve got to grow up again!",
      "zh": ""
     },
     {
-     "en": "Thank God, this will be the last night of her looking on at our conferences, and feeling the sting of our not showing our confidence.",
+     "en": "Let me see—how _is_ it to be managed?",
      "zh": ""
     },
     {
-     "en": "It took all my courage to hold to the wise resolution of keeping her out of our grim task.",
-     "zh": ""
-    },
-    {
-     "en": "She seems somehow more reconciled; or else the very subject seems to have become repugnant to her, for when any accidental allusion is made she actually shudders.",
-     "zh": ""
-    },
-    {
-     "en": "I am glad we made our resolution in time, as with such a feeling as this, our growing knowledge would be torture to her.",
+     "en": "I suppose I ought to eat or drink something or other; but the great question is, what?”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 139,
-   "audio": "data/reading/audio/20261227-2.mp3",
-   "audioKB": 257,
-   "link": "https://www.gutenberg.org/ebooks/345",
+   "words": 82,
+   "audio": "data/reading/audio/20261228-2.mp3",
+   "audioKB": 159,
+   "link": "https://www.gutenberg.org/ebooks/11",
    "aiAssisted": true
   },
   {
-   "id": "20261227-3",
-   "date": "2026-12-27",
+   "id": "20261228-3",
+   "date": "2026-12-28",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "Sakoku",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Sakoku was the foreign policy of Japan under which no foreigner or Japanese could enter or leave the country on penalty of death.",
+     "zh": ""
+    },
+    {
+     "en": "The policy was enacted by the Tokugawa Shogunate under Tokugawa Iemitsu through a number of edicts and policies from 1633-1639 and remained in effect until 1854 with the arrival of Commodore Matthew Perry and the opening of Japan.",
+     "zh": ""
+    },
+    {
+     "en": "It was still illegal to leave Japan until the Meiji Restoration (1868).",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 73,
+   "audio": "data/reading/audio/20261228-3.mp3",
+   "audioKB": 175,
+   "link": "https://simple.wikipedia.org/wiki/Sakoku",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261228-4",
+   "date": "2026-12-28",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Treasure Island（选段）",
+   "title": "The Adventures of Sherlock Holmes（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "Dick was gone but a little while, and during his absence Israel spoke straight on in the cook’s ear.",
+     "en": "“In this sinister way I came into my inheritance.",
      "zh": ""
     },
     {
-     "en": "It was but a word or two that I could catch, and yet I gathered some important news, for besides other scraps that tended to the same purpose, this whole clause was audible: “Not another man of them’ll jine.” Hence there were still faithful men on board.",
+     "en": "You will ask me why I did not dispose of it?",
+     "zh": ""
+    },
+    {
+     "en": "I answer, because I was well convinced that our troubles were in some way dependent upon an incident in my uncle’s life, and that the danger would be as pressing in one house as in another.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 66,
-   "audio": "data/reading/audio/20261227-3.mp3",
-   "audioKB": 123,
-   "link": "https://www.gutenberg.org/ebooks/120",
+   "words": 56,
+   "audio": "data/reading/audio/20261228-4.mp3",
+   "audioKB": 102,
+   "link": "https://www.gutenberg.org/ebooks/1661",
    "aiAssisted": true
   },
   {
-   "id": "20261227-4",
-   "date": "2026-12-27",
+   "id": "20261228-5",
+   "date": "2026-12-28",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "The Time Machine（选段）",
+   "title": "Pride and Prejudice（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Seeing the ease and security in which these people were living, I felt that this close resemblance of the sexes was after all what one would expect; for the strength of a man and the softness of a woman, the institution of the family, and the differentiation of occupations are mere militant necessities of an age of physical force.",
+     "en": "Her fellow-travellers the next day were not of a kind to make her think him less agreeable.",
      "zh": ""
     },
     {
-     "en": "Where population is balanced and abundant, much childbearing becomes an evil rather than a blessing to the State; where violence comes but rarely and offspring are secure, there is less necessity—indeed there is no necessity—for an efficient family, and the specialisation of the sexes with reference to their children’s needs disappears.",
+     "en": "Sir William Lucas, and his daughter Maria, a good-humoured girl, but as empty-headed as himself, had nothing to say that could be worth hearing, and were listened to with about as much delight as the rattle of the chaise.",
      "zh": ""
     },
     {
-     "en": "We see some beginnings of this even in our own time, and in this future age it was complete.",
+     "en": "Elizabeth loved absurdities, but she had known Sir William’s too long.",
      "zh": ""
     },
     {
-     "en": "This, I must remind you, was my speculation at the time.",
-     "zh": ""
-    },
-    {
-     "en": "Later, I was to appreciate how far it fell short of the reality.",
+     "en": "He could tell her nothing new of the wonders of his presentation and knighthood; and his civilities were worn out, like his information.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 153,
-   "audio": "data/reading/audio/20261227-4.mp3",
-   "audioKB": 309,
-   "link": "https://www.gutenberg.org/ebooks/35",
+   "words": 90,
+   "audio": "data/reading/audio/20261228-5.mp3",
+   "audioKB": 178,
+   "link": "https://www.gutenberg.org/ebooks/1342",
    "aiAssisted": true
   },
   {
-   "id": "20261227-5",
-   "date": "2026-12-27",
+   "id": "20261228-6",
+   "date": "2026-12-28",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
@@ -172,39 +188,19 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "This note, prettily written on scented paper, was a great contrast to the next, which was scribbled on a big sheet of thin foreign paper, ornamented with blots and all manner of flourishes and curly-tailed letters.",
+     "en": "“Twins, by Jupiter!” was all he said for a minute, then turning to the women with an appealing look that was comically piteous, he added, “Take ’em quick, somebody!",
      "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 36,
-   "audio": "data/reading/audio/20261227-5.mp3",
-   "audioKB": 75,
-   "link": "https://www.gutenberg.org/ebooks/514",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261227-6",
-   "date": "2026-12-27",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
+    },
     {
-     "en": "“Felix conducted the fugitives through France to Lyons and across Mont Cenis to Leghorn, where the merchant had decided to wait a favourable opportunity of passing into some part of the Turkish dominions.",
+     "en": "I’m going to laugh, and I shall drop ’em.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 33,
-   "audio": "data/reading/audio/20261227-6.mp3",
-   "audioKB": 71,
-   "link": "https://www.gutenberg.org/ebooks/84",
+   "words": 38,
+   "audio": "data/reading/audio/20261228-6.mp3",
+   "audioKB": 77,
+   "link": "https://www.gutenberg.org/ebooks/514",
    "aiAssisted": true
   }
  ]
