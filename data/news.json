@@ -1,12 +1,33 @@
 {
- "updated": "2026-12-28 10:17",
- "date": "2026-12-28",
+ "updated": "2026-12-29 12:20",
+ "date": "2026-12-29",
  "source": "BBC World",
  "items": [
   {
-   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+   "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "date": "2026-12-29",
+   "source": "BBC World"
+  },
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "date": "2026-12-28",
+   "source": "BBC World"
+  },
+  {
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "date": "2026-12-28",
+   "source": "BBC World"
+  },
+  {
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
    "date": "2026-12-27",
    "source": "BBC World"
   },
@@ -14,35 +35,14 @@
    "title": "Serbia's student-led movement declares victory in presidential election",
    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "source": "BBC World"
   },
   {
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "date": "2026-12-27",
-   "source": "BBC World"
-  },
-  {
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-   "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-   "date": "2026-12-27",
-   "source": "BBC World"
-  },
-  {
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "date": "2026-12-27",
-   "source": "BBC World"
-  },
-  {
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "date": "2026-12-27",
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+   "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+   "date": "2026-12-28",
    "source": "BBC World"
   }
  ]
