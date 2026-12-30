@@ -1,143 +1,11 @@
 {
- "updated": "2026-12-29 04:14",
- "date": "2026-12-29",
- "source": "Project Gutenberg / Simple Wikipedia",
+ "updated": "2026-12-30 02:43",
+ "date": "2026-12-30",
+ "source": "Project Gutenberg",
  "items": [
   {
-   "id": "20261229-1",
-   "date": "2026-12-29",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Easter eggplant",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Easter eggplant is a plant of the nightshade family, related to aubergine (=S.melongena).",
-     "zh": ""
-    },
-    {
-     "en": "The stem and leafstalks are green, or very faintly tinged with purple, and bear a few white spines.",
-     "zh": ""
-    },
-    {
-     "en": "Leaves are wavy at the edges.",
-     "zh": ""
-    },
-    {
-     "en": "Flowers are lilac, it is recognized by its oblong fruit, also grown as an ornamental plant, for covering walls or trellises.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 58,
-   "audio": "data/reading/audio/20261229-1.mp3",
-   "audioKB": 145,
-   "link": "https://simple.wikipedia.org/wiki/Easter_eggplant",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261229-2",
-   "date": "2026-12-29",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“As I read, however, I applied much personally to my own feelings and condition.",
-     "zh": ""
-    },
-    {
-     "en": "I found myself similar yet at the same time strangely unlike to the beings concerning whom I read and to whose conversation I was a listener.",
-     "zh": ""
-    },
-    {
-     "en": "I sympathised with and partly understood them, but I was unformed in mind; I was dependent on none and related to none.",
-     "zh": ""
-    },
-    {
-     "en": "‘The path of my departure was free,’ and there was none to lament my annihilation.",
-     "zh": ""
-    },
-    {
-     "en": "My person was hideous and my stature gigantic.",
-     "zh": ""
-    },
-    {
-     "en": "What did this mean?",
-     "zh": ""
-    },
-    {
-     "en": "Whence did I come?",
-     "zh": ""
-    },
-    {
-     "en": "What was my destination?",
-     "zh": ""
-    },
-    {
-     "en": "These questions continually recurred, but I was unable to solve them.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 108,
-   "audio": "data/reading/audio/20261229-2.mp3",
-   "audioKB": 240,
-   "link": "https://www.gutenberg.org/ebooks/84",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261229-3",
-   "date": "2026-12-29",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Adventures of Sherlock Holmes（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“Alas!” replied our visitor, “the very horror of my situation lies in the fact that my fears are so vague, and my suspicions depend so entirely upon small points, which might seem trivial to another, that even he to whom of all others I have a right to look for help and advice looks upon all that I tell him about it as the fancies of a nervous woman.",
-     "zh": ""
-    },
-    {
-     "en": "He does not say so, but I can read it from his soothing answers and averted eyes.",
-     "zh": ""
-    },
-    {
-     "en": "But I have heard, Mr.",
-     "zh": ""
-    },
-    {
-     "en": "Holmes, that you can see deeply into the manifold wickedness of the human heart.",
-     "zh": ""
-    },
-    {
-     "en": "You may advise me how to walk amid the dangers which encompass me.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 118,
-   "audio": "data/reading/audio/20261229-3.mp3",
-   "audioKB": 214,
-   "link": "https://www.gutenberg.org/ebooks/1661",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261229-4",
-   "date": "2026-12-29",
+   "id": "20261230-1",
+   "date": "2026-12-30",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
@@ -148,24 +16,52 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "But here, to Alice’s great surprise, the Duchess’s voice died away, even in the middle of her favourite word ‘moral,’ and the arm that was linked into hers began to tremble.",
+     "en": "“What _can_ all that green stuff be?” said Alice.",
      "zh": ""
     },
     {
-     "en": "Alice looked up, and there stood the Queen in front of them, with her arms folded, frowning like a thunderstorm.",
+     "en": "“And where _have_ my shoulders got to?",
+     "zh": ""
+    },
+    {
+     "en": "And oh, my poor hands, how is it I can’t see you?” She was moving them about as she spoke, but no result seemed to follow, except a little shaking among the distant green leaves.",
      "zh": ""
     }
    ],
    "glossary": [],
    "words": 51,
-   "audio": "data/reading/audio/20261229-4.mp3",
-   "audioKB": 100,
+   "audio": "data/reading/audio/20261230-1.mp3",
+   "audioKB": 119,
    "link": "https://www.gutenberg.org/ebooks/11",
    "aiAssisted": true
   },
   {
-   "id": "20261229-5",
-   "date": "2026-12-29",
+   "id": "20261230-2",
+   "date": "2026-12-30",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Pride and Prejudice（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Yes,” replied Darcy, who could contain himself no longer, “but _that_ was only when I first knew her; for it is many months since I have considered her as one of the handsomest women of my acquaintance.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 37,
+   "audio": "data/reading/audio/20261230-2.mp3",
+   "audioKB": 76,
+   "link": "https://www.gutenberg.org/ebooks/1342",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261230-3",
+   "date": "2026-12-30",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
@@ -176,56 +72,40 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Within the big valves of the door—which were open and broken—we found, instead of the customary hall, a long gallery lit by many side windows.",
+     "en": "“At first, proceeding from the problems of our own age, it seemed clear as daylight to me that the gradual widening of the present merely temporary and social difference between the Capitalist and the Labourer was the key to the whole position.",
      "zh": ""
     },
     {
-     "en": "At the first glance I was reminded of a museum.",
+     "en": "No doubt it will seem grotesque enough to you—and wildly incredible!—and yet even now there are existing circumstances to point that way.",
      "zh": ""
     },
     {
-     "en": "The tiled floor was thick with dust, and a remarkable array of miscellaneous objects was shrouded in the same grey covering.",
+     "en": "There is a tendency to utilise underground space for the less ornamental purposes of civilisation; there is the Metropolitan Railway in London, for instance, there are new electric railways, there are subways, there are underground workrooms and restaurants, and they increase and multiply.",
      "zh": ""
     },
     {
-     "en": "Then I perceived, standing strange and gaunt in the centre of the hall, what was clearly the lower part of a huge skeleton.",
+     "en": "Evidently, I thought, this tendency had increased till Industry had gradually lost its birthright in the sky.",
      "zh": ""
     },
     {
-     "en": "I recognised by the oblique feet that it was some extinct creature after the fashion of the Megatherium.",
+     "en": "I mean that it had gone deeper and deeper into larger and ever larger underground factories, spending a still-increasing amount of its time therein, till, in the end—!",
      "zh": ""
     },
     {
-     "en": "The skull and the upper bones lay beside it in the thick dust, and in one place, where rain-water had dropped through a leak in the roof, the thing itself had been worn away.",
-     "zh": ""
-    },
-    {
-     "en": "Further in the gallery was the huge skeleton barrel of a Brontosaurus.",
-     "zh": ""
-    },
-    {
-     "en": "My museum hypothesis was confirmed.",
-     "zh": ""
-    },
-    {
-     "en": "Going towards the side I found what appeared to be sloping shelves, and clearing away the thick dust, I found the old familiar glass cases of our own time.",
-     "zh": ""
-    },
-    {
-     "en": "But they must have been air-tight to judge from the fair preservation of some of their contents.",
+     "en": "Even now, does not an East-end worker live in such artificial conditions as practically to be cut off from the natural surface of the earth?",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 194,
-   "audio": "data/reading/audio/20261229-5.mp3",
-   "audioKB": 389,
+   "words": 177,
+   "audio": "data/reading/audio/20261230-3.mp3",
+   "audioKB": 378,
    "link": "https://www.gutenberg.org/ebooks/35",
    "aiAssisted": true
   },
   {
-   "id": "20261229-6",
-   "date": "2026-12-29",
+   "id": "20261230-4",
+   "date": "2026-12-30",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Bram Stoker · Dracula · Project Gutenberg",
@@ -236,27 +116,103 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Well, for the life of me, Professor,” I said, “I can’t see anything to laugh at in all that.",
+     "en": "When I came to Renfield’s room I found him lying on the floor on his left side in a glittering pool of blood.",
      "zh": ""
     },
     {
-     "en": "Why, your explanation makes it a harder puzzle than before.",
+     "en": "When I went to move him, it became at once apparent that he had received some terrible injuries; there seemed none of that unity of purpose between the parts of the body which marks even lethargic sanity.",
      "zh": ""
     },
     {
-     "en": "But even if the burial service was comic, what about poor Art and his trouble?",
+     "en": "As the face was exposed I could see that it was horribly bruised, as though it had been beaten against the floor--indeed it was from the face wounds that the pool of blood originated.",
      "zh": ""
     },
     {
-     "en": "Why, his heart was simply breaking.”",
+     "en": "The attendant who was kneeling beside the body said to me as we turned him over:--",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 50,
-   "audio": "data/reading/audio/20261229-6.mp3",
-   "audioKB": 109,
+   "words": 110,
+   "audio": "data/reading/audio/20261230-4.mp3",
+   "audioKB": 187,
    "link": "https://www.gutenberg.org/ebooks/345",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261230-5",
+   "date": "2026-12-30",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "The duration of my absence was left to my own choice; a few months, or at most a year, was the period contemplated.",
+     "zh": ""
+    },
+    {
+     "en": "One paternal kind precaution he had taken to ensure my having a companion.",
+     "zh": ""
+    },
+    {
+     "en": "Without previously communicating with me, he had, in concert with Elizabeth, arranged that Clerval should join me at Strasburgh.",
+     "zh": ""
+    },
+    {
+     "en": "This interfered with the solitude I coveted for the prosecution of my task; yet at the commencement of my journey the presence of my friend could in no way be an impediment, and truly I rejoiced that thus I should be saved many hours of lonely, maddening reflection.",
+     "zh": ""
+    },
+    {
+     "en": "Nay, Henry might stand between me and the intrusion of my foe.",
+     "zh": ""
+    },
+    {
+     "en": "If I were alone, would he not at times force his abhorred presence on me to remind me of my task or to contemplate its progress?",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 141,
+   "audio": "data/reading/audio/20261230-5.mp3",
+   "audioKB": 286,
+   "link": "https://www.gutenberg.org/ebooks/84",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261230-6",
+   "date": "2026-12-30",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Adventures of Sherlock Holmes（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "It was a few weeks before my own marriage, during the days when I was still sharing rooms with Holmes in Baker Street, that he came home from an afternoon stroll to find a letter on the table waiting for him.",
+     "zh": ""
+    },
+    {
+     "en": "I had remained indoors all day, for the weather had taken a sudden turn to rain, with high autumnal winds, and the jezail bullet which I had brought back in one of my limbs as a relic of my Afghan campaign throbbed with dull persistence.",
+     "zh": ""
+    },
+    {
+     "en": "With my body in one easy-chair and my legs upon another, I had surrounded myself with a cloud of newspapers until at last, saturated with the news of the day, I tossed them all aside and lay listless, watching the huge crest and monogram upon the envelope upon the table and wondering lazily who my friend’s noble correspondent could be.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 146,
+   "audio": "data/reading/audio/20261230-6.mp3",
+   "audioKB": 263,
+   "link": "https://www.gutenberg.org/ebooks/1661",
    "aiAssisted": true
   }
  ]
