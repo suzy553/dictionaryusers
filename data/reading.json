@@ -1,191 +1,11 @@
 {
- "updated": "2026-12-30 02:43",
- "date": "2026-12-30",
+ "updated": "2026-12-31 02:43",
+ "date": "2026-12-31",
  "source": "Project Gutenberg",
  "items": [
   {
-   "id": "20261230-1",
-   "date": "2026-12-30",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“What _can_ all that green stuff be?” said Alice.",
-     "zh": ""
-    },
-    {
-     "en": "“And where _have_ my shoulders got to?",
-     "zh": ""
-    },
-    {
-     "en": "And oh, my poor hands, how is it I can’t see you?” She was moving them about as she spoke, but no result seemed to follow, except a little shaking among the distant green leaves.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 51,
-   "audio": "data/reading/audio/20261230-1.mp3",
-   "audioKB": 119,
-   "link": "https://www.gutenberg.org/ebooks/11",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261230-2",
-   "date": "2026-12-30",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Pride and Prejudice（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“Yes,” replied Darcy, who could contain himself no longer, “but _that_ was only when I first knew her; for it is many months since I have considered her as one of the handsomest women of my acquaintance.”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 37,
-   "audio": "data/reading/audio/20261230-2.mp3",
-   "audioKB": 76,
-   "link": "https://www.gutenberg.org/ebooks/1342",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261230-3",
-   "date": "2026-12-30",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "The Time Machine（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“At first, proceeding from the problems of our own age, it seemed clear as daylight to me that the gradual widening of the present merely temporary and social difference between the Capitalist and the Labourer was the key to the whole position.",
-     "zh": ""
-    },
-    {
-     "en": "No doubt it will seem grotesque enough to you—and wildly incredible!—and yet even now there are existing circumstances to point that way.",
-     "zh": ""
-    },
-    {
-     "en": "There is a tendency to utilise underground space for the less ornamental purposes of civilisation; there is the Metropolitan Railway in London, for instance, there are new electric railways, there are subways, there are underground workrooms and restaurants, and they increase and multiply.",
-     "zh": ""
-    },
-    {
-     "en": "Evidently, I thought, this tendency had increased till Industry had gradually lost its birthright in the sky.",
-     "zh": ""
-    },
-    {
-     "en": "I mean that it had gone deeper and deeper into larger and ever larger underground factories, spending a still-increasing amount of its time therein, till, in the end—!",
-     "zh": ""
-    },
-    {
-     "en": "Even now, does not an East-end worker live in such artificial conditions as practically to be cut off from the natural surface of the earth?",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 177,
-   "audio": "data/reading/audio/20261230-3.mp3",
-   "audioKB": 378,
-   "link": "https://www.gutenberg.org/ebooks/35",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261230-4",
-   "date": "2026-12-30",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Bram Stoker · Dracula · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Dracula（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "When I came to Renfield’s room I found him lying on the floor on his left side in a glittering pool of blood.",
-     "zh": ""
-    },
-    {
-     "en": "When I went to move him, it became at once apparent that he had received some terrible injuries; there seemed none of that unity of purpose between the parts of the body which marks even lethargic sanity.",
-     "zh": ""
-    },
-    {
-     "en": "As the face was exposed I could see that it was horribly bruised, as though it had been beaten against the floor--indeed it was from the face wounds that the pool of blood originated.",
-     "zh": ""
-    },
-    {
-     "en": "The attendant who was kneeling beside the body said to me as we turned him over:--",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 110,
-   "audio": "data/reading/audio/20261230-4.mp3",
-   "audioKB": 187,
-   "link": "https://www.gutenberg.org/ebooks/345",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261230-5",
-   "date": "2026-12-30",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Frankenstein（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "The duration of my absence was left to my own choice; a few months, or at most a year, was the period contemplated.",
-     "zh": ""
-    },
-    {
-     "en": "One paternal kind precaution he had taken to ensure my having a companion.",
-     "zh": ""
-    },
-    {
-     "en": "Without previously communicating with me, he had, in concert with Elizabeth, arranged that Clerval should join me at Strasburgh.",
-     "zh": ""
-    },
-    {
-     "en": "This interfered with the solitude I coveted for the prosecution of my task; yet at the commencement of my journey the presence of my friend could in no way be an impediment, and truly I rejoiced that thus I should be saved many hours of lonely, maddening reflection.",
-     "zh": ""
-    },
-    {
-     "en": "Nay, Henry might stand between me and the intrusion of my foe.",
-     "zh": ""
-    },
-    {
-     "en": "If I were alone, would he not at times force his abhorred presence on me to remind me of my task or to contemplate its progress?",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 141,
-   "audio": "data/reading/audio/20261230-5.mp3",
-   "audioKB": 286,
-   "link": "https://www.gutenberg.org/ebooks/84",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261230-6",
-   "date": "2026-12-30",
+   "id": "20261231-1",
+   "date": "2026-12-31",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
@@ -196,23 +16,195 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "It was a few weeks before my own marriage, during the days when I was still sharing rooms with Holmes in Baker Street, that he came home from an afternoon stroll to find a letter on the table waiting for him.",
+     "en": "“One moment,” Holmes interposed, “your statement is, I foresee, one of the most remarkable to which I have ever listened.",
      "zh": ""
     },
     {
-     "en": "I had remained indoors all day, for the weather had taken a sudden turn to rain, with high autumnal winds, and the jezail bullet which I had brought back in one of my limbs as a relic of my Afghan campaign throbbed with dull persistence.",
-     "zh": ""
-    },
-    {
-     "en": "With my body in one easy-chair and my legs upon another, I had surrounded myself with a cloud of newspapers until at last, saturated with the news of the day, I tossed them all aside and lay listless, watching the huge crest and monogram upon the envelope upon the table and wondering lazily who my friend’s noble correspondent could be.",
+     "en": "Let me have the date of the reception by your uncle of the letter, and the date of his supposed suicide.”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 146,
-   "audio": "data/reading/audio/20261230-6.mp3",
-   "audioKB": 263,
+   "words": 41,
+   "audio": "data/reading/audio/20261231-1.mp3",
+   "audioKB": 80,
    "link": "https://www.gutenberg.org/ebooks/1661",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261231-2",
+   "date": "2026-12-31",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Frankenstein（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“‘No, they are French.",
+     "zh": ""
+    },
+    {
+     "en": "But let us change the subject.",
+     "zh": ""
+    },
+    {
+     "en": "I am an unfortunate and deserted creature, I look around and I have no relation or friend upon earth.",
+     "zh": ""
+    },
+    {
+     "en": "These amiable people to whom I go have never seen me and know little of me.",
+     "zh": ""
+    },
+    {
+     "en": "I am full of fears, for if I fail there, I am an outcast in the world for ever.’",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 64,
+   "audio": "data/reading/audio/20261231-2.mp3",
+   "audioKB": 125,
+   "link": "https://www.gutenberg.org/ebooks/84",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261231-3",
+   "date": "2026-12-31",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Well, now that I had found the boat, you would have thought I had had enough of truantry for once, but in the meantime I had taken another notion and become so obstinately fond of it that I would have carried it out, I believe, in the teeth of Captain Smollett himself.",
+     "zh": ""
+    },
+    {
+     "en": "This was to slip out under cover of the night, cut the HISPANIOLA adrift, and let her go ashore where she fancied.",
+     "zh": ""
+    },
+    {
+     "en": "I had quite made up my mind that the mutineers, after their repulse of the morning, had nothing nearer their hearts than to up anchor and away to sea; this, I thought, it would be a fine thing to prevent, and now that I had seen how they left their watchmen unprovided with a boat, I thought it might be done with little risk.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 138,
+   "audio": "data/reading/audio/20261231-3.mp3",
+   "audioKB": 233,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261231-4",
+   "date": "2026-12-31",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Pride and Prejudice（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Here they were interrupted by Lady Catherine, who called out to know what they were talking of.",
+     "zh": ""
+    },
+    {
+     "en": "Elizabeth immediately began playing again.",
+     "zh": ""
+    },
+    {
+     "en": "Lady Catherine approached, and, after listening for a few minutes, said to Darcy,--",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 35,
+   "audio": "data/reading/audio/20261231-4.mp3",
+   "audioKB": 84,
+   "link": "https://www.gutenberg.org/ebooks/1342",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261231-5",
+   "date": "2026-12-31",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Alice's Adventures in Wonderland（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Once more she found herself in the long hall, and close to the little glass table.",
+     "zh": ""
+    },
+    {
+     "en": "“Now, I’ll manage better this time,” she said to herself, and began by taking the little golden key, and unlocking the door that led into the garden.",
+     "zh": ""
+    },
+    {
+     "en": "Then she went to work nibbling at the mushroom (she had kept a piece of it in her pocket) till she was about a foot high: then she walked down the little passage: and _then_—she found herself at last in the beautiful garden, among the bright flower-beds and the cool fountains.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 94,
+   "audio": "data/reading/audio/20261231-5.mp3",
+   "audioKB": 181,
+   "link": "https://www.gutenberg.org/ebooks/11",
+   "aiAssisted": true
+  },
+  {
+   "id": "20261231-6",
+   "date": "2026-12-31",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Time Machine（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“Between the tables was scattered a great number of cushions.",
+     "zh": ""
+    },
+    {
+     "en": "Upon these my conductors seated themselves, signing for me to do likewise.",
+     "zh": ""
+    },
+    {
+     "en": "With a pretty absence of ceremony they began to eat the fruit with their hands, flinging peel and stalks, and so forth, into the round openings in the sides of the tables.",
+     "zh": ""
+    },
+    {
+     "en": "I was not loath to follow their example, for I felt thirsty and hungry.",
+     "zh": ""
+    },
+    {
+     "en": "As I did so I surveyed the hall at my leisure.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 79,
+   "audio": "data/reading/audio/20261231-6.mp3",
+   "audioKB": 162,
+   "link": "https://www.gutenberg.org/ebooks/35",
    "aiAssisted": true
   }
  ]
