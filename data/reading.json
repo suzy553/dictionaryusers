@@ -1,79 +1,131 @@
 {
- "updated": "2026-12-31 02:43",
- "date": "2026-12-31",
- "source": "Project Gutenberg",
+ "updated": "2027-01-01 02:45",
+ "date": "2027-01-01",
+ "source": "Project Gutenberg / Simple Wikipedia",
  "items": [
   {
-   "id": "20261231-1",
-   "date": "2026-12-31",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
-   "topic": "文学",
+   "id": "20270101-1",
+   "date": "2027-01-01",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
    "country": "",
    "countryName": "",
-   "title": "The Adventures of Sherlock Holmes（选段）",
+   "title": "Latch",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“One moment,” Holmes interposed, “your statement is, I foresee, one of the most remarkable to which I have ever listened.",
+     "en": "A latch is a type of hardware that is used to join two objects together.",
      "zh": ""
     },
     {
-     "en": "Let me have the date of the reception by your uncle of the letter, and the date of his supposed suicide.”",
+     "en": "A latch often keeps animals or wind from opening something.",
+     "zh": ""
+    },
+    {
+     "en": "This could be a door or a gate.",
+     "zh": ""
+    },
+    {
+     "en": "Unlike a lock, a latch is easy to open if you know how, so it can be convenient on a gate that needs to be opened often.a childproof latch is designed to keep children from opening doors or drawers.",
+     "zh": ""
+    },
+    {
+     "en": "They keep children from getting into things such as household cleaners, medicines, matches or knives.",
+     "zh": ""
+    },
+    {
+     "en": "a gate latch is used for outdoor gates.",
+     "zh": ""
+    },
+    {
+     "en": "There are a wide variety of types.",
+     "zh": ""
+    },
+    {
+     "en": "There are also a number of considerations before choosing a gate latch.",
+     "zh": ""
+    },
+    {
+     "en": "a Touch latch holds a door in the closed position.",
+     "zh": ""
+    },
+    {
+     "en": "It releases with a gentle touch on the door.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 41,
-   "audio": "data/reading/audio/20261231-1.mp3",
-   "audioKB": 80,
-   "link": "https://www.gutenberg.org/ebooks/1661",
+   "words": 133,
+   "audio": "data/reading/audio/20270101-1.mp3",
+   "audioKB": 275,
+   "link": "https://simple.wikipedia.org/wiki/Latch",
    "aiAssisted": true
   },
   {
-   "id": "20261231-2",
-   "date": "2026-12-31",
+   "id": "20270101-2",
+   "date": "2027-01-01",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
+   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "Frankenstein（选段）",
+   "title": "Little Women（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“‘No, they are French.",
+     "en": "“That’s the right spirit, my dear.",
      "zh": ""
     },
     {
-     "en": "But let us change the subject.",
-     "zh": ""
-    },
-    {
-     "en": "I am an unfortunate and deserted creature, I look around and I have no relation or friend upon earth.",
-     "zh": ""
-    },
-    {
-     "en": "These amiable people to whom I go have never seen me and know little of me.",
-     "zh": ""
-    },
-    {
-     "en": "I am full of fears, for if I fail there, I am an outcast in the world for ever.’",
+     "en": "A kiss for a blow is always best, though it’s not very easy to give it sometimes,” said her mother, with the air of one who had learned the difference between preaching and practicing.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 64,
-   "audio": "data/reading/audio/20261231-2.mp3",
-   "audioKB": 125,
-   "link": "https://www.gutenberg.org/ebooks/84",
+   "words": 40,
+   "audio": "data/reading/audio/20270101-2.mp3",
+   "audioKB": 77,
+   "link": "https://www.gutenberg.org/ebooks/514",
    "aiAssisted": true
   },
   {
-   "id": "20261231-3",
-   "date": "2026-12-31",
+   "id": "20270101-3",
+   "date": "2027-01-01",
+   "source": "Simple Wikipedia",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Simple English Wikipedia",
+   "topic": "百科",
+   "country": "",
+   "countryName": "",
+   "title": "Raúl Ibañez",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Raúl Javier Ibañez is an American former professional baseball left fielder in Major League Baseball (MLB) now serving as a special advisor to Los Angeles Dodgers President of Baseball Operations Andrew Friedman.",
+     "zh": ""
+    },
+    {
+     "en": "He played 11 of his 19 big league seasons for the Seattle Mariners, while also playing for the Kansas City Royals, Philadelphia Phillies, New York Yankees, and Los Angeles Angels of Anaheim.",
+     "zh": ""
+    },
+    {
+     "en": "While primarily a left fielder, Ibañez often saw considerable time as a designated hitter (DH), throughout his career.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 82,
+   "audio": "data/reading/audio/20270101-3.mp3",
+   "audioKB": 202,
+   "link": "https://simple.wikipedia.org/wiki/Ra%C3%BAl_Iba%C3%B1ez",
+   "aiAssisted": true
+  },
+  {
+   "id": "20270101-4",
+   "date": "2027-01-01",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
@@ -84,60 +136,28 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "Well, now that I had found the boat, you would have thought I had had enough of truantry for once, but in the meantime I had taken another notion and become so obstinately fond of it that I would have carried it out, I believe, in the teeth of Captain Smollett himself.",
+     "en": "All at once there began to go a sort of bustle among the bulrushes; a wild duck flew up with a quack, another followed, and soon over the whole surface of the marsh a great cloud of birds hung screaming and circling in the air.",
      "zh": ""
     },
     {
-     "en": "This was to slip out under cover of the night, cut the HISPANIOLA adrift, and let her go ashore where she fancied.",
+     "en": "I judged at once that some of my shipmates must be drawing near along the borders of the fen.",
      "zh": ""
     },
     {
-     "en": "I had quite made up my mind that the mutineers, after their repulse of the morning, had nothing nearer their hearts than to up anchor and away to sea; this, I thought, it would be a fine thing to prevent, and now that I had seen how they left their watchmen unprovided with a boat, I thought it might be done with little risk.",
+     "en": "Nor was I deceived, for soon I heard the very distant and low tones of a human voice, which, as I continued to give ear, grew steadily louder and nearer.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 138,
-   "audio": "data/reading/audio/20261231-3.mp3",
-   "audioKB": 233,
+   "words": 94,
+   "audio": "data/reading/audio/20270101-4.mp3",
+   "audioKB": 167,
    "link": "https://www.gutenberg.org/ebooks/120",
    "aiAssisted": true
   },
   {
-   "id": "20261231-4",
-   "date": "2026-12-31",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Pride and Prejudice（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Here they were interrupted by Lady Catherine, who called out to know what they were talking of.",
-     "zh": ""
-    },
-    {
-     "en": "Elizabeth immediately began playing again.",
-     "zh": ""
-    },
-    {
-     "en": "Lady Catherine approached, and, after listening for a few minutes, said to Darcy,--",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 35,
-   "audio": "data/reading/audio/20261231-4.mp3",
-   "audioKB": 84,
-   "link": "https://www.gutenberg.org/ebooks/1342",
-   "aiAssisted": true
-  },
-  {
-   "id": "20261231-5",
-   "date": "2026-12-31",
+   "id": "20270101-5",
+   "date": "2027-01-01",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
@@ -148,63 +168,51 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "Once more she found herself in the long hall, and close to the little glass table.",
+     "en": "“Which would _not_ be an advantage,” said Alice, who felt very glad to get an opportunity of showing off a little of her knowledge.",
      "zh": ""
     },
     {
-     "en": "“Now, I’ll manage better this time,” she said to herself, and began by taking the little golden key, and unlocking the door that led into the garden.",
+     "en": "“Just think of what work it would make with the day and night!",
      "zh": ""
     },
     {
-     "en": "Then she went to work nibbling at the mushroom (she had kept a piece of it in her pocket) till she was about a foot high: then she walked down the little passage: and _then_—she found herself at last in the beautiful garden, among the bright flower-beds and the cool fountains.",
+     "en": "You see the earth takes twenty-four hours to turn round on its axis—”",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 94,
-   "audio": "data/reading/audio/20261231-5.mp3",
-   "audioKB": 181,
+   "words": 50,
+   "audio": "data/reading/audio/20270101-5.mp3",
+   "audioKB": 101,
    "link": "https://www.gutenberg.org/ebooks/11",
    "aiAssisted": true
   },
   {
-   "id": "20261231-6",
-   "date": "2026-12-31",
+   "id": "20270101-6",
+   "date": "2027-01-01",
    "source": "Project Gutenberg",
    "license": "公有领域",
-   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
    "topic": "文学",
    "country": "",
    "countryName": "",
-   "title": "The Time Machine（选段）",
+   "title": "Frankenstein（选段）",
    "titleZh": "",
    "sentences": [
     {
-     "en": "“Between the tables was scattered a great number of cushions.",
+     "en": "And could not such words from her whom I fondly prized before every other gift of fortune suffice to chase away the fiend that lurked in my heart?",
      "zh": ""
     },
     {
-     "en": "Upon these my conductors seated themselves, signing for me to do likewise.",
-     "zh": ""
-    },
-    {
-     "en": "With a pretty absence of ceremony they began to eat the fruit with their hands, flinging peel and stalks, and so forth, into the round openings in the sides of the tables.",
-     "zh": ""
-    },
-    {
-     "en": "I was not loath to follow their example, for I felt thirsty and hungry.",
-     "zh": ""
-    },
-    {
-     "en": "As I did so I surveyed the hall at my leisure.",
+     "en": "Even as she spoke I drew near to her, as if in terror, lest at that very moment the destroyer had been near to rob me of her.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 79,
-   "audio": "data/reading/audio/20261231-6.mp3",
-   "audioKB": 162,
-   "link": "https://www.gutenberg.org/ebooks/35",
+   "words": 56,
+   "audio": "data/reading/audio/20270101-6.mp3",
+   "audioKB": 94,
+   "link": "https://www.gutenberg.org/ebooks/84",
    "aiAssisted": true
   }
  ]
