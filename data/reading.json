@@ -1,195 +1,11 @@
 {
- "updated": "2027-01-01 02:45",
- "date": "2027-01-01",
- "source": "Project Gutenberg / Simple Wikipedia",
+ "updated": "2027-01-02 02:42",
+ "date": "2027-01-02",
+ "source": "Project Gutenberg",
  "items": [
   {
-   "id": "20270101-1",
-   "date": "2027-01-01",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Latch",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "A latch is a type of hardware that is used to join two objects together.",
-     "zh": ""
-    },
-    {
-     "en": "A latch often keeps animals or wind from opening something.",
-     "zh": ""
-    },
-    {
-     "en": "This could be a door or a gate.",
-     "zh": ""
-    },
-    {
-     "en": "Unlike a lock, a latch is easy to open if you know how, so it can be convenient on a gate that needs to be opened often.a childproof latch is designed to keep children from opening doors or drawers.",
-     "zh": ""
-    },
-    {
-     "en": "They keep children from getting into things such as household cleaners, medicines, matches or knives.",
-     "zh": ""
-    },
-    {
-     "en": "a gate latch is used for outdoor gates.",
-     "zh": ""
-    },
-    {
-     "en": "There are a wide variety of types.",
-     "zh": ""
-    },
-    {
-     "en": "There are also a number of considerations before choosing a gate latch.",
-     "zh": ""
-    },
-    {
-     "en": "a Touch latch holds a door in the closed position.",
-     "zh": ""
-    },
-    {
-     "en": "It releases with a gentle touch on the door.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 133,
-   "audio": "data/reading/audio/20270101-1.mp3",
-   "audioKB": 275,
-   "link": "https://simple.wikipedia.org/wiki/Latch",
-   "aiAssisted": true
-  },
-  {
-   "id": "20270101-2",
-   "date": "2027-01-01",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Louisa May Alcott · Little Women · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Little Women（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“That’s the right spirit, my dear.",
-     "zh": ""
-    },
-    {
-     "en": "A kiss for a blow is always best, though it’s not very easy to give it sometimes,” said her mother, with the air of one who had learned the difference between preaching and practicing.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 40,
-   "audio": "data/reading/audio/20270101-2.mp3",
-   "audioKB": 77,
-   "link": "https://www.gutenberg.org/ebooks/514",
-   "aiAssisted": true
-  },
-  {
-   "id": "20270101-3",
-   "date": "2027-01-01",
-   "source": "Simple Wikipedia",
-   "license": "CC BY-SA 4.0",
-   "attribution": "Simple English Wikipedia",
-   "topic": "百科",
-   "country": "",
-   "countryName": "",
-   "title": "Raúl Ibañez",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "Raúl Javier Ibañez is an American former professional baseball left fielder in Major League Baseball (MLB) now serving as a special advisor to Los Angeles Dodgers President of Baseball Operations Andrew Friedman.",
-     "zh": ""
-    },
-    {
-     "en": "He played 11 of his 19 big league seasons for the Seattle Mariners, while also playing for the Kansas City Royals, Philadelphia Phillies, New York Yankees, and Los Angeles Angels of Anaheim.",
-     "zh": ""
-    },
-    {
-     "en": "While primarily a left fielder, Ibañez often saw considerable time as a designated hitter (DH), throughout his career.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 82,
-   "audio": "data/reading/audio/20270101-3.mp3",
-   "audioKB": 202,
-   "link": "https://simple.wikipedia.org/wiki/Ra%C3%BAl_Iba%C3%B1ez",
-   "aiAssisted": true
-  },
-  {
-   "id": "20270101-4",
-   "date": "2027-01-01",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Treasure Island（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "All at once there began to go a sort of bustle among the bulrushes; a wild duck flew up with a quack, another followed, and soon over the whole surface of the marsh a great cloud of birds hung screaming and circling in the air.",
-     "zh": ""
-    },
-    {
-     "en": "I judged at once that some of my shipmates must be drawing near along the borders of the fen.",
-     "zh": ""
-    },
-    {
-     "en": "Nor was I deceived, for soon I heard the very distant and low tones of a human voice, which, as I continued to give ear, grew steadily louder and nearer.",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 94,
-   "audio": "data/reading/audio/20270101-4.mp3",
-   "audioKB": 167,
-   "link": "https://www.gutenberg.org/ebooks/120",
-   "aiAssisted": true
-  },
-  {
-   "id": "20270101-5",
-   "date": "2027-01-01",
-   "source": "Project Gutenberg",
-   "license": "公有领域",
-   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
-   "topic": "文学",
-   "country": "",
-   "countryName": "",
-   "title": "Alice's Adventures in Wonderland（选段）",
-   "titleZh": "",
-   "sentences": [
-    {
-     "en": "“Which would _not_ be an advantage,” said Alice, who felt very glad to get an opportunity of showing off a little of her knowledge.",
-     "zh": ""
-    },
-    {
-     "en": "“Just think of what work it would make with the day and night!",
-     "zh": ""
-    },
-    {
-     "en": "You see the earth takes twenty-four hours to turn round on its axis—”",
-     "zh": ""
-    }
-   ],
-   "glossary": [],
-   "words": 50,
-   "audio": "data/reading/audio/20270101-5.mp3",
-   "audioKB": 101,
-   "link": "https://www.gutenberg.org/ebooks/11",
-   "aiAssisted": true
-  },
-  {
-   "id": "20270101-6",
-   "date": "2027-01-01",
+   "id": "20270102-1",
+   "date": "2027-01-02",
    "source": "Project Gutenberg",
    "license": "公有领域",
    "attribution": "Mary Shelley · Frankenstein · Project Gutenberg",
@@ -200,19 +16,247 @@
    "titleZh": "",
    "sentences": [
     {
-     "en": "And could not such words from her whom I fondly prized before every other gift of fortune suffice to chase away the fiend that lurked in my heart?",
+     "en": "“My thoughts now became more active, and I longed to discover the motives and feelings of these lovely creatures; I was inquisitive to know why Felix appeared so miserable and Agatha so sad.",
      "zh": ""
     },
     {
-     "en": "Even as she spoke I drew near to her, as if in terror, lest at that very moment the destroyer had been near to rob me of her.",
+     "en": "I thought (foolish wretch!) that it might be in my power to restore happiness to these deserving people.",
+     "zh": ""
+    },
+    {
+     "en": "When I slept or was absent, the forms of the venerable blind father, the gentle Agatha, and the excellent Felix flitted before me.",
+     "zh": ""
+    },
+    {
+     "en": "I looked upon them as superior beings who would be the arbiters of my future destiny.",
+     "zh": ""
+    },
+    {
+     "en": "I formed in my imagination a thousand pictures of presenting myself to them, and their reception of me.",
+     "zh": ""
+    },
+    {
+     "en": "I imagined that they would be disgusted, until, by my gentle demeanour and conciliating words, I should first win their favour and afterwards their love.",
      "zh": ""
     }
    ],
    "glossary": [],
-   "words": 56,
-   "audio": "data/reading/audio/20270101-6.mp3",
-   "audioKB": 94,
+   "words": 133,
+   "audio": "data/reading/audio/20270102-1.mp3",
+   "audioKB": 270,
    "link": "https://www.gutenberg.org/ebooks/84",
+   "aiAssisted": true
+  },
+  {
+   "id": "20270102-2",
+   "date": "2027-01-02",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Jane Austen · Pride and Prejudice · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Pride and Prejudice（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“I cannot see why Mrs.",
+     "zh": ""
+    },
+    {
+     "en": "Forster should not ask _me_ as well as Lydia,” said she, “though I am _not_ her particular friend.",
+     "zh": ""
+    },
+    {
+     "en": "I have just as much right to be asked as she has, and more too, for I am two years older.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 44,
+   "audio": "data/reading/audio/20270102-2.mp3",
+   "audioKB": 92,
+   "link": "https://www.gutenberg.org/ebooks/1342",
+   "aiAssisted": true
+  },
+  {
+   "id": "20270102-3",
+   "date": "2027-01-02",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "H. G. Wells · The Time Machine · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Time Machine（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“It was after that, I think, that we came to a little open court within the palace.",
+     "zh": ""
+    },
+    {
+     "en": "It was turfed, and had three fruit-trees.",
+     "zh": ""
+    },
+    {
+     "en": "So we rested and refreshed ourselves.",
+     "zh": ""
+    },
+    {
+     "en": "Towards sunset I began to consider our position.",
+     "zh": ""
+    },
+    {
+     "en": "Night was creeping upon us, and my inaccessible hiding-place had still to be found.",
+     "zh": ""
+    },
+    {
+     "en": "But that troubled me very little now.",
+     "zh": ""
+    },
+    {
+     "en": "I had in my possession a thing that was, perhaps, the best of all defences against the Morlocks—I had matches!",
+     "zh": ""
+    },
+    {
+     "en": "I had the camphor in my pocket, too, if a blaze were needed.",
+     "zh": ""
+    },
+    {
+     "en": "It seemed to me that the best thing we could do would be to pass the night in the open, protected by a fire.",
+     "zh": ""
+    },
+    {
+     "en": "In the morning there was the getting of the Time Machine.",
+     "zh": ""
+    },
+    {
+     "en": "Towards that, as yet, I had only my iron mace.",
+     "zh": ""
+    },
+    {
+     "en": "But now, with my growing knowledge, I felt very differently towards those bronze doors.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 151,
+   "audio": "data/reading/audio/20270102-3.mp3",
+   "audioKB": 319,
+   "link": "https://www.gutenberg.org/ebooks/35",
+   "aiAssisted": true
+  },
+  {
+   "id": "20270102-4",
+   "date": "2027-01-02",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Arthur Conan Doyle · The Adventures of Sherlock Holmes · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "The Adventures of Sherlock Holmes（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "Holmes laughed softly to himself and stretched himself out upon the cushioned seat.",
+     "zh": ""
+    },
+    {
+     "en": "“Both you and the coroner have been at some pains,” said he, “to single out the very strongest points in the young man’s favour.",
+     "zh": ""
+    },
+    {
+     "en": "Don’t you see that you alternately give him credit for having too much imagination and too little?",
+     "zh": ""
+    },
+    {
+     "en": "Too little, if he could not invent a cause of quarrel which would give him the sympathy of the jury; too much, if he evolved from his own inner consciousness anything so _outré_ as a dying reference to a rat, and the incident of the vanishing cloth.",
+     "zh": ""
+    },
+    {
+     "en": "No, sir, I shall approach this case from the point of view that what this young man says is true, and we shall see whither that hypothesis will lead us.",
+     "zh": ""
+    },
+    {
+     "en": "And now here is my pocket Petrarch, and not another word shall I say of this case until we are on the scene of action.",
+     "zh": ""
+    },
+    {
+     "en": "We lunch at Swindon, and I see that we shall be there in twenty minutes.”",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 171,
+   "audio": "data/reading/audio/20270102-4.mp3",
+   "audioKB": 316,
+   "link": "https://www.gutenberg.org/ebooks/1661",
+   "aiAssisted": true
+  },
+  {
+   "id": "20270102-5",
+   "date": "2027-01-02",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Robert Louis Stevenson · Treasure Island · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Treasure Island（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "If we had been allowed to sit idle, we should all have fallen in the blues, but Captain Smollett was never the man for that.",
+     "zh": ""
+    },
+    {
+     "en": "All hands were called up before him, and he divided us into watches.",
+     "zh": ""
+    },
+    {
+     "en": "The doctor and Gray and I for one; the squire, Hunter, and Joyce upon the other.",
+     "zh": ""
+    },
+    {
+     "en": "Tired though we all were, two were sent out for firewood; two more were set to dig a grave for Redruth; the doctor was named cook; I was put sentry at the door; and the captain himself went from one to another, keeping up our spirits and lending a hand wherever it was wanted.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 108,
+   "audio": "data/reading/audio/20270102-5.mp3",
+   "audioKB": 196,
+   "link": "https://www.gutenberg.org/ebooks/120",
+   "aiAssisted": true
+  },
+  {
+   "id": "20270102-6",
+   "date": "2027-01-02",
+   "source": "Project Gutenberg",
+   "license": "公有领域",
+   "attribution": "Lewis Carroll · Alice's Adventures in Wonderland · Project Gutenberg",
+   "topic": "文学",
+   "country": "",
+   "countryName": "",
+   "title": "Alice's Adventures in Wonderland（选段）",
+   "titleZh": "",
+   "sentences": [
+    {
+     "en": "“_I_ see!” said the Queen, who had meanwhile been examining the roses.",
+     "zh": ""
+    },
+    {
+     "en": "“Off with their heads!” and the procession moved on, three of the soldiers remaining behind to execute the unfortunate gardeners, who ran to Alice for protection.",
+     "zh": ""
+    }
+   ],
+   "glossary": [],
+   "words": 38,
+   "audio": "data/reading/audio/20270102-6.mp3",
+   "audioKB": 94,
+   "link": "https://www.gutenberg.org/ebooks/11",
    "aiAssisted": true
   }
  ]
